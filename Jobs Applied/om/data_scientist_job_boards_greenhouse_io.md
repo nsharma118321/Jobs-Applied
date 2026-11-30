@@ -3,10 +3,10 @@
 - **Company:** job-boards.greenhouse.io
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-11-11T20:18:12.349Z
+- **Applied date:** 2026-11-30T08:43:13.580Z
 - **Licensed sponsor:** 
-- **Original posting:** https://job-boards.greenhouse.io/anaplan/jobs/8923706002?gh_src=5hbtglp12us&s=LinkedIn&source=LinkedIn
-- **Application portal:** https://job-boards.greenhouse.io/anaplan/jobs/8923706002?gh_src=5hbtglp12us&s=LinkedIn&source=LinkedIn
+- **Original posting:** https://job-boards.greenhouse.io/bitgo/jobs/6319680002
+- **Application portal:** https://job-boards.greenhouse.io/bitgo/jobs/6319680002
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
