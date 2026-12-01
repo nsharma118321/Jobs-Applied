@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-e4e57fe659f3928e12de",
+      "title": "Analyst-Data Science",
+      "company": "American Express",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017301?utm_medium=jobboard&utm_source=LinkedIn",
+      "portalUrl": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017301?utm_medium=jobboard&utm_source=LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-01T13:30:52.084Z",
+      "jobDescription": "# Analyst-Data Science\n\n- **Company:** American Express\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-01T13:30:52.084Z\n- **Licensed sponsor:** \n- **Original posting:** https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017301?utm_medium=jobboard&utm_source=LinkedIn\n- **Application portal:** https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017301?utm_medium=jobboard&utm_source=LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nOverview of the Business: Credit and Fraud Risk (CFR) team helps drive profitable business growth by reducing the risk of fraud and maintaining industry lowest credit loss rates. It uses an array of tools and ever-evolving technology to detect and combat fraud, minimize the disruption of good spending, and provide a world-class customer experience. The team leads efforts that leverage data and digital advancements to improve risk management as well as enable commerce and drive innovation. A single decision can have many outcomes. And when that decision affects millions of customers, it needs to be the right one. That&rsquo;s where our Credit & Fraud Risk (CFR) Analytics & Data Science CoE team comes in. The team leads efforts that leverage data and digital advancements to improve risk management as well as enable commerce and drive innovation, every day. Right from targeting the right customer for our products to underwriting them to managing their experience with Amex when they get onb...\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/analyst_data_science_american_express.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-1a261c58565f63cc3d36",
       "title": "Data Scientist",
       "company": "hp.wd5.myworkdayjobs.com",
