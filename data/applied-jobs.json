@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-16d4d02aa5c69b1d010e",
+      "title": "Data Scientist II",
+      "company": "Amazon.jobs",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.amazon.jobs/en/jobs/10615771/data-scientist-ii?cmpid=bsp-amazon-science",
+      "portalUrl": "https://www.amazon.jobs/en/jobs/10615771/data-scientist-ii?cmpid=bsp-amazon-science",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-01T15:24:11.988Z",
+      "jobDescription": "# Data Scientist II\n\n- **Company:** Amazon.jobs\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-01T15:24:11.988Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.amazon.jobs/en/jobs/10615771/data-scientist-ii?cmpid=bsp-amazon-science\n- **Application portal:** https://www.amazon.jobs/en/jobs/10615771/data-scientist-ii?cmpid=bsp-amazon-science\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nExplore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/data_scientist_ii_amazon_jobs.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-60737818348343a69e28",
       "title": "External job application",
       "company": "nference.keka.com",
