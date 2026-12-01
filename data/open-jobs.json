@@ -1,6 +1,45 @@
 {
   "jobs": [
     {
+      "id": "linkedin:4495696980",
+      "title": "Applied AI ML Data Scientist, Vice President - Payments (Payments Machine Learning)",
+      "company": "Archer",
+      "location": "London, United Kingdom",
+      "postedAt": "2026-11-30T07:36:04.439Z",
+      "postedLabel": "1 hour ago",
+      "url": "https://www.linkedin.com/jobs/view/4495696980/",
+      "sponsorName": "ARCHER (UK) LIMITED",
+      "sponsorVerified": true,
+      "source": "LinkedIn browser (OM)",
+      "applyStatus": "unknown"
+    },
+    {
+      "id": "linkedin:4496031915",
+      "title": "Data Scientist",
+      "company": "Catalyst",
+      "location": "Newcastle upon Tyne, United Kingdom",
+      "postedAt": "2026-11-29T06:54:39.225Z",
+      "postedLabel": "1 day ago",
+      "url": "https://www.linkedin.com/jobs/view/4496031915/",
+      "sponsorName": "Catalyst Corporation Ltd",
+      "sponsorVerified": true,
+      "source": "LinkedIn browser (Apeksha)",
+      "applyStatus": "unknown"
+    },
+    {
+      "id": "linkedin:4493443066",
+      "title": "Data Scientist (R Shiny)",
+      "company": "HM Revenue & Customs",
+      "location": "Manchester, United Kingdom",
+      "postedAt": "2026-11-26T06:54:39.219Z",
+      "postedLabel": "4 days ago",
+      "url": "https://www.linkedin.com/jobs/view/4493443066/",
+      "sponsorName": "HM Revenue & Customs",
+      "sponsorVerified": true,
+      "source": "LinkedIn browser (Apeksha)",
+      "applyStatus": "unknown"
+    },
+    {
       "id": "linkedin:4493448186",
       "title": "Data Scientist",
       "company": "Ryan Specialty",
@@ -19,7 +58,7 @@
       "company": "Wise",
       "location": "London, United Kingdom",
       "postedAt": "2026-11-25T16:02:23.871Z",
-      "postedLabel": "1 day ago",
+      "postedLabel": "5 days ago",
       "url": "https://jobs.smartrecruiters.com/Wise/744000163720927-lead-data-scientist-kyc-onboarding",
       "sponsorName": "Wise Payments Limited",
       "sponsorVerified": true,
@@ -66,6 +105,32 @@
       "applyStatus": "unknown"
     },
     {
+      "id": "linkedin:4483433683",
+      "title": "Lead Data Scientist",
+      "company": "Faculty",
+      "location": "London, United Kingdom",
+      "postedAt": "2026-11-21T07:16:28.296Z",
+      "postedLabel": "4 days ago",
+      "url": "https://www.linkedin.com/jobs/view/4483433683/",
+      "sponsorName": "Faculty Services Limited",
+      "sponsorVerified": true,
+      "source": "LinkedIn browser (OM)",
+      "applyStatus": "unknown"
+    },
+    {
+      "id": "linkedin:4489290274",
+      "title": "Data Scientist CTOO",
+      "company": "LSEG",
+      "location": "London, United Kingdom",
+      "postedAt": "2026-11-12T18:20:41.336Z",
+      "postedLabel": "20 minutes ago",
+      "url": "https://www.linkedin.com/jobs/view/4489290274/",
+      "sponsorName": "London Stock Exchange Group plc",
+      "sponsorVerified": true,
+      "source": "LinkedIn browser (OM)",
+      "applyStatus": "unknown"
+    },
+    {
       "id": "smartrecruiters:Experian:744000160591425",
       "title": "Data Scientist – GenAI & AI Engineering-4 month secondment",
       "company": "Experian",
@@ -79,6 +144,19 @@
       "applyStatus": "good"
     },
     {
+      "id": "linkedin:4488844171",
+      "title": "Lead Statistical Data Scientist",
+      "company": "Oritain",
+      "location": "London, United Kingdom",
+      "postedAt": "2026-11-09T11:03:23.249Z",
+      "postedLabel": "23 hours ago",
+      "url": "https://www.linkedin.com/jobs/view/4488844171/",
+      "sponsorName": "Oritain UK Limited",
+      "sponsorVerified": true,
+      "source": "LinkedIn browser (OM)",
+      "applyStatus": "unknown"
+    },
+    {
       "id": "linkedin:4488431928",
       "title": "Data Scientist - Credit Risk Modelling",
       "company": "iwoca",
@@ -87,6 +165,32 @@
       "postedLabel": "2 weeks ago",
       "url": "https://www.linkedin.com/jobs/view/4488431928/",
       "sponsorName": "iwoca Limited",
+      "sponsorVerified": true,
+      "source": "LinkedIn browser (OM)",
+      "applyStatus": "unknown"
+    },
+    {
+      "id": "linkedin:4488431459",
+      "title": "Data Scientist",
+      "company": "Greene King",
+      "location": "United Kingdom",
+      "postedAt": "2026-11-06T00:00:00.000Z",
+      "postedLabel": "2 weeks ago",
+      "url": "https://www.linkedin.com/jobs/view/4488431459/",
+      "sponsorName": "Greene King Limited",
+      "sponsorVerified": true,
+      "source": "LinkedIn browser (OM)",
+      "applyStatus": "unknown"
+    },
+    {
+      "id": "linkedin:4486783740",
+      "title": "Data scientist",
+      "company": "Bending Spoons",
+      "location": "Oxford, United Kingdom",
+      "postedAt": "2026-11-05T19:12:55.364Z",
+      "postedLabel": "8 hours ago",
+      "url": "https://www.linkedin.com/jobs/view/4486783740/",
+      "sponsorName": "Bending Spoons Operations S.P.A.(UK Branch)",
       "sponsorVerified": true,
       "source": "LinkedIn browser (OM)",
       "applyStatus": "unknown"
@@ -142,7 +246,45 @@
       "sponsorVerified": true,
       "source": "Company careers",
       "applyStatus": "good"
+    },
+    {
+      "id": "linkedin:4486472803",
+      "title": "Data Scientist II - Zonda - Glasgow, Scotland, United Kingdom",
+      "company": "CoStar",
+      "location": "Glasgow, United Kingdom",
+      "postedAt": "2026-11-03T00:52:13.410Z",
+      "postedLabel": "4 hours ago",
+      "url": "https://www.linkedin.com/jobs/view/4486472803/",
+      "sponsorName": "CoStar UK Limited",
+      "sponsorVerified": true,
+      "source": "LinkedIn browser (OM)",
+      "applyStatus": "unknown"
+    },
+    {
+      "id": "linkedin:4486150810",
+      "title": "Marketing Data Scientist",
+      "company": "Muzz",
+      "location": "London, United Kingdom",
+      "postedAt": "2026-11-02T12:52:13.415Z",
+      "postedLabel": "16 hours ago",
+      "url": "https://www.linkedin.com/jobs/view/4486150810/",
+      "sponsorName": "Muzz Ltd",
+      "sponsorVerified": true,
+      "source": "LinkedIn browser (OM)",
+      "applyStatus": "unknown"
+    },
+    {
+      "id": "smartrecruiters:Wise:744000159067369",
+      "title": "Lead Data Scientist - KYC/onboarding",
+      "company": "Wise",
+      "location": "London, United Kingdom",
+      "postedAt": "2026-11-02T08:02:51.348Z",
+      "postedLabel": "8 days ago",
+      "url": "https://jobs.smartrecruiters.com/Wise/744000159067369-lead-data-scientist-kyc-onboarding",
+      "sponsorName": "Wise Payments Limited",
+      "sponsorVerified": true,
+      "source": "Company careers",
+      "applyStatus": "good"
     }
-  ],
-  "filterPolicy": "Data Scientist + Lead Data Scientist only; excludes Jobs Applied and duplicate Open Roles"
+  ]
 }
