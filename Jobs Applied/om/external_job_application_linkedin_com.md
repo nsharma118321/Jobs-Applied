@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-01T16:11:09.373Z
+- **Applied date:** 2026-12-01T16:13:22.175Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4496605648&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=NcBxyCFaR6IJhZtgNhd8qQ%3D%3D&trackingId=ItgsemTNyyMEPZp%2Bdl2uKQ%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=XULSFE81Y75z9mc3VwjMfA%3D%3D&start=25&geoId=102713980&f_TPR=r604800&f_AL=true
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4496605648&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=NcBxyCFaR6IJhZtgNhd8qQ%3D%3D&trackingId=ItgsemTNyyMEPZp%2Bdl2uKQ%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=XULSFE81Y75z9mc3VwjMfA%3D%3D&start=25&geoId=102713980&f_TPR=r604800&f_AL=true
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4496700764&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=xQaZuUfdRKGRX%2FEA2iQxWw%3D%3D&trackingId=JD5ibU9wIH0TpyvIl7HVmw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=XULSFE81Y75z9mc3VwjMfA%3D%3D&start=50&geoId=102713980&f_TPR=r604800&f_AL=true
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4496700764&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=xQaZuUfdRKGRX%2FEA2iQxWw%3D%3D&trackingId=JD5ibU9wIH0TpyvIl7HVmw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=XULSFE81Y75z9mc3VwjMfA%3D%3D&start=50&geoId=102713980&f_TPR=r604800&f_AL=true
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
