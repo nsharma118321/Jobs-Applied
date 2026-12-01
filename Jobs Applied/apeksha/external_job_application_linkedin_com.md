@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-01T16:50:08.974Z
+- **Applied date:** 2026-12-01T16:56:42.020Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4490847030/?companyName=CSi+-+LANDMARK+GROUP&refId=%2B8WzLtfpwAp%2Fvwgnd7k9HA%3D%3D&trackingId=Szr4EKwjOl%2FOFtG8iwDX3g%3D%3D&applicantTrackingSystemName=LinkedIn
-- **Application portal:** https://www.linkedin.com/jobs/view/4490847030/?companyName=CSi+-+LANDMARK+GROUP&refId=%2B8WzLtfpwAp%2Fvwgnd7k9HA%3D%3D&trackingId=Szr4EKwjOl%2FOFtG8iwDX3g%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4490276735&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=%2B8WzLtfpwAp%2Fvwgnd7k9HA%3D%3D&trackingId=yBiDM7VProQ5KtTh7OXzzg%3D%3D&keywords=data%20scientist%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours%20banglore&origin=SEMANTIC_SEARCH_LANDING_PAGE&start=25
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4490276735&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=%2B8WzLtfpwAp%2Fvwgnd7k9HA%3D%3D&trackingId=yBiDM7VProQ5KtTh7OXzzg%3D%3D&keywords=data%20scientist%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours%20banglore&origin=SEMANTIC_SEARCH_LANDING_PAGE&start=25
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
