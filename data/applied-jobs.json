@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-4b139f6107e64d13bd25",
+      "title": "Principal Data Scientist, ITC",
+      "company": "Principal Data Scientist, ITC",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://careers.nike.com/principal-data-scientist-itc/job/R-97822?source=BY_LinkedIn_OrganicFeed&utm_source=BY_LinkedIn_OrganicFeed",
+      "portalUrl": "https://careers.nike.com/principal-data-scientist-itc/job/R-97822?source=BY_LinkedIn_OrganicFeed&utm_source=BY_LinkedIn_OrganicFeed",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-01T15:36:21.479Z",
+      "jobDescription": "# Principal Data Scientist, ITC\n\n- **Company:** Principal Data Scientist, ITC\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-01T15:36:21.479Z\n- **Licensed sponsor:** \n- **Original posting:** https://careers.nike.com/principal-data-scientist-itc/job/R-97822?source=BY_LinkedIn_OrganicFeed&utm_source=BY_LinkedIn_OrganicFeed\n- **Application portal:** https://careers.nike.com/principal-data-scientist-itc/job/R-97822?source=BY_LinkedIn_OrganicFeed&utm_source=BY_LinkedIn_OrganicFeed\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/principal_data_scientist_itc_principal_data_scientist_itc.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-16d4d02aa5c69b1d010e",
       "title": "Data Scientist II",
       "company": "Amazon.jobs",
