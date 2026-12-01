@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-d6802a7607ad698ff032",
+      "title": "External job application",
+      "company": "bceglobaltech.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://bceglobaltech.com/career-details/GTCFD-3168/Data%20Scientist",
+      "portalUrl": "https://bceglobaltech.com/career-details/GTCFD-3168/Data%20Scientist",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-01T13:55:12.802Z",
+      "jobDescription": "# External job application\n\n- **Company:** bceglobaltech.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-01T13:55:12.802Z\n- **Licensed sponsor:** \n- **Original posting:** https://bceglobaltech.com/career-details/GTCFD-3168/Data%20Scientist\n- **Application portal:** https://bceglobaltech.com/career-details/GTCFD-3168/Data%20Scientist\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_bceglobaltech_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-1bdd6121416acb87b53d",
       "title": "Data Scientist",
       "company": "Syngenta Group",
