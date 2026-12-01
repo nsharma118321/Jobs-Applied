@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-11-27T10:59:11.804Z
+- **Applied date:** 2026-12-01T15:58:35.285Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4493833835&eBP=CwEAAAGiHKbMjrm0hVvqhXhBHOj3NiMDBcc2070w9QKlPZrqdfA2SI0BnXXQFrWvyceBqDisoFikamzwx8BTT9jLj5zqcSZYdSZlz1TWzYzvXyUXRD5eWrqcYARqvPvOyyWGdnSwpJkLvWTwLyPNXsvuufIf7ikIalTuTyRwW55pNfIJmpZPigr2aKHHkEoM4jxH7igmc-jllJTXaiV080wvuiR0Nt2kcCqThNZ4tlBVpSAIObiCyRK24X9_HEvcLaR5t19Sx_1YkYfuD-Sr8w5XwAEmToMScrOg199UAuY7ntGzZv6CAfS9oa8mfhtNSOlgDBjyF0LNpt_O-NTk_A4DSfOu96fhTgC-gn9CFtYAu43Or_1TtIGvgrpMOOU-cFjW1PHShRhtDpkg_A&refId=o84qgSP1JoJFTKYk7gk3uw%3D%3D&trackingId=%2F3wJHU2mLTwHtfwJcneIAg%3D%3D&keywords=Business%20Analyst%20Uk%20&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=ibEA%2BASMwda7%2B1R%2F7SXHrw%3D%3D&f_TPR=r86400&f_AL=true
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4493833835&eBP=CwEAAAGiHKbMjrm0hVvqhXhBHOj3NiMDBcc2070w9QKlPZrqdfA2SI0BnXXQFrWvyceBqDisoFikamzwx8BTT9jLj5zqcSZYdSZlz1TWzYzvXyUXRD5eWrqcYARqvPvOyyWGdnSwpJkLvWTwLyPNXsvuufIf7ikIalTuTyRwW55pNfIJmpZPigr2aKHHkEoM4jxH7igmc-jllJTXaiV080wvuiR0Nt2kcCqThNZ4tlBVpSAIObiCyRK24X9_HEvcLaR5t19Sx_1YkYfuD-Sr8w5XwAEmToMScrOg199UAuY7ntGzZv6CAfS9oa8mfhtNSOlgDBjyF0LNpt_O-NTk_A4DSfOu96fhTgC-gn9CFtYAu43Or_1TtIGvgrpMOOU-cFjW1PHShRhtDpkg_A&refId=o84qgSP1JoJFTKYk7gk3uw%3D%3D&trackingId=%2F3wJHU2mLTwHtfwJcneIAg%3D%3D&keywords=Business%20Analyst%20Uk%20&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=ibEA%2BASMwda7%2B1R%2F7SXHrw%3D%3D&f_TPR=r86400&f_AL=true
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4495037655&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=QL9proAY9P7ZybH3LOfH8Q%3D%3D&trackingId=nhcridgc07hnR9nRCyoyYg%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=XULSFE81Y75z9mc3VwjMfA%3D%3D&geoId=102713980&f_TPR=r604800&f_AL=true
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4495037655&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=QL9proAY9P7ZybH3LOfH8Q%3D%3D&trackingId=nhcridgc07hnR9nRCyoyYg%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=XULSFE81Y75z9mc3VwjMfA%3D%3D&geoId=102713980&f_TPR=r604800&f_AL=true
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
