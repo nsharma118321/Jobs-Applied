@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-01T16:16:29.685Z
+- **Applied date:** 2026-12-01T17:03:33.227Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4496308873&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=xQaZuUfdRKGRX%2FEA2iQxWw%3D%3D&trackingId=i91UW6IWpVgvu9d4qY38LQ%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=XULSFE81Y75z9mc3VwjMfA%3D%3D&start=50&geoId=102713980&f_TPR=r604800&f_AL=true
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4496308873&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=xQaZuUfdRKGRX%2FEA2iQxWw%3D%3D&trackingId=i91UW6IWpVgvu9d4qY38LQ%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=XULSFE81Y75z9mc3VwjMfA%3D%3D&start=50&geoId=102713980&f_TPR=r604800&f_AL=true
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4474023780&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=qMZHhhFBkeTXyNRPoKw5yQ%3D%3D&trackingId=FS4JdY6xCVfEIg%2BAmRe04w%3D%3D&keywords=data%20scientist%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000062224028433
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4474023780&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=qMZHhhFBkeTXyNRPoKw5yQ%3D%3D&trackingId=FS4JdY6xCVfEIg%2BAmRe04w%3D%3D&keywords=data%20scientist%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000062224028433
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
