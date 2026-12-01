@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-1bdd6121416acb87b53d",
+      "title": "Data Scientist",
+      "company": "Syngenta Group",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://jobs.smartrecruiters.com/SyngentaGroup/744000162028319-data-scientist?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73",
+      "portalUrl": "https://jobs.smartrecruiters.com/SyngentaGroup/744000162028319-data-scientist?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-01T13:47:04.678Z",
+      "jobDescription": "# Data Scientist\n\n- **Company:** Syngenta Group\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-01T13:47:04.678Z\n- **Licensed sponsor:** \n- **Original posting:** https://jobs.smartrecruiters.com/SyngentaGroup/744000162028319-data-scientist?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73\n- **Application portal:** https://jobs.smartrecruiters.com/SyngentaGroup/744000162028319-data-scientist?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nPosition Summary:Lead DS and ML predictive analytics solutions, owning technical strategy and delivery for data science projects of varying complexity.Serve as technical lead for data science squads — driving architecture decisions, code quality standards, and delivery excellence across the team.Bri...\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/data_scientist_syngenta_group.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-e4e57fe659f3928e12de",
       "title": "Analyst-Data Science",
       "company": "American Express",
