@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-01T17:16:07.219Z
+- **Applied date:** 2026-12-01T17:22:55.744Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4492541445&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=qMZHhhFBkeTXyNRPoKw5yQ%3D%3D&trackingId=dEG%2BLFwAEET814AgPmFJ5g%3D%3D&keywords=data%20scientist%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000062224028433
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4492541445&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=qMZHhhFBkeTXyNRPoKw5yQ%3D%3D&trackingId=dEG%2BLFwAEET814AgPmFJ5g%3D%3D&keywords=data%20scientist%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000062224028433
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4464970397&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=qMZHhhFBkeTXyNRPoKw5yQ%3D%3D&trackingId=9qNJ5p%2BuqRQE40dU62euvQ%3D%3D&keywords=data%20scientist%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000062224028433
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4464970397&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=qMZHhhFBkeTXyNRPoKw5yQ%3D%3D&trackingId=9qNJ5p%2BuqRQE40dU62euvQ%3D%3D&keywords=data%20scientist%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000062224028433
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
