@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-01T17:09:15.318Z
+- **Applied date:** 2026-12-01T17:14:33.472Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4493993448&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=g8tK3UsnGndmTg0IO5Iwxw%3D%3D&trackingId=VcYuLzXABL%2Fcfc3NnD6E4Q%3D%3D&keywords=data%20scientist%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours%20banglore&origin=SEMANTIC_SEARCH_LANDING_PAGE&start=50
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4493993448&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=g8tK3UsnGndmTg0IO5Iwxw%3D%3D&trackingId=VcYuLzXABL%2Fcfc3NnD6E4Q%3D%3D&keywords=data%20scientist%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours%20banglore&origin=SEMANTIC_SEARCH_LANDING_PAGE&start=50
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4494808699&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=ZN1uZEm6iznM1KkYs3rVJw%3D%3D&trackingId=YInSbGm11UmDcQiAs4YMUw%3D%3D&keywords=data%20scientist%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours%20banglore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=dUKSsMelAb1tu8%2FklN%2FcvA%3D%3D&f_TPR=r86400
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4494808699&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=ZN1uZEm6iznM1KkYs3rVJw%3D%3D&trackingId=YInSbGm11UmDcQiAs4YMUw%3D%3D&keywords=data%20scientist%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours%20banglore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=dUKSsMelAb1tu8%2FklN%2FcvA%3D%3D&f_TPR=r86400
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
