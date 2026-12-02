@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-8f0884384dc6d08865b8",
+      "title": "Job Link - Career Opportunity",
+      "company": "Career Portal",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://jobs.myntra.com/jobs/6046451470?channel=TGlua2VkSW4=",
+      "portalUrl": "https://jobs.myntra.com/jobs/6046451470?channel=TGlua2VkSW4=",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-02T13:37:53.762Z",
+      "jobDescription": "# Job Link - Career Opportunity\n\n- **Company:** Career Portal\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-02T13:37:53.762Z\n- **Licensed sponsor:** \n- **Original posting:** https://jobs.myntra.com/jobs/6046451470?channel=TGlua2VkSW4=\n- **Application portal:** https://jobs.myntra.com/jobs/6046451470?channel=TGlua2VkSW4=\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/job_link_career_opportunity_career_portal.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-f005e62a0e0713e08c7c",
       "title": "Senior Data Scientist Client Analytics in Bengaluru, India | Publicis Groupe Holdings B.V",
       "company": "Senior Data Scientist Client Analytics in Bengaluru, India | Publicis Groupe Holdings B.V",
