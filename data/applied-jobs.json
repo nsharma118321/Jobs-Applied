@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-6fe08f573f7293725fab",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4496049693&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=xnYiBYqMxxknl2UPukyMpg%3D%3D&trackingId=9V%2FCbIWbuCd%2F%2B3cizDwVsQ%3D%3D&keywords=data%20scientist%20banglore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=N8TOA9ICFzXKykSPcsR9cQ%3D%3D&start=50&f_TPR=r604800",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4496049693&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=xnYiBYqMxxknl2UPukyMpg%3D%3D&trackingId=9V%2FCbIWbuCd%2F%2B3cizDwVsQ%3D%3D&keywords=data%20scientist%20banglore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=N8TOA9ICFzXKykSPcsR9cQ%3D%3D&start=50&f_TPR=r604800",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-02T18:57:57.015Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-02T18:57:57.015Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4496049693&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=xnYiBYqMxxknl2UPukyMpg%3D%3D&trackingId=9V%2FCbIWbuCd%2F%2B3cizDwVsQ%3D%3D&keywords=data%20scientist%20banglore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=N8TOA9ICFzXKykSPcsR9cQ%3D%3D&start=50&f_TPR=r604800\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4496049693&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=xnYiBYqMxxknl2UPukyMpg%3D%3D&trackingId=9V%2FCbIWbuCd%2F%2B3cizDwVsQ%3D%3D&keywords=data%20scientist%20banglore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=N8TOA9ICFzXKykSPcsR9cQ%3D%3D&start=50&f_TPR=r604800\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nToday’s top 9,000+ Data Scientist Banglore jobs in United States. Leverage your professional network, and get hired. New Data Scientist Banglore jobs added daily.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-e7814320d82080c62f3e",
       "title": "External job application",
       "company": "linkedin.com",
