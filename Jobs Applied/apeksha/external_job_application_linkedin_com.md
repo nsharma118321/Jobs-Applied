@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-02T16:16:29.003Z
+- **Applied date:** 2026-12-02T16:41:01.019Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4436941711&keywords=data%20scientist%20banglore&origin=SEMANTIC_SEARCH_LANDING_PAGE
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4436941711&keywords=data%20scientist%20banglore&origin=SEMANTIC_SEARCH_LANDING_PAGE
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4496927231&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=tMYw99VDCYIvkU%2F3B8Oyfg%3D%3D&trackingId=g7VC4DblLNNaOyxOQmbKpw%3D%3D&keywords=data%20scientist%20banglore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=h09%2F1EWbeRVcNvyOE3oNFg%3D%3D&f_TPR=r86400
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4496927231&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=tMYw99VDCYIvkU%2F3B8Oyfg%3D%3D&trackingId=g7VC4DblLNNaOyxOQmbKpw%3D%3D&keywords=data%20scientist%20banglore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=h09%2F1EWbeRVcNvyOE3oNFg%3D%3D&f_TPR=r86400
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
