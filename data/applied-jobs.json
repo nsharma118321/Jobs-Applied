@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-cc0cd59d3e68632e1529",
+      "title": "Meesho - Principal Data Scientist",
+      "company": "jobs.lever.co",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://jobs.lever.co/meesho/3d5bf582-493f-4298-b7de-e42a7d58a358",
+      "portalUrl": "https://jobs.lever.co/meesho/3d5bf582-493f-4298-b7de-e42a7d58a358",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-02T16:14:57.549Z",
+      "jobDescription": "# Meesho - Principal Data Scientist\n\n- **Company:** jobs.lever.co\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-02T16:14:57.549Z\n- **Licensed sponsor:** \n- **Original posting:** https://jobs.lever.co/meesho/3d5bf582-493f-4298-b7de-e42a7d58a358\n- **Application portal:** https://jobs.lever.co/meesho/3d5bf582-493f-4298-b7de-e42a7d58a358\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nAbout the Team Our Data Science team is the Avengers to Meesho’s S.H.I.E.L.D 🛡️. And why not? We are the ones who assemble during the toughest challenges and devise creative solutions, building intelligent systems for millions of our users looking at a thousand different categories of products. We’ve barely scratched the surface, and have amazing challenges in charting the future of commerce for Bharat. About the Role As a Principal Data Scientist in our AdTech team, you’ll drive innovation in our advertising platform using advanced machine learning and statistical methods. You’ll tackle complex problems in real-time bidding, ad ranking optimization, budget efficiency, and performance measurement that directly impact our business’s bottom line. This role requires technical excellence and business acumen and you’ll collaborate with cross-functional teams to transform data insights into actionable strategies that enhance our advertising ecosystem.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/meesho_principal_data_scientist_jobs_lever_co.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-c1115ebc12030e71244c",
       "title": "Indeed Apply",
       "company": "smartapply.indeed.com",
