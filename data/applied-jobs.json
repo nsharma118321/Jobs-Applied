@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-4aa77bcbfd75ff56a7fe",
+      "title": "Data Scientist-707576 - Vacancies - People & Culture - IMI plc",
+      "company": "IMI plc",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.imiplc.com/en/people-culture/vacancies/data-scientist-707576/",
+      "portalUrl": "https://www.imiplc.com/en/people-culture/vacancies/data-scientist-707576/",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-02T13:23:37.807Z",
+      "jobDescription": "# Data Scientist-707576 - Vacancies - People & Culture - IMI plc\n\n- **Company:** IMI plc\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-02T13:23:37.807Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.imiplc.com/en/people-culture/vacancies/data-scientist-707576/\n- **Application portal:** https://www.imiplc.com/en/people-culture/vacancies/data-scientist-707576/\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/data_scientist_707576_vacancies_people_culture_imi_plc_imi_plc.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-761ddd6178c165d6409c",
       "title": "Growth Data Scientist - LotusFlare",
       "company": "LotusFlare",
