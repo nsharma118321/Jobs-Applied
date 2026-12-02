@@ -3,10 +3,10 @@
 - **Company:** metyisag.recruitee.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-10-16T07:48:04.519Z
+- **Applied date:** 2026-12-02T16:21:42.665Z
 - **Licensed sponsor:** 
-- **Original posting:** https://metyisag.recruitee.com/o/associate-data-scientist?source=LinkedIn
-- **Application portal:** https://metyisag.recruitee.com/o/associate-data-scientist?source=LinkedIn
+- **Original posting:** https://metyisag.recruitee.com/o/associate-data-scientist?source=Indeed
+- **Application portal:** https://metyisag.recruitee.com/o/associate-data-scientist?source=Indeed
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
