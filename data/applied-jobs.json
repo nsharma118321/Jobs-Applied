@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-dbd829601bc56937b697",
+      "title": "Data Scientist with LLM and ML - AscentHR",
+      "company": "AscentHR",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://ascent-hr.com/careers-archive/data-scientist-with-llm-and-ml/",
+      "portalUrl": "https://ascent-hr.com/careers-archive/data-scientist-with-llm-and-ml/",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-02T15:48:19.984Z",
+      "jobDescription": "# Data Scientist with LLM and ML - AscentHR\n\n- **Company:** AscentHR\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-02T15:48:19.984Z\n- **Licensed sponsor:** \n- **Original posting:** https://ascent-hr.com/careers-archive/data-scientist-with-llm-and-ml/\n- **Application portal:** https://ascent-hr.com/careers-archive/data-scientist-with-llm-and-ml/\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/data_scientist_with_llm_and_ml_ascenthr_ascenthr.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-779b620815679a226ddf",
       "title": "External job application",
       "company": "ag.wd3.myworkdayjobs.com",
