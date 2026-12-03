@@ -3,13 +3,13 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-02T19:02:28.054Z
+- **Applied date:** 2026-12-03T16:38:05.047Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4493452882&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=PTq6nWLo%2FaAdh%2FuGsy2SAg%3D%3D&trackingId=J4xn6HU6HZThBFvFZgLjTw%3D%3D&keywords=data%20scientist%20banglore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=N8TOA9ICFzXKykSPcsR9cQ%3D%3D&start=125&f_TPR=r604800
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4493452882&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=PTq6nWLo%2FaAdh%2FuGsy2SAg%3D%3D&trackingId=J4xn6HU6HZThBFvFZgLjTw%3D%3D&keywords=data%20scientist%20banglore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=N8TOA9ICFzXKykSPcsR9cQ%3D%3D&start=125&f_TPR=r604800
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4495479455&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=o7Hz2f%2BvAq3P7IlYPfFuqA%3D%3D&trackingId=5icEv9RNV%2B8QcFcimdobdw%3D%3D&keywords=data%20scientist&origin=SEMANTIC_SEARCH_LANDING_PAGE
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4495479455&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=o7Hz2f%2BvAq3P7IlYPfFuqA%3D%3D&trackingId=5icEv9RNV%2B8QcFcimdobdw%3D%3D&keywords=data%20scientist&origin=SEMANTIC_SEARCH_LANDING_PAGE
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
 ## Job description captured at application time
 
-Today’s top 9,000+ Data Scientist Banglore jobs in United States. Leverage your professional network, and get hired. New Data Scientist Banglore jobs added daily.
+The full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.
