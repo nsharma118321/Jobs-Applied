@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-c7f3c2bbeaaa81773b8c",
+      "title": "careers | Data Scientist",
+      "company": "aienterprise.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.aienterprise.com/careers/datascientist",
+      "portalUrl": "https://www.aienterprise.com/careers/datascientist",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-03T12:07:05.524Z",
+      "jobDescription": "# careers | Data Scientist\n\n- **Company:** aienterprise.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-03T12:07:05.524Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.aienterprise.com/careers/datascientist\n- **Application portal:** https://www.aienterprise.com/careers/datascientist\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/careers_data_scientist_aienterprise_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-09b461f3bf89323897c6",
       "title": "Job Search India | Indeed",
       "company": "in.indeed.com",
