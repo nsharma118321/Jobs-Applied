@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-02T13:57:31.334Z
+- **Applied date:** 2026-12-03T09:00:38.847Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4451210421&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=9tBu7aLN2A0giW4A8IjYCg%3D%3D&trackingId=5Twb6xAOWTXxrDeKfeuuDQ%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=ZaJjUdPUMAM9VFum3lVzzA%3D%3D&start=25&geoId=102713980&f_TPR=r86400
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4451210421&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=9tBu7aLN2A0giW4A8IjYCg%3D%3D&trackingId=5Twb6xAOWTXxrDeKfeuuDQ%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=ZaJjUdPUMAM9VFum3lVzzA%3D%3D&start=25&geoId=102713980&f_TPR=r86400
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4496927231&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=rg99JH0FoSg%2B3YO%2BwTAB7w%3D%3D&trackingId=PdXLZWlgYPcczcGQqSBrwA%3D%3D&keywords=data%20scientist%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000062224028433&f_TPR=r604800
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4496927231&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=rg99JH0FoSg%2B3YO%2BwTAB7w%3D%3D&trackingId=PdXLZWlgYPcczcGQqSBrwA%3D%3D&keywords=data%20scientist%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000062224028433&f_TPR=r604800
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
