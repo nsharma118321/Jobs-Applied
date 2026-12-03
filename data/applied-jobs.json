@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-2d4c7971c69e3c3e2bfe",
+      "title": "External job application",
+      "company": "smartapply.indeed.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://smartapply.indeed.com/beta/indeedapply/applybyapplyablejobid?indeedApplyableJobId=6fe0d392-1672-4895-8d3e-89c0496ae246-ZnJhcHJvZDE&iaUid=1k8tqf7fihbu8803&from=hp&pingbackUrl=https%3A%2F%2Fgdc.indeed.com%2Fconv%2ForgIndApp%3Fco%3DIN%26vjtk%3D1k8tqf70shc7t800%26jk%3D1a5745fb6bf2efef%26mvj%3D0%26asub%3Dmob-norsvp-noapply%26acct_key%3D7e37e869b75b5fdb%26tk%3D1k8tqetaphn2g800%26trk.origin%3Djobsearch%26sj%3D1%26vjfrom%3Dhp%26advn%3D6376093016866995%26adid%3D463791826%26xkcb%3DSoA-6_M2bd80d1gfT70KbzkdCdPP%26astse%3D907d7a61914422be%26assa%3D9982&spn=1",
+      "portalUrl": "https://smartapply.indeed.com/beta/indeedapply/applybyapplyablejobid?indeedApplyableJobId=6fe0d392-1672-4895-8d3e-89c0496ae246-ZnJhcHJvZDE&iaUid=1k8tqf7fihbu8803&from=hp&pingbackUrl=https%3A%2F%2Fgdc.indeed.com%2Fconv%2ForgIndApp%3Fco%3DIN%26vjtk%3D1k8tqf70shc7t800%26jk%3D1a5745fb6bf2efef%26mvj%3D0%26asub%3Dmob-norsvp-noapply%26acct_key%3D7e37e869b75b5fdb%26tk%3D1k8tqetaphn2g800%26trk.origin%3Djobsearch%26sj%3D1%26vjfrom%3Dhp%26advn%3D6376093016866995%26adid%3D463791826%26xkcb%3DSoA-6_M2bd80d1gfT70KbzkdCdPP%26astse%3D907d7a61914422be%26assa%3D9982&spn=1",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-03T11:28:04.926Z",
+      "jobDescription": "# External job application\n\n- **Company:** smartapply.indeed.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-03T11:28:04.926Z\n- **Licensed sponsor:** \n- **Original posting:** https://smartapply.indeed.com/beta/indeedapply/applybyapplyablejobid?indeedApplyableJobId=6fe0d392-1672-4895-8d3e-89c0496ae246-ZnJhcHJvZDE&iaUid=1k8tqf7fihbu8803&from=hp&pingbackUrl=https%3A%2F%2Fgdc.indeed.com%2Fconv%2ForgIndApp%3Fco%3DIN%26vjtk%3D1k8tqf70shc7t800%26jk%3D1a5745fb6bf2efef%26mvj%3D0%26asub%3Dmob-norsvp-noapply%26acct_key%3D7e37e869b75b5fdb%26tk%3D1k8tqetaphn2g800%26trk.origin%3Djobsearch%26sj%3D1%26vjfrom%3Dhp%26advn%3D6376093016866995%26adid%3D463791826%26xkcb%3DSoA-6_M2bd80d1gfT70KbzkdCdPP%26astse%3D907d7a61914422be%26assa%3D9982&spn=1\n- **Application portal:** https://smartapply.indeed.com/beta/indeedapply/applybyapplyablejobid?indeedApplyableJobId=6fe0d392-1672-4895-8d3e-89c0496ae246-ZnJhcHJvZDE&iaUid=1k8tqf7fihbu8803&from=hp&pingbackUrl=https%3A%2F%2Fgdc.indeed.com%2Fconv%2ForgIndApp%3Fco%3DIN%26vjtk%3D1k8tqf70shc7t800%26jk%3D1a5745fb6bf2efef%26mvj%3D0%26asub%3Dmob-norsvp-noapply%26acct_key%3D7e37e869b75b5fdb%26tk%3D1k8tqetaphn2g800%26trk.origin%3Djobsearch%26sj%3D1%26vjfrom%3Dhp%26advn%3D6376093016866995%26adid%3D463791826%26xkcb%3DSoA-6_M2bd80d1gfT70KbzkdCdPP%26astse%3D907d7a61914422be%26assa%3D9982&spn=1\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_smartapply_indeed_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-78b1db78fe193e05fde1",
       "title": "Senior Data Scientist",
       "company": "jiostar.wd102.myworkdayjobs.com",
