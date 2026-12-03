@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-59ad2206446f9560912f",
+      "title": "External job application",
+      "company": "in.indeed.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://in.indeed.com/jobs?q=data+scientist&l=Bengaluru%2C+Karnataka&from=searchOnHP%2Cwhatautocomplete%2CwhatautocompleteSourceStandard%2Cwhereautocomplete&vjk=ef0ec93c143a693d",
+      "portalUrl": "https://in.indeed.com/jobs?q=data+scientist&l=Bengaluru%2C+Karnataka&from=searchOnHP%2Cwhatautocomplete%2CwhatautocompleteSourceStandard%2Cwhereautocomplete&vjk=ef0ec93c143a693d",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-03T16:05:46.372Z",
+      "jobDescription": "# External job application\n\n- **Company:** in.indeed.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-03T16:05:46.372Z\n- **Licensed sponsor:** \n- **Original posting:** https://in.indeed.com/jobs?q=data+scientist&l=Bengaluru%2C+Karnataka&from=searchOnHP%2Cwhatautocomplete%2CwhatautocompleteSourceStandard%2Cwhereautocomplete&vjk=ef0ec93c143a693d\n- **Application portal:** https://in.indeed.com/jobs?q=data+scientist&l=Bengaluru%2C+Karnataka&from=searchOnHP%2Cwhatautocomplete%2CwhatautocompleteSourceStandard%2Cwhereautocomplete&vjk=ef0ec93c143a693d\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_in_indeed_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-3adb93d60d2b54d61fc7",
       "title": "800 Data Scientist Job Vacancies in Bengaluru, Karnataka | Indeed",
       "company": "in.indeed.com",
