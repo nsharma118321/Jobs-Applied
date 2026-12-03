@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-c89d75aede965ec054da",
+      "title": "Indeed Apply",
+      "company": "smartapply.indeed.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://smartapply.indeed.com/beta/indeedapply/form/resume-selection-module",
+      "portalUrl": "https://smartapply.indeed.com/beta/indeedapply/form/resume-selection-module",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-03T16:37:27.023Z",
+      "jobDescription": "# Indeed Apply\n\n- **Company:** smartapply.indeed.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-03T16:37:27.023Z\n- **Licensed sponsor:** \n- **Original posting:** https://smartapply.indeed.com/beta/indeedapply/form/resume-selection-module\n- **Application portal:** https://smartapply.indeed.com/beta/indeedapply/form/resume-selection-module\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/indeed_apply_smartapply_indeed_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-54ad699d0f448d893d72",
       "title": "Sign In | Indeed Accounts",
       "company": "in.indeed.com",
