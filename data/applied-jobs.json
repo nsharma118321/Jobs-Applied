@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-ff08c43b54e817b0f7ed",
+      "title": "Indeed Apply",
+      "company": "smartapply.indeed.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://smartapply.indeed.com/beta/indeedapply/form/post-apply",
+      "portalUrl": "https://smartapply.indeed.com/beta/indeedapply/form/post-apply",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-03T11:29:41.514Z",
+      "jobDescription": "# Indeed Apply\n\n- **Company:** smartapply.indeed.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-03T11:29:41.514Z\n- **Licensed sponsor:** \n- **Original posting:** https://smartapply.indeed.com/beta/indeedapply/form/post-apply\n- **Application portal:** https://smartapply.indeed.com/beta/indeedapply/form/post-apply\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/indeed_apply_smartapply_indeed_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-2d4c7971c69e3c3e2bfe",
       "title": "External job application",
       "company": "smartapply.indeed.com",
