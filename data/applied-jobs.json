@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-b63b7508eb57346022d8",
+      "title": "External job application",
+      "company": "in.indeed.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://in.indeed.com/jobs?q=data+scientist&l=Bengaluru%2C+Karnataka&radius=25&from=searchOnHP%2Cwhatautocomplete%2CwhatautocompleteSourceStandard%2Cwhereautocomplete&start=10&vjk=80c91bd7ef99e956",
+      "portalUrl": "https://in.indeed.com/jobs?q=data+scientist&l=Bengaluru%2C+Karnataka&radius=25&from=searchOnHP%2Cwhatautocomplete%2CwhatautocompleteSourceStandard%2Cwhereautocomplete&start=10&vjk=80c91bd7ef99e956",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-03T16:13:50.741Z",
+      "jobDescription": "# External job application\n\n- **Company:** in.indeed.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-03T16:13:50.741Z\n- **Licensed sponsor:** \n- **Original posting:** https://in.indeed.com/jobs?q=data+scientist&l=Bengaluru%2C+Karnataka&radius=25&from=searchOnHP%2Cwhatautocomplete%2CwhatautocompleteSourceStandard%2Cwhereautocomplete&start=10&vjk=80c91bd7ef99e956\n- **Application portal:** https://in.indeed.com/jobs?q=data+scientist&l=Bengaluru%2C+Karnataka&radius=25&from=searchOnHP%2Cwhatautocomplete%2CwhatautocompleteSourceStandard%2Cwhereautocomplete&start=10&vjk=80c91bd7ef99e956\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_in_indeed_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-8ea9b6cf650a9040f5b6",
       "title": "External job application",
       "company": "in.indeed.com",
