@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-9f037327d79e9d2973bf",
+      "title": "Job Search India | Indeed",
+      "company": "in.indeed.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://in.indeed.com/?vjk=57807b70e55d9923",
+      "portalUrl": "https://in.indeed.com/?vjk=57807b70e55d9923",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-03T11:48:21.161Z",
+      "jobDescription": "# Job Search India | Indeed\n\n- **Company:** in.indeed.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-03T11:48:21.161Z\n- **Licensed sponsor:** \n- **Original posting:** https://in.indeed.com/?vjk=57807b70e55d9923\n- **Application portal:** https://in.indeed.com/?vjk=57807b70e55d9923\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nWith Indeed, you can search millions of jobs online to find the next step in your career. With tools for job search, resumes, company reviews and more, were with you every step of the way.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/job_search_india_indeed_in_indeed_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-183b1b53154181821085",
       "title": "Metyis AG - Associate Data Scientist - Application",
       "company": "metyisag.recruitee.com",
