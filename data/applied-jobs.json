@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-65f4b91203a81d5ddd3d",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4498119757&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=rg99JH0FoSg%2B3YO%2BwTAB7w%3D%3D&trackingId=IviR%2F0EJ6cNZf8Z0ZvFXow%3D%3D&keywords=data%20scientist%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000062224028433&f_TPR=r604800",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4498119757&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=rg99JH0FoSg%2B3YO%2BwTAB7w%3D%3D&trackingId=IviR%2F0EJ6cNZf8Z0ZvFXow%3D%3D&keywords=data%20scientist%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000062224028433&f_TPR=r604800",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-03T09:19:10.004Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-03T09:19:10.004Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4498119757&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=rg99JH0FoSg%2B3YO%2BwTAB7w%3D%3D&trackingId=IviR%2F0EJ6cNZf8Z0ZvFXow%3D%3D&keywords=data%20scientist%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000062224028433&f_TPR=r604800\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4498119757&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=rg99JH0FoSg%2B3YO%2BwTAB7w%3D%3D&trackingId=IviR%2F0EJ6cNZf8Z0ZvFXow%3D%3D&keywords=data%20scientist%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000062224028433&f_TPR=r604800\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-dd852e47329b43e3b17f",
       "title": "Data Scientist | Ascendion",
       "company": "jobs.ascendion.com",
