@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-295c98cd15a2d6cad521",
+      "title": "Applied Scientist II, Advertising Trust",
+      "company": "amazon.jobs",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.amazon.jobs/en-gb/jobs/10611891/applied-scientist-ii-advertising-trust?cmpid=DA_INAD200785B",
+      "portalUrl": "https://www.amazon.jobs/en-gb/jobs/10611891/applied-scientist-ii-advertising-trust?cmpid=DA_INAD200785B",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-04T14:15:48.876Z",
+      "jobDescription": "# Applied Scientist II, Advertising Trust\n\n- **Company:** amazon.jobs\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-04T14:15:48.876Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.amazon.jobs/en-gb/jobs/10611891/applied-scientist-ii-advertising-trust?cmpid=DA_INAD200785B\n- **Application portal:** https://www.amazon.jobs/en-gb/jobs/10611891/applied-scientist-ii-advertising-trust?cmpid=DA_INAD200785B\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nExplore corporate jobs and career programs at Amazon, from full-time roles to internships. Join our global teams and create a better future for our customers.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/applied_scientist_ii_advertising_trust_amazon_jobs.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-f062d88727a1d86bee4b",
       "title": "Data Engineer in Bengaluru, Karnataka, India | Research & Development at Siemens Healthineers",
       "company": "Siemens Healthineers",
