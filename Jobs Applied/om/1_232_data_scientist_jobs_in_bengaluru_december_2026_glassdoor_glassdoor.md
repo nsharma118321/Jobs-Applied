@@ -3,10 +3,10 @@
 - **Company:** Glassdoor
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-04T14:46:26.500Z
+- **Applied date:** 2026-12-04T14:48:21.118Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.glassdoor.co.in/Job/bengaluru-data-scientist-jobs-SRCH_IL.0,9_IC2940587_KO10,24.htm?jl=1010336758402
-- **Application portal:** https://www.glassdoor.co.in/Job/bengaluru-data-scientist-jobs-SRCH_IL.0,9_IC2940587_KO10,24.htm?jl=1010336758402
+- **Original posting:** https://www.glassdoor.co.in/Job/bengaluru-data-scientist-jobs-SRCH_IL.0,9_IC2940587_KO10,24.htm?jl=1010325727295
+- **Application portal:** https://www.glassdoor.co.in/Job/bengaluru-data-scientist-jobs-SRCH_IL.0,9_IC2940587_KO10,24.htm?jl=1010325727295
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
