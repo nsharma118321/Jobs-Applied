@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-e5e34dced517134c5422",
+      "title": "Talview Careers - Let's Grow Together",
+      "company": "careers.talview.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://careers.talview.com/?job=3996000",
+      "portalUrl": "https://careers.talview.com/?job=3996000",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-04T08:48:05.918Z",
+      "jobDescription": "# Talview Careers - Let's Grow Together\n\n- **Company:** careers.talview.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-04T08:48:05.918Z\n- **Licensed sponsor:** \n- **Original posting:** https://careers.talview.com/?job=3996000\n- **Application portal:** https://careers.talview.com/?job=3996000\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nDo you want to be a part of a rapidly growing community of curious minds? Explore career opportunities in Talview and apply for the job that you want.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/talview_careers_let_s_grow_together_careers_talview_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-14ad2ffc95b6445700fb",
       "title": "Data Scientist position open in AntWorks | An Intelligent Document Processing - IDP and Document Automation Company - AntWorks",
       "company": "AntWorks",
