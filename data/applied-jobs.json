@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-14ad2ffc95b6445700fb",
+      "title": "Data Scientist position open in AntWorks | An Intelligent Document Processing - IDP and Document Automation Company - AntWorks",
+      "company": "AntWorks",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.ant.works/jobs/23423-data-science-manager/",
+      "portalUrl": "https://www.ant.works/jobs/23423-data-science-manager/",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-04T08:37:27.761Z",
+      "jobDescription": "# Data Scientist position open in AntWorks | An Intelligent Document Processing - IDP and Document Automation Company - AntWorks\n\n- **Company:** AntWorks\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-04T08:37:27.761Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.ant.works/jobs/23423-data-science-manager/\n- **Application portal:** https://www.ant.works/jobs/23423-data-science-manager/\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nOpen position at AntWorks for Data Scientist. Role Objective We are seeking a highly skilled and experienced Data Scientist to join our team. The ideal candidate will have 3-5 years of experience in data science, with a strong background in Deep Learning, Natural Language Processing (NLP), and Generative AI (GenAI). You will be responsible for developing and implementing advanced data models, algorithms,\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/data_scientist_position_open_in_antworks_an_intelligent_document_processing_idp_and_docume_antworks.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-ff526bd2ef46f6e80e97",
       "title": "Data Science Consultant II (Predictive Modeling, ML)",
       "company": "jda.wd5.myworkdayjobs.com",
