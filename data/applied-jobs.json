@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-946d475080716f57a7ad",
+      "title": "External job application",
+      "company": "glassdoor.co.in",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.glassdoor.co.in/Job/bengaluru-data-scientist-jobs-SRCH_IL.0,9_IC2940587_KO10,24.htm?jl=1010270007467",
+      "portalUrl": "https://www.glassdoor.co.in/Job/bengaluru-data-scientist-jobs-SRCH_IL.0,9_IC2940587_KO10,24.htm?jl=1010270007467",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-04T14:50:34.650Z",
+      "jobDescription": "# External job application\n\n- **Company:** glassdoor.co.in\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-04T14:50:34.650Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.glassdoor.co.in/Job/bengaluru-data-scientist-jobs-SRCH_IL.0,9_IC2940587_KO10,24.htm?jl=1010270007467\n- **Application portal:** https://www.glassdoor.co.in/Job/bengaluru-data-scientist-jobs-SRCH_IL.0,9_IC2940587_KO10,24.htm?jl=1010270007467\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nSearch Data scientist jobs in Bengaluru with company ratings and salaries. 1,227 open jobs for Data scientist in Bengaluru.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_glassdoor_co_in.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-1753345b716182d93539",
       "title": "External job application",
       "company": "glassdoor.co.in",
