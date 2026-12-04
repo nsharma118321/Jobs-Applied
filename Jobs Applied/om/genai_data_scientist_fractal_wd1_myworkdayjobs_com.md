@@ -3,10 +3,10 @@
 - **Company:** fractal.wd1.myworkdayjobs.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-10-30T10:50:00.085Z
+- **Applied date:** 2026-12-04T14:53:44.175Z
 - **Licensed sponsor:** 
-- **Original posting:** https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/GenAI-Data-Scientist_SR-45840?source=LinkedIn
-- **Application portal:** https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/GenAI-Data-Scientist_SR-45840?source=LinkedIn
+- **Original posting:** https://fractal.wd1.myworkdayjobs.com/en-US/Careers/job/Bengaluru/GenAI-Data-Scientist_SR-45840
+- **Application portal:** https://fractal.wd1.myworkdayjobs.com/en-US/Careers/job/Bengaluru/GenAI-Data-Scientist_SR-45840
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
