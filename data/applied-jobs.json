@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-e630aafd892074652c4d",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4497381711&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=C%2BtDE%2BkRwLu6CH7llpMijg%3D%3D&trackingId=6jbbpVPbSO3uZlT6rNQpcA%3D%3D&keywords=data%20scientist%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000188224342043&f_TPR=r86400",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4497381711&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=C%2BtDE%2BkRwLu6CH7llpMijg%3D%3D&trackingId=6jbbpVPbSO3uZlT6rNQpcA%3D%3D&keywords=data%20scientist%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000188224342043&f_TPR=r86400",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-04T08:19:21.555Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-04T08:19:21.555Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4497381711&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=C%2BtDE%2BkRwLu6CH7llpMijg%3D%3D&trackingId=6jbbpVPbSO3uZlT6rNQpcA%3D%3D&keywords=data%20scientist%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000188224342043&f_TPR=r86400\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4497381711&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=C%2BtDE%2BkRwLu6CH7llpMijg%3D%3D&trackingId=6jbbpVPbSO3uZlT6rNQpcA%3D%3D&keywords=data%20scientist%20banglore&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=112565523&distance=25.000188224342043&f_TPR=r86400\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-253a0adf840e34d53a66",
       "title": "External job application",
       "company": "linkedin.com",
