@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-1176c84a7c1f3ccbf1bb",
+      "title": "Career",
+      "company": "Locus IT Services Pvt. Ltd.",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://locusit.com/career/",
+      "portalUrl": "https://locusit.com/career/",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-04T09:21:35.303Z",
+      "jobDescription": "# Career\n\n- **Company:** Locus IT Services Pvt. Ltd.\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-04T09:21:35.303Z\n- **Licensed sponsor:** \n- **Original posting:** https://locusit.com/career/\n- **Application portal:** https://locusit.com/career/\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nCheck all the openings including the Human Resources, Sales & Marketing as well as Learning & Developments!!\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/career_locus_it_services_pvt_ltd.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-939e9028a909e6f677a1",
       "title": "Job Search India | Indeed",
       "company": "in.indeed.com",
