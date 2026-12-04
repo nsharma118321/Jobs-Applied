@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-1837bc0dff6d5b785a49",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4498526982&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=UEeKxsEoFBiKiZX18a2grw%3D%3D&trackingId=cMT6O82afdm3wemGKI1F3Q%3D%3D&keywords=data%20scientist&origin=SEMANTIC_SEARCH_LANDING_PAGE",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4498526982&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=UEeKxsEoFBiKiZX18a2grw%3D%3D&trackingId=cMT6O82afdm3wemGKI1F3Q%3D%3D&keywords=data%20scientist&origin=SEMANTIC_SEARCH_LANDING_PAGE",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-04T16:20:16.568Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-04T16:20:16.568Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4498526982&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=UEeKxsEoFBiKiZX18a2grw%3D%3D&trackingId=cMT6O82afdm3wemGKI1F3Q%3D%3D&keywords=data%20scientist&origin=SEMANTIC_SEARCH_LANDING_PAGE\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4498526982&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=UEeKxsEoFBiKiZX18a2grw%3D%3D&trackingId=cMT6O82afdm3wemGKI1F3Q%3D%3D&keywords=data%20scientist&origin=SEMANTIC_SEARCH_LANDING_PAGE\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-dd0208b483767fe2e342",
       "title": "External job application",
       "company": "linkedin.com",
