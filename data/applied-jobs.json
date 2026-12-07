@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-274d97c0e1b2855fa941",
+      "title": "Sign In | Indeed Accounts",
+      "company": "in.indeed.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://in.indeed.com/jobs?q=Data+Scientist&l=Bangalore%2C+Karnataka&radius=25&from=searchOnDesktopSerp&start=30&vjk=adb4d18a9c7d5ff6",
+      "portalUrl": "https://in.indeed.com/jobs?q=Data+Scientist&l=Bangalore%2C+Karnataka&radius=25&from=searchOnDesktopSerp&start=30&vjk=adb4d18a9c7d5ff6",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-07T10:32:06.199Z",
+      "jobDescription": "# Sign In | Indeed Accounts\n\n- **Company:** in.indeed.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-07T10:32:06.199Z\n- **Licensed sponsor:** \n- **Original posting:** https://in.indeed.com/jobs?q=Data+Scientist&l=Bangalore%2C+Karnataka&radius=25&from=searchOnDesktopSerp&start=30&vjk=adb4d18a9c7d5ff6\n- **Application portal:** https://in.indeed.com/jobs?q=Data+Scientist&l=Bangalore%2C+Karnataka&radius=25&from=searchOnDesktopSerp&start=30&vjk=adb4d18a9c7d5ff6\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/sign_in_indeed_accounts_in_indeed_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-cc56f1299ae92b73999f",
       "title": "Sign In | Indeed Accounts",
       "company": "in.indeed.com",
