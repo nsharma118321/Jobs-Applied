@@ -3,10 +3,10 @@
 - **Company:** eBay
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-02T16:56:31.536Z
+- **Applied date:** 2026-12-07T10:51:11.629Z
 - **Licensed sponsor:** 
-- **Original posting:** https://jobs.ebayinc.com/us/en/job/R0077651/Data-Scientist?source=Indeed
-- **Application portal:** https://jobs.ebayinc.com/us/en/job/R0077651/Data-Scientist?source=Indeed
+- **Original posting:** https://jobs.ebayinc.com/us/en/job/R0077650/Data-Scientist?source=Indeed
+- **Application portal:** https://jobs.ebayinc.com/us/en/job/R0077650/Data-Scientist?source=Indeed
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
