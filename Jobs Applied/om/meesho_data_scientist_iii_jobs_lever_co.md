@@ -3,10 +3,10 @@
 - **Company:** jobs.lever.co
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-10-13T14:17:39.160Z
+- **Applied date:** 2026-12-07T10:03:24.830Z
 - **Licensed sponsor:** 
-- **Original posting:** https://jobs.lever.co/meesho/489fe662-5d28-4305-953e-91ee21e8538c/apply
-- **Application portal:** https://jobs.lever.co/meesho/489fe662-5d28-4305-953e-91ee21e8538c/apply
+- **Original posting:** https://jobs.lever.co/meesho/489fe662-5d28-4305-953e-91ee21e8538c
+- **Application portal:** https://jobs.lever.co/meesho/489fe662-5d28-4305-953e-91ee21e8538c
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
