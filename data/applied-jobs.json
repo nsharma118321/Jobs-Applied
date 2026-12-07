@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-5c50ba000a6e095612d4",
+      "title": "Contact",
+      "company": "Locus IT Services Pvt. Ltd.",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://locusit.com/contact/",
+      "portalUrl": "https://locusit.com/contact/",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-07T10:12:58.344Z",
+      "jobDescription": "# Contact\n\n- **Company:** Locus IT Services Pvt. Ltd.\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-07T10:12:58.344Z\n- **Licensed sponsor:** \n- **Original posting:** https://locusit.com/contact/\n- **Application portal:** https://locusit.com/contact/\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nMeet your consulting partner for Data Science & Analytics, Data Warehousing & Business Intelligence Partner from Bangalore, India\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/contact_locus_it_services_pvt_ltd.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-dbeaaad7f9462df9a743",
       "title": "Meesho - Data Scientist III",
       "company": "jobs.lever.co",
