@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-64b615a763fe7a83472e",
+      "title": "Data Scientist",
+      "company": "jobs.narayanahealth.org",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://jobs.narayanahealth.org/NH-India/job/Bangalore-Data-Scientist-KA-560099/61602444/",
+      "portalUrl": "https://jobs.narayanahealth.org/NH-India/job/Bangalore-Data-Scientist-KA-560099/61602444/",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-07T10:34:53.862Z",
+      "jobDescription": "# Data Scientist\n\n- **Company:** jobs.narayanahealth.org\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-07T10:34:53.862Z\n- **Licensed sponsor:** \n- **Original posting:** https://jobs.narayanahealth.org/NH-India/job/Bangalore-Data-Scientist-KA-560099/61602444/\n- **Application portal:** https://jobs.narayanahealth.org/NH-India/job/Bangalore-Data-Scientist-KA-560099/61602444/\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/data_scientist_jobs_narayanahealth_org.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-bccd9becd41cf1e6bda2",
       "title": "Sign In | Indeed Accounts",
       "company": "in.indeed.com",
