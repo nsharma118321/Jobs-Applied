@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-08T17:05:01.162Z
+- **Applied date:** 2026-12-08T17:07:30.779Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4432525788/?companyName=StockGro&refId=hF7G8tMb4mwmNaH5AuOvnA%3D%3D&trackingId=JDkJQwXuW2SKbZkkTNxa2Q%3D%3D&applicantTrackingSystemName=LinkedIn
-- **Application portal:** https://www.linkedin.com/jobs/view/4432525788/?companyName=StockGro&refId=hF7G8tMb4mwmNaH5AuOvnA%3D%3D&trackingId=JDkJQwXuW2SKbZkkTNxa2Q%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4490427552&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=hF7G8tMb4mwmNaH5AuOvnA%3D%3D&trackingId=G9C4aut2bePV1yOq2x%2B6IA%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=25&geoId=112565523&distance=25.00044022496926&f_TPR=r604800&f_AL=true
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4490427552&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=hF7G8tMb4mwmNaH5AuOvnA%3D%3D&trackingId=G9C4aut2bePV1yOq2x%2B6IA%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=25&geoId=112565523&distance=25.00044022496926&f_TPR=r604800&f_AL=true
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
