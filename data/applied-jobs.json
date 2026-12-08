@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-31cfc90180888a358e5f",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4498135061/?companyName=Indofast+Energy&refId=20%2Bz4jNa%2FpxVuG7i9qjvQA%3D%3D&trackingId=ZqPImvL2rngmWt7Y7RVLVw%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "portalUrl": "https://www.linkedin.com/jobs/view/4498135061/?companyName=Indofast+Energy&refId=20%2Bz4jNa%2FpxVuG7i9qjvQA%3D%3D&trackingId=ZqPImvL2rngmWt7Y7RVLVw%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-08T16:50:22.244Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-08T16:50:22.244Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/view/4498135061/?companyName=Indofast+Energy&refId=20%2Bz4jNa%2FpxVuG7i9qjvQA%3D%3D&trackingId=ZqPImvL2rngmWt7Y7RVLVw%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Application portal:** https://www.linkedin.com/jobs/view/4498135061/?companyName=Indofast+Energy&refId=20%2Bz4jNa%2FpxVuG7i9qjvQA%3D%3D&trackingId=ZqPImvL2rngmWt7Y7RVLVw%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-d5d9a2116a0f89d02262",
       "title": "External job application",
       "company": "linkedin.com",
