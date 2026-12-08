@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-08T17:00:42.318Z
+- **Applied date:** 2026-12-08T17:02:18.241Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4499814483&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=hF7G8tMb4mwmNaH5AuOvnA%3D%3D&trackingId=cg5Pf1Lth41LjW7Zr1HEXw%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=25&geoId=112565523&distance=25.00044022496926&f_TPR=r604800&f_AL=true4
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4499814483&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=hF7G8tMb4mwmNaH5AuOvnA%3D%3D&trackingId=cg5Pf1Lth41LjW7Zr1HEXw%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=25&geoId=112565523&distance=25.00044022496926&f_TPR=r604800&f_AL=true4
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4498684442&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=hF7G8tMb4mwmNaH5AuOvnA%3D%3D&trackingId=JAKHKqPetBB1HD4qXmk4JQ%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=25&geoId=112565523&distance=25.00044022496926&f_TPR=r604800&f_AL=true
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4498684442&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=hF7G8tMb4mwmNaH5AuOvnA%3D%3D&trackingId=JAKHKqPetBB1HD4qXmk4JQ%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=25&geoId=112565523&distance=25.00044022496926&f_TPR=r604800&f_AL=true
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
