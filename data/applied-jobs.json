@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-8e24c913f709047b54ec",
+      "title": "Data Scientist at Netscribes — Bengaluru, Karnataka, India | LinkedIn Jobs",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4497404602/?companyName=Netscribes&refId=20%2Bz4jNa%2FpxVuG7i9qjvQA%3D%3D&trackingId=MSXKdedLQ4L5cAnUKUPxYQ%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "portalUrl": "https://www.linkedin.com/jobs/view/4497404602/?companyName=Netscribes&refId=20%2Bz4jNa%2FpxVuG7i9qjvQA%3D%3D&trackingId=MSXKdedLQ4L5cAnUKUPxYQ%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-08T16:45:51.828Z",
+      "jobDescription": "# Data Scientist at Netscribes — Bengaluru, Karnataka, India | LinkedIn Jobs\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-08T16:45:51.828Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/view/4497404602/?companyName=Netscribes&refId=20%2Bz4jNa%2FpxVuG7i9qjvQA%3D%3D&trackingId=MSXKdedLQ4L5cAnUKUPxYQ%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Application portal:** https://www.linkedin.com/jobs/view/4497404602/?companyName=Netscribes&refId=20%2Bz4jNa%2FpxVuG7i9qjvQA%3D%3D&trackingId=MSXKdedLQ4L5cAnUKUPxYQ%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nKey responsibilities: \n\n- Design and build end-to-end MLOps pipelines for model training,\n- evaluation and deployment.\n- Build monitoring pipelines, including data and model drift\n- detection.\n- Turn features and requirements defined by the GDNA team into\n- production-quality Python code.\n- Integrate pipelines with Azure services: VMs for compute, Blob\n- Storage for objects and artifacts, and PostgreSQL for metadata and results.\n- Manage code, branching and CI/CD through Azure DevOps (Reposand Pipelines).\n- Support auxiliary product engineering work around the ML pipeline as needed.\n- Debug, test and document code, and clearly explain implementation choices to stakeholders.\n- Share technical input on design, while the GDNA team makes the final decisions.\n\nMandatory Skills\n- 3-4 years of hands-on software or ML engineering, with strong hand-on coding experience.\n- Strong Python: clean, modular, testable code, and the ability to debug and explain it line by line.\n- Solid grasp of MLOps concepts and architecture: training\n- pipelines, model registry and versioning, deployment, monitoring and drift detection.\n- Working knowledge of core machine learning: supervised learning, model training, evaluation and tuning.\n- Deep research-level ML expertise is not required.\n- Hands-on with at least one MLOps or orchestration tool, such as\n- MLflow, Kubeflow, Airflow or Azure ML.\n- Experience with Microsoft Azure, especially VMs and Blob\n- Storage.\n- Git and CI/CD, preferably Azure DevOps.\n- SQL and relational databases, preferably PostgreSQL.\n- Strong Excel skills for data review and analysis.\n\nPreferred Experience\n- Experience with industrial, manufacturing or process data, such as cement, steel, chemicals or energy.\n- Surrogate modelling or process optimization work, including parameter optimization.\n- Time-series and sensor data handling.\n- Drift detection libraries such as Evidently, Alibi Detect or NannyML.\n- Docker and containerized deployment.\n- Building config-driven or low-code ML workflows behind a UI or API, for example with FastAPI.\n- Productive use of AI coding assistants such as GitHub Copilot or Claude.\n- Experience in a vendor or consulting setup, working to a client-owned roadmap.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/data_scientist_at_netscribes_bengaluru_karnataka_india_linkedin_jobs_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-3b5d914aff5ec73948a0",
       "title": "External job application",
       "company": "linkedin.com",
