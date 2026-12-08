@@ -3,13 +3,13 @@
 - **Company:** in.indeed.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-08T18:22:03.890Z
+- **Applied date:** 2026-12-08T18:22:41.122Z
 - **Licensed sponsor:** 
-- **Original posting:** https://in.indeed.com/?vjk=e18abd8495a70dcc
-- **Application portal:** https://in.indeed.com/?vjk=e18abd8495a70dcc
+- **Original posting:** https://in.indeed.com/?vjk=4d29a869920fbba6
+- **Application portal:** https://in.indeed.com/?vjk=4d29a869920fbba6
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
 ## Job description captured at application time
 
-With Indeed, you can search millions of jobs online to find the next step in your career. With tools for job search, resumes, company reviews and more, were with you every step of the way.
+The full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.
