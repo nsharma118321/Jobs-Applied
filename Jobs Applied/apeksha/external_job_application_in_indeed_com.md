@@ -3,10 +3,10 @@
 - **Company:** in.indeed.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-08T18:23:23.848Z
+- **Applied date:** 2026-12-08T18:24:47.445Z
 - **Licensed sponsor:** 
-- **Original posting:** https://in.indeed.com/?vjk=87500826fa84ce35
-- **Application portal:** https://in.indeed.com/?vjk=87500826fa84ce35
+- **Original posting:** https://in.indeed.com/?vjk=896ced89cadebde0
+- **Application portal:** https://in.indeed.com/?vjk=896ced89cadebde0
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
