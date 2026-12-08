@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-4ef29aebca9ffd070dc2",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4432525788/?companyName=StockGro&refId=hF7G8tMb4mwmNaH5AuOvnA%3D%3D&trackingId=JDkJQwXuW2SKbZkkTNxa2Q%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "portalUrl": "https://www.linkedin.com/jobs/view/4432525788/?companyName=StockGro&refId=hF7G8tMb4mwmNaH5AuOvnA%3D%3D&trackingId=JDkJQwXuW2SKbZkkTNxa2Q%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-08T17:05:01.162Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-08T17:05:01.162Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/view/4432525788/?companyName=StockGro&refId=hF7G8tMb4mwmNaH5AuOvnA%3D%3D&trackingId=JDkJQwXuW2SKbZkkTNxa2Q%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Application portal:** https://www.linkedin.com/jobs/view/4432525788/?companyName=StockGro&refId=hF7G8tMb4mwmNaH5AuOvnA%3D%3D&trackingId=JDkJQwXuW2SKbZkkTNxa2Q%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-54d623c962e3016bc632",
       "title": "External job application",
       "company": "linkedin.com",
