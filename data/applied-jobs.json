@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-2a6e907906fd8af9bd30",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-data-scientist-enqos-chennai-3-to-6-years-111126504458?src=simJobDeskACP&sid=17968377568796976&xp=6&px=1",
+      "portalUrl": "https://www.naukri.com/job-listings-data-scientist-enqos-chennai-3-to-6-years-111126504458?src=simJobDeskACP&sid=17968377568796976&xp=6&px=1",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-09T17:36:28.837Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-09T17:36:28.837Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-data-scientist-enqos-chennai-3-to-6-years-111126504458?src=simJobDeskACP&sid=17968377568796976&xp=6&px=1\n- **Application portal:** https://www.naukri.com/job-listings-data-scientist-enqos-chennai-3-to-6-years-111126504458?src=simJobDeskACP&sid=17968377568796976&xp=6&px=1\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-d02097ef4bc909f47d6e",
       "title": "Data Science Analyst 2 at Bootminds Careers",
       "company": "Bootminds",
