@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-f66aa0731f5ab4bbcca6",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-data-scientist-football-analytics-stepout-bengaluru-2-to-7-years-031226500933?src=simJobDeskACP&sid=17968363581193647&xp=4&px=1",
+      "portalUrl": "https://www.naukri.com/job-listings-data-scientist-football-analytics-stepout-bengaluru-2-to-7-years-031226500933?src=simJobDeskACP&sid=17968363581193647&xp=4&px=1",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-09T17:15:36.367Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-09T17:15:36.367Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-data-scientist-football-analytics-stepout-bengaluru-2-to-7-years-031226500933?src=simJobDeskACP&sid=17968363581193647&xp=4&px=1\n- **Application portal:** https://www.naukri.com/job-listings-data-scientist-football-analytics-stepout-bengaluru-2-to-7-years-031226500933?src=simJobDeskACP&sid=17968363581193647&xp=4&px=1\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-c1bc452027bac6d4168b",
       "title": "Data Scientist in Bangalore, Karnataka, India | Data Analytics & Digital Business at Merck",
       "company": "Merck KGaA, Darmstadt, Germany",
