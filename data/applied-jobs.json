@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-1ae7c7d3ba051bda49aa",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-data-scientist-merck-group-bengaluru-2-to-7-years-091226501473?src=simJobDeskACP&sid=17968360747104934&xp=1&px=1",
+      "portalUrl": "https://www.naukri.com/job-listings-data-scientist-merck-group-bengaluru-2-to-7-years-091226501473?src=simJobDeskACP&sid=17968360747104934&xp=1&px=1",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-09T17:12:29.070Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-09T17:12:29.070Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-data-scientist-merck-group-bengaluru-2-to-7-years-091226501473?src=simJobDeskACP&sid=17968360747104934&xp=1&px=1\n- **Application portal:** https://www.naukri.com/job-listings-data-scientist-merck-group-bengaluru-2-to-7-years-091226501473?src=simJobDeskACP&sid=17968360747104934&xp=1&px=1\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-eedc0a53091e93ab79c5",
       "title": "External job application",
       "company": "bdx.wd1.myworkdayjobs.com",
