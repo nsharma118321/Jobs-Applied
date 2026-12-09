@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-d3308957486da6bfde0e",
+      "title": "25 Data Scientist Job Vacancies in Bengaluru, Karnataka | Indeed",
+      "company": "in.indeed.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://in.indeed.com/jobs?q=Data+Scientist&l=Bangalore%2C+Karnataka&fromage=1&radius=25&from=searchOnDesktopSerp&vjk=4b5e80d117fc5c28",
+      "portalUrl": "https://in.indeed.com/jobs?q=Data+Scientist&l=Bangalore%2C+Karnataka&fromage=1&radius=25&from=searchOnDesktopSerp&vjk=4b5e80d117fc5c28",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-09T16:43:43.577Z",
+      "jobDescription": "# 25 Data Scientist Job Vacancies in Bengaluru, Karnataka | Indeed\n\n- **Company:** in.indeed.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-09T16:43:43.577Z\n- **Licensed sponsor:** \n- **Original posting:** https://in.indeed.com/jobs?q=Data+Scientist&l=Bangalore%2C+Karnataka&fromage=1&radius=25&from=searchOnDesktopSerp&vjk=4b5e80d117fc5c28\n- **Application portal:** https://in.indeed.com/jobs?q=Data+Scientist&l=Bangalore%2C+Karnataka&fromage=1&radius=25&from=searchOnDesktopSerp&vjk=4b5e80d117fc5c28\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/25_data_scientist_job_vacancies_in_bengaluru_karnataka_indeed_in_indeed_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-0aece6fb55ca23435e67",
       "title": "Applied Scientist II, Risk and Compliance Solutions (RCS)",
       "company": "AtoZ Amazon",
