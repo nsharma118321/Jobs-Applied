@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-4d5e82410e44c6492f5c",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4474265957&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=%2F1oiTTM%2FOLt7GmV6u1%2F9oA%3D%3D&trackingId=ZK0RMAcvWhgf1YEqVzhVFg%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=4rz1T6x9IwJgoMA5gXihGA%3D%3D&start=50&f_TPR=r86400",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4474265957&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=%2F1oiTTM%2FOLt7GmV6u1%2F9oA%3D%3D&trackingId=ZK0RMAcvWhgf1YEqVzhVFg%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=4rz1T6x9IwJgoMA5gXihGA%3D%3D&start=50&f_TPR=r86400",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-09T16:22:23.960Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-09T16:22:23.960Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4474265957&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=%2F1oiTTM%2FOLt7GmV6u1%2F9oA%3D%3D&trackingId=ZK0RMAcvWhgf1YEqVzhVFg%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=4rz1T6x9IwJgoMA5gXihGA%3D%3D&start=50&f_TPR=r86400\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4474265957&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=%2F1oiTTM%2FOLt7GmV6u1%2F9oA%3D%3D&trackingId=ZK0RMAcvWhgf1YEqVzhVFg%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=4rz1T6x9IwJgoMA5gXihGA%3D%3D&start=50&f_TPR=r86400\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-09e56db57c5def2c3f55",
       "title": "Associate Director, Clinical Data Scientist &#x2013; Statistics at Takeda Pharmaceutical",
       "company": "jobs.takeda.com",
