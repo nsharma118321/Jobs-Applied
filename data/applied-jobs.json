@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-eedc0a53091e93ab79c5",
+      "title": "External job application",
+      "company": "bdx.wd1.myworkdayjobs.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_INDIA/job/IND-Bengaluru---Technology-Campus/Data-Scientist_R-560438",
+      "portalUrl": "https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_INDIA/job/IND-Bengaluru---Technology-Campus/Data-Scientist_R-560438",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-09T17:08:12.187Z",
+      "jobDescription": "# External job application\n\n- **Company:** bdx.wd1.myworkdayjobs.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-09T17:08:12.187Z\n- **Licensed sponsor:** \n- **Original posting:** https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_INDIA/job/IND-Bengaluru---Technology-Campus/Data-Scientist_R-560438\n- **Application portal:** https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_INDIA/job/IND-Bengaluru---Technology-Campus/Data-Scientist_R-560438\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_bdx_wd1_myworkdayjobs_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-ec902ff06095de132b87",
       "title": "Job Search India | Indeed",
       "company": "in.indeed.com",
