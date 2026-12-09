@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-ebb5d6343f3da5f268e4",
+      "title": "External job application",
+      "company": "lseg.wd3.myworkdayjobs.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-Bangalore-A-RMZ-Infinity/Data-Scientist_R0125798?source=Indeed",
+      "portalUrl": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-Bangalore-A-RMZ-Infinity/Data-Scientist_R0125798?source=Indeed",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-09T15:31:05.154Z",
+      "jobDescription": "# External job application\n\n- **Company:** lseg.wd3.myworkdayjobs.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-09T15:31:05.154Z\n- **Licensed sponsor:** \n- **Original posting:** https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-Bangalore-A-RMZ-Infinity/Data-Scientist_R0125798?source=Indeed\n- **Application portal:** https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-Bangalore-A-RMZ-Infinity/Data-Scientist_R0125798?source=Indeed\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_lseg_wd3_myworkdayjobs_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-d0f9fcb93b0645554842",
       "title": "Citizen Data Science Specialist",
       "company": "jobs.exxonmobil.com",
