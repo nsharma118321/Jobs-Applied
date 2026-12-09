@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-b639d275589a44230765",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4499351232&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=uAw6%2FBuCi54uAmbHjZXpIg%3D%3D&trackingId=6lqdk6Wrfi4bz5VoHZXlnw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=4rz1T6x9IwJgoMA5gXihGA%3D%3D&start=25&f_TPR=r86400",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4499351232&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=uAw6%2FBuCi54uAmbHjZXpIg%3D%3D&trackingId=6lqdk6Wrfi4bz5VoHZXlnw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=4rz1T6x9IwJgoMA5gXihGA%3D%3D&start=25&f_TPR=r86400",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-09T15:48:10.819Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-09T15:48:10.819Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4499351232&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=uAw6%2FBuCi54uAmbHjZXpIg%3D%3D&trackingId=6lqdk6Wrfi4bz5VoHZXlnw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=4rz1T6x9IwJgoMA5gXihGA%3D%3D&start=25&f_TPR=r86400\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4499351232&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=uAw6%2FBuCi54uAmbHjZXpIg%3D%3D&trackingId=6lqdk6Wrfi4bz5VoHZXlnw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=4rz1T6x9IwJgoMA5gXihGA%3D%3D&start=25&f_TPR=r86400\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-3459ec1e3f9e338fc0fe",
       "title": "Data Scientist II, Artificial Intelligence",
       "company": "expedia.wd108.myworkdayjobs.com",
