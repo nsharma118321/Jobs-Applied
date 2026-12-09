@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-30eaaddca7e7704b45d2",
+      "title": "Data Scientist - Bengaluru, Karnataka, India - Zorba Consulting India - 3 to 5 yrs of experience",
+      "company": "app.pyjamahr.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://app.pyjamahr.com/careers?company=zorba-consulting-india&job_id=436066&company_uuid=A7DEFF2C5C",
+      "portalUrl": "https://app.pyjamahr.com/careers?company=zorba-consulting-india&job_id=436066&company_uuid=A7DEFF2C5C",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-09T17:25:31.524Z",
+      "jobDescription": "# Data Scientist - Bengaluru, Karnataka, India - Zorba Consulting India - 3 to 5 yrs of experience\n\n- **Company:** app.pyjamahr.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-09T17:25:31.524Z\n- **Licensed sponsor:** \n- **Original posting:** https://app.pyjamahr.com/careers?company=zorba-consulting-india&job_id=436066&company_uuid=A7DEFF2C5C\n- **Application portal:** https://app.pyjamahr.com/careers?company=zorba-consulting-india&job_id=436066&company_uuid=A7DEFF2C5C\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nJob Description – Data Scientist (Python | SQL | GenAI | Machine Learning)\nRole Overview\nWe are looking for an experienced Data Scientist with strong expertise ...\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/data_scientist_bengaluru_karnataka_india_zorba_consulting_india_3_to_5_yrs_of_experience_app_pyjamahr_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-b171c708290a7484ca34",
       "title": "Yubi - Data Scientist -2 (LLM/GenAI) in Bangalore",
       "company": "Yubi",
