@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-63d53016ae6c5942f387",
+      "title": "Data Scientist II",
+      "company": "Honeywell",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161174?utm_medium=jobboard&utm_source=linkedin",
+      "portalUrl": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161174?utm_medium=jobboard&utm_source=linkedin",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-10T04:58:22.260Z",
+      "jobDescription": "# Data Scientist II\n\n- **Company:** Honeywell\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-10T04:58:22.260Z\n- **Licensed sponsor:** \n- **Original posting:** https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161174?utm_medium=jobboard&utm_source=linkedin\n- **Application portal:** https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161174?utm_medium=jobboard&utm_source=linkedin\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nAs a Data Scientist II here at Honeywell, you will develop and implement advanced analytics models to solve complex business problems, collaborating with teams to deliver actionable insights and drive data-driven innovation. You will report directly to our Manager and you&rsquo;ll work out of our Bengaluru, Karnataka location on a Hybrid work schedule.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/data_scientist_ii_honeywell.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-83c99d04c78f426131b1",
       "title": "Data Scientist position at C5i in Bangalore | SourcingXPress",
       "company": "SourcingXPress",
