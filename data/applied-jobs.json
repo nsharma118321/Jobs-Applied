@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-80a8e262b74613a943ba",
+      "title": "Careers &#8211; Bharat Light & Power",
+      "company": "blp.co.in",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://blp.co.in/careers/",
+      "portalUrl": "https://blp.co.in/careers/",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-10T18:18:45.786Z",
+      "jobDescription": "# Careers &#8211; Bharat Light & Power\n\n- **Company:** blp.co.in\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-10T18:18:45.786Z\n- **Licensed sponsor:** \n- **Original posting:** https://blp.co.in/careers/\n- **Application portal:** https://blp.co.in/careers/\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/careers_8211_bharat_light_power_blp_co_in.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-d17510f26a7933c07f14",
       "title": "GeoIQ — Location Intelligence Platform",
       "company": "GeoIQ",
