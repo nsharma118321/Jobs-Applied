@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-10T17:25:33.773Z
+- **Applied date:** 2026-12-10T17:26:59.592Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-i-te-connectivity-india-private-limited-bengaluru-3-to-6-years-281026918084?src=jobsearchDesk&sid=17969229877935611&xp=10&px=1&nignbevent_src=jobsearchDeskGNB
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-i-te-connectivity-india-private-limited-bengaluru-3-to-6-years-281026918084?src=jobsearchDesk&sid=17969229877935611&xp=10&px=1&nignbevent_src=jobsearchDeskGNB
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-celebal-technologies-noida-hyderabad-bengaluru-3-to-6-years-251126033414?src=jobsearchDesk&sid=17969229877935611&xp=12&px=1&nignbevent_src=jobsearchDeskGNB
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-celebal-technologies-noida-hyderabad-bengaluru-3-to-6-years-251126033414?src=jobsearchDesk&sid=17969229877935611&xp=12&px=1&nignbevent_src=jobsearchDeskGNB
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
