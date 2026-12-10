@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-09T13:09:32.285Z
+- **Applied date:** 2026-12-10T04:48:52.769Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4499334981&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=WqQKXVel0YzWnMkhUlvoXQ%3D%3D&trackingId=eOdxNCUuo7fZ2ioH194B9Q%3D%3D&keywords=Data%20Scientist%20Bangalore%20India&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=p%2FAJrPGLVVD9VC61kcbc9w%3D%3D&f_TPR=r86400
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4499334981&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=WqQKXVel0YzWnMkhUlvoXQ%3D%3D&trackingId=eOdxNCUuo7fZ2ioH194B9Q%3D%3D&keywords=Data%20Scientist%20Bangalore%20India&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=p%2FAJrPGLVVD9VC61kcbc9w%3D%3D&f_TPR=r86400
+- **Original posting:** https://www.linkedin.com/jobs/view/4500649249/?companyName=Innova+ESI&refId=I09ZTOz1owtmAu2gaHsdYQ%3D%3D&trackingId=o2wc%2Ba%2BFwW6u0EvDPu2lXA%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Application portal:** https://www.linkedin.com/jobs/view/4500649249/?companyName=Innova+ESI&refId=I09ZTOz1owtmAu2gaHsdYQ%3D%3D&trackingId=o2wc%2Ba%2BFwW6u0EvDPu2lXA%3D%3D&applicantTrackingSystemName=LinkedIn
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
