@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-bef6498e83420c46bbe4",
+      "title": "External job application",
+      "company": "hp.wd5.myworkdayjobs.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/AI---Ml-Engineer_3171749-1?source=Socialmedia-LinkedIn",
+      "portalUrl": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/AI---Ml-Engineer_3171749-1?source=Socialmedia-LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-10T14:24:49.965Z",
+      "jobDescription": "# External job application\n\n- **Company:** hp.wd5.myworkdayjobs.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-10T14:24:49.965Z\n- **Licensed sponsor:** \n- **Original posting:** https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/AI---Ml-Engineer_3171749-1?source=Socialmedia-LinkedIn\n- **Application portal:** https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/AI---Ml-Engineer_3171749-1?source=Socialmedia-LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_hp_wd5_myworkdayjobs_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-564d6b194f54433b5af3",
       "title": "Sign In | Indeed Accounts",
       "company": "in.indeed.com",
