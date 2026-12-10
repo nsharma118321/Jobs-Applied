@@ -3,10 +3,10 @@
 - **Company:** job-boards.greenhouse.io
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-11-02T08:53:25.024Z
+- **Applied date:** 2026-12-10T08:28:01.285Z
 - **Licensed sponsor:** 
-- **Original posting:** https://job-boards.greenhouse.io/definitivehcindia/jobs/6133947004?gh_src=7eae19d84us
-- **Application portal:** https://job-boards.greenhouse.io/definitivehcindia/jobs/6133947004?gh_src=7eae19d84us
+- **Original posting:** https://job-boards.greenhouse.io/sigmoid/jobs/4985961002?gh_src=676a38512us
+- **Application portal:** https://job-boards.greenhouse.io/sigmoid/jobs/4985961002?gh_src=676a38512us
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
