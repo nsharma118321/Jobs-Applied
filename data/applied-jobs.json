@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-504b7381b26d225bc1d5",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-data-scientist-celebal-technologies-noida-hyderabad-bengaluru-3-to-6-years-251126033414?src=jobsearchDesk&sid=17969229877935611&xp=12&px=1&nignbevent_src=jobsearchDeskGNB",
+      "portalUrl": "https://www.naukri.com/job-listings-data-scientist-celebal-technologies-noida-hyderabad-bengaluru-3-to-6-years-251126033414?src=jobsearchDesk&sid=17969229877935611&xp=12&px=1&nignbevent_src=jobsearchDeskGNB",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-10T17:26:59.592Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-10T17:26:59.592Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-data-scientist-celebal-technologies-noida-hyderabad-bengaluru-3-to-6-years-251126033414?src=jobsearchDesk&sid=17969229877935611&xp=12&px=1&nignbevent_src=jobsearchDeskGNB\n- **Application portal:** https://www.naukri.com/job-listings-data-scientist-celebal-technologies-noida-hyderabad-bengaluru-3-to-6-years-251126033414?src=jobsearchDesk&sid=17969229877935611&xp=12&px=1&nignbevent_src=jobsearchDeskGNB\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-ea868d70f6579b2cd242",
       "title": "External job application",
       "company": "naukri.com",
