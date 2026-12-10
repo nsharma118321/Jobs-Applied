@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-d368f40c50657da0d208",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-data-scientist-gen-ai-fedex-bengaluru-3-to-8-years-101226026532?src=jobsearchDesk&sid=17969219087932308&xp=1&px=1&nignbevent_src=jobsearchDeskGNB",
+      "portalUrl": "https://www.naukri.com/job-listings-data-scientist-gen-ai-fedex-bengaluru-3-to-8-years-101226026532?src=jobsearchDesk&sid=17969219087932308&xp=1&px=1&nignbevent_src=jobsearchDeskGNB",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-10T16:58:56.458Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-10T16:58:56.458Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-data-scientist-gen-ai-fedex-bengaluru-3-to-8-years-101226026532?src=jobsearchDesk&sid=17969219087932308&xp=1&px=1&nignbevent_src=jobsearchDeskGNB\n- **Application portal:** https://www.naukri.com/job-listings-data-scientist-gen-ai-fedex-bengaluru-3-to-8-years-101226026532?src=jobsearchDesk&sid=17969219087932308&xp=1&px=1&nignbevent_src=jobsearchDeskGNB\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-9d7545008a8b4323ebe9",
       "title": "MLOPS - Careers",
       "company": "ats.mlopssol.com",
