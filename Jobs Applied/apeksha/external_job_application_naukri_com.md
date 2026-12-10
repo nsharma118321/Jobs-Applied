@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-10T17:26:59.592Z
+- **Applied date:** 2026-12-10T18:06:25.591Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-celebal-technologies-noida-hyderabad-bengaluru-3-to-6-years-251126033414?src=jobsearchDesk&sid=17969229877935611&xp=12&px=1&nignbevent_src=jobsearchDeskGNB
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-celebal-technologies-noida-hyderabad-bengaluru-3-to-6-years-251126033414?src=jobsearchDesk&sid=17969229877935611&xp=12&px=1&nignbevent_src=jobsearchDeskGNB
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-tata-industries-limited-tata-insights-and-quants-divison-bengaluru-2-to-7-years-260224502276?src=jobsearchDesk&sid=17969229877935611_1&xp=11&px=2&nignbevent_src=jobsearchDeskGNB
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-tata-industries-limited-tata-insights-and-quants-divison-bengaluru-2-to-7-years-260224502276?src=jobsearchDesk&sid=17969229877935611_1&xp=11&px=2&nignbevent_src=jobsearchDeskGNB
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
