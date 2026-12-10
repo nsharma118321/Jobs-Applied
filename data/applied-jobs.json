@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-8e2cf45b796d8cdb9dd7",
+      "title": "Careers at Happiest Minds | Join Our Innovative & Dynamic Team",
+      "company": "jobs.happiestminds.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://jobs.happiestminds.com/happiestminds/jobview/senior-data-engineer-python-bengaluru-2026120822223065?source=linkedin",
+      "portalUrl": "https://jobs.happiestminds.com/happiestminds/jobview/senior-data-engineer-python-bengaluru-2026120822223065?source=linkedin",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-10T05:50:50.995Z",
+      "jobDescription": "# Careers at Happiest Minds | Join Our Innovative & Dynamic Team\n\n- **Company:** jobs.happiestminds.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-10T05:50:50.995Z\n- **Licensed sponsor:** \n- **Original posting:** https://jobs.happiestminds.com/happiestminds/jobview/senior-data-engineer-python-bengaluru-2026120822223065?source=linkedin\n- **Application portal:** https://jobs.happiestminds.com/happiestminds/jobview/senior-data-engineer-python-bengaluru-2026120822223065?source=linkedin\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nExplore exciting career opportunities at Happiest Minds. Be a part of a forward-thinking company that fosters growth, innovation, and diversity.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/careers_at_happiest_minds_join_our_innovative_dynamic_team_jobs_happiestminds_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-d59b4ceda22a12a869b5",
       "title": "Brillio - Senior AI/ML Engineer - R01574591",
       "company": "jobs.lever.co",
