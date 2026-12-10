@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-4ab7d79aa02b85576c43",
+      "title": "Data Scientist",
+      "company": "Capgemini India",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.capgemini.com/in-en/jobs/558819-en_GB_SAPBTP",
+      "portalUrl": "https://www.capgemini.com/in-en/jobs/558819-en_GB_SAPBTP",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-10T14:43:55.014Z",
+      "jobDescription": "# Data Scientist\n\n- **Company:** Capgemini India\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-10T14:43:55.014Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.capgemini.com/in-en/jobs/558819-en_GB_SAPBTP\n- **Application portal:** https://www.capgemini.com/in-en/jobs/558819-en_GB_SAPBTP\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nChoosing Capgemini means choosing a company where you will be empowered to shape your career in the way you’d like, where you’ll be supported and inspired by a ...\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/data_scientist_capgemini_india.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-bef6498e83420c46bbe4",
       "title": "External job application",
       "company": "hp.wd5.myworkdayjobs.com",
