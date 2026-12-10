@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-10089289c7c08bed08dd",
+      "title": "Commercial & Investment Bank - Payments Data Scientist Associate",
+      "company": "JPMC Candidate Experience page",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806312",
+      "portalUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806312",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-10T18:04:50.265Z",
+      "jobDescription": "# Commercial & Investment Bank - Payments Data Scientist Associate\n\n- **Company:** JPMC Candidate Experience page\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-10T18:04:50.265Z\n- **Licensed sponsor:** \n- **Original posting:** https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806312\n- **Application portal:** https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806312\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nAssociate Data Scientist, ChaseNet Analytics turn large payments datasets into pricing, profitability, and strategic insights.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/commercial_investment_bank_payments_data_scientist_associate_jpmc_candidate_experience_page.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-555c5d60aa38ac7a9cc7",
       "title": "External job application",
       "company": "getambee.keka.com",
