@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-54d8c1a61b5bbc087165",
+      "title": "Fabric | Fastest way to land your dream job",
+      "company": "app.fabrichq.ai",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://app.fabrichq.ai/jobs/eb60e50c-2b0d-4aa3-b5d2-9d2eec508b39",
+      "portalUrl": "https://app.fabrichq.ai/jobs/eb60e50c-2b0d-4aa3-b5d2-9d2eec508b39",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-10T18:07:43.555Z",
+      "jobDescription": "# Fabric | Fastest way to land your dream job\n\n- **Company:** app.fabrichq.ai\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-10T18:07:43.555Z\n- **Licensed sponsor:** \n- **Original posting:** https://app.fabrichq.ai/jobs/eb60e50c-2b0d-4aa3-b5d2-9d2eec508b39\n- **Application portal:** https://app.fabrichq.ai/jobs/eb60e50c-2b0d-4aa3-b5d2-9d2eec508b39\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nFabric completes your resume screening and first-round interview within minutes, reducing your time to get hired by weeks.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/fabric_fastest_way_to_land_your_dream_job_app_fabrichq_ai.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-70f7a2b9db865dc9b5c0",
       "title": "External job application",
       "company": "naukri.com",
