@@ -3,10 +3,10 @@
 - **Company:** Capital One Careers
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-11-02T06:39:26.789Z
+- **Applied date:** 2026-12-10T05:10:43.005Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.capitalonecareers.com/job/-/-/234/102494439216?p_sid=bei1Lwb&p_uid=9sy9zVM7Eh&source=rd_linkedin_job_posting_India_tm&ss=paid&utm_campaign=india_26&utm_content=pj_board&utm_medium=jobad&utm_source=linkedin+slotted
-- **Application portal:** https://www.capitalonecareers.com/job/-/-/234/102494439216?p_sid=bei1Lwb&p_uid=9sy9zVM7Eh&source=rd_linkedin_job_posting_India_tm&ss=paid&utm_campaign=india_26&utm_content=pj_board&utm_medium=jobad&utm_source=linkedin+slotted
+- **Original posting:** https://www.capitalonecareers.com/job/-/-/234/102494439216?p_sid=bei1Lwb&p_uid=wlQIIqqIA9&source=rd_linkedin_job_posting_India_tm&ss=paid&utm_campaign=india_26&utm_content=pj_board&utm_medium=jobad&utm_source=linkedin+slotted
+- **Application portal:** https://www.capitalonecareers.com/job/-/-/234/102494439216?p_sid=bei1Lwb&p_uid=wlQIIqqIA9&source=rd_linkedin_job_posting_India_tm&ss=paid&utm_campaign=india_26&utm_content=pj_board&utm_medium=jobad&utm_source=linkedin+slotted
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
