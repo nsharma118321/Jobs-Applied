@@ -3,10 +3,10 @@
 - **Company:** portal.careers.hsbc.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-08-27T18:51:59.501Z
+- **Applied date:** 2026-12-10T17:38:56.737Z
 - **Licensed sponsor:** 
-- **Original posting:** https://portal.careers.hsbc.com/careers?pid=563774612078668&domain=hsbc.com&utm_source=LinkedIn
-- **Application portal:** https://portal.careers.hsbc.com/careers?pid=563774612078668&domain=hsbc.com&utm_source=LinkedIn
+- **Original posting:** https://portal.careers.hsbc.com/careers?pid=563774607593966&domain=hsbc.com
+- **Application portal:** https://portal.careers.hsbc.com/careers?pid=563774607593966&domain=hsbc.com
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
