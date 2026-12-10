@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-3507d64567ee7cef96d7",
+      "title": "Careers at HSBC",
+      "company": "portal.careers.hsbc.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://portal.careers.hsbc.com/careers?pid=563774607593966&domain=hsbc.com",
+      "portalUrl": "https://portal.careers.hsbc.com/careers?pid=563774607593966&domain=hsbc.com",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-10T17:38:56.737Z",
+      "jobDescription": "# Careers at HSBC\n\n- **Company:** portal.careers.hsbc.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-10T17:38:56.737Z\n- **Licensed sponsor:** \n- **Original posting:** https://portal.careers.hsbc.com/careers?pid=563774607593966&domain=hsbc.com\n- **Application portal:** https://portal.careers.hsbc.com/careers?pid=563774607593966&domain=hsbc.com\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/careers_at_hsbc_portal_careers_hsbc_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-504b7381b26d225bc1d5",
       "title": "External job application",
       "company": "naukri.com",
