@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-555c5d60aa38ac7a9cc7",
+      "title": "External job application",
+      "company": "getambee.keka.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://getambee.keka.com/careers/jobdetails/168814",
+      "portalUrl": "https://getambee.keka.com/careers/jobdetails/168814",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-10T18:02:07.221Z",
+      "jobDescription": "# External job application\n\n- **Company:** getambee.keka.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-10T18:02:07.221Z\n- **Licensed sponsor:** \n- **Original posting:** https://getambee.keka.com/careers/jobdetails/168814\n- **Application portal:** https://getambee.keka.com/careers/jobdetails/168814\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_getambee_keka_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-ba0d7757b17cec4f3745",
       "title": "Data Scientist",
       "company": "job-boards.greenhouse.io",
