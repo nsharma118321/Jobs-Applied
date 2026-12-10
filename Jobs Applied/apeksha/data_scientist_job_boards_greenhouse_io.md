@@ -3,10 +3,10 @@
 - **Company:** job-boards.greenhouse.io
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-09-12T03:54:28.344Z
+- **Applied date:** 2026-12-10T17:50:58.744Z
 - **Licensed sponsor:** 
-- **Original posting:** https://job-boards.greenhouse.io/fosphamarketing/jobs/8143927?gh_src=b61fd0911us
-- **Application portal:** https://job-boards.greenhouse.io/fosphamarketing/jobs/8143927?gh_src=b61fd0911us
+- **Original posting:** https://job-boards.greenhouse.io/sigmoid/jobs/8951153002
+- **Application portal:** https://job-boards.greenhouse.io/sigmoid/jobs/8951153002
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
