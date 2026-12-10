@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-d17510f26a7933c07f14",
+      "title": "GeoIQ — Location Intelligence Platform",
+      "company": "GeoIQ",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.geoiq.ai/careers/data-scientist",
+      "portalUrl": "https://www.geoiq.ai/careers/data-scientist",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-10T18:16:46.870Z",
+      "jobDescription": "# GeoIQ — Location Intelligence Platform\n\n- **Company:** GeoIQ\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-10T18:16:46.870Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.geoiq.ai/careers/data-scientist\n- **Application portal:** https://www.geoiq.ai/careers/data-scientist\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/geoiq_location_intelligence_platform_geoiq.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-bed49880e2eb1a48068e",
       "title": "External job application",
       "company": "expedia.wd108.myworkdayjobs.com",
