@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-d380fa9e13aa99dfb612",
+      "title": "Job Details New",
+      "company": "Deltek",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://careers.deltek.com/job/24053937/ai-data-scientist-remote/",
+      "portalUrl": "https://careers.deltek.com/job/24053937/ai-data-scientist-remote/",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-10T18:19:03.192Z",
+      "jobDescription": "# Job Details New\n\n- **Company:** Deltek\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-10T18:19:03.192Z\n- **Licensed sponsor:** \n- **Original posting:** https://careers.deltek.com/job/24053937/ai-data-scientist-remote/\n- **Application portal:** https://careers.deltek.com/job/24053937/ai-data-scientist-remote/\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nExplore a wide range of job opportunities at SFX Demo Careers and find a role that suits your skills and career goals. Apply today and shape how teams succeed.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/job_details_new_deltek.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-80a8e262b74613a943ba",
       "title": "Careers &#8211; Bharat Light & Power",
       "company": "blp.co.in",
