@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-5a2bcdadf4a5731a81a6",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4500649249/?companyName=Innova+ESI&refId=I09ZTOz1owtmAu2gaHsdYQ%3D%3D&trackingId=o2wc%2Ba%2BFwW6u0EvDPu2lXA%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "portalUrl": "https://www.linkedin.com/jobs/view/4500649249/?companyName=Innova+ESI&refId=I09ZTOz1owtmAu2gaHsdYQ%3D%3D&trackingId=o2wc%2Ba%2BFwW6u0EvDPu2lXA%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-10T04:48:52.769Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-10T04:48:52.769Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/view/4500649249/?companyName=Innova+ESI&refId=I09ZTOz1owtmAu2gaHsdYQ%3D%3D&trackingId=o2wc%2Ba%2BFwW6u0EvDPu2lXA%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Application portal:** https://www.linkedin.com/jobs/view/4500649249/?companyName=Innova+ESI&refId=I09ZTOz1owtmAu2gaHsdYQ%3D%3D&trackingId=o2wc%2Ba%2BFwW6u0EvDPu2lXA%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-5a79a9a69ddbaac09e1c",
       "title": "Senior Data Scientist",
       "company": "job-boards.greenhouse.io",
