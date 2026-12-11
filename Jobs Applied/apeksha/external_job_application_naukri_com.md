@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-10T18:14:46.871Z
+- **Applied date:** 2026-12-11T14:29:52.100Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-senior-data-scientist-goibibo-gurugram-bengaluru-2-to-5-years-261126014497?src=jobsearchDesk&sid=17969229877935611_3&xp=6&px=4&nignbevent_src=jobsearchDeskGNB
-- **Application portal:** https://www.naukri.com/job-listings-senior-data-scientist-goibibo-gurugram-bengaluru-2-to-5-years-261126014497?src=jobsearchDesk&sid=17969229877935611_3&xp=6&px=4&nignbevent_src=jobsearchDeskGNB
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-canvendor-software-solutions-chennai-3-to-6-years-231126010330?src=simJobDeskACP&sid=17969986532575647&xp=5&px=1
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-canvendor-software-solutions-chennai-3-to-6-years-231126010330?src=simJobDeskACP&sid=17969986532575647&xp=5&px=1
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
