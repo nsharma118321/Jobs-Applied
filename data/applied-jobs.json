@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-c4c4e37e1abd2ae32622",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4492145417/?companyName=Golden+Opportunities&refId=VHYoypIeoTayCjW%2FSyzIww%3D%3D&trackingId=3x85fACJwxO%2B5O7aYL9PEg%3D%3D",
+      "portalUrl": "https://www.linkedin.com/jobs/view/4492145417/?companyName=Golden+Opportunities&refId=VHYoypIeoTayCjW%2FSyzIww%3D%3D&trackingId=3x85fACJwxO%2B5O7aYL9PEg%3D%3D",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-11T14:01:09.448Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-11T14:01:09.448Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/view/4492145417/?companyName=Golden+Opportunities&refId=VHYoypIeoTayCjW%2FSyzIww%3D%3D&trackingId=3x85fACJwxO%2B5O7aYL9PEg%3D%3D\n- **Application portal:** https://www.linkedin.com/jobs/view/4492145417/?companyName=Golden+Opportunities&refId=VHYoypIeoTayCjW%2FSyzIww%3D%3D&trackingId=3x85fACJwxO%2B5O7aYL9PEg%3D%3D\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-ce8e4db8123e6bcf6843",
       "title": "External job application",
       "company": "linkedin.com",
