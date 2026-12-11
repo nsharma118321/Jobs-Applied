@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-f826d72838a0aaeb5ada",
+      "title": "Senior Engineer - Algorithm",
+      "company": "aptiv.wd5.myworkdayjobs.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Bangalore-India/Senior-Engineer---Algorithm_J000704356/apply?AdCode=LINKEDIN13",
+      "portalUrl": "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Bangalore-India/Senior-Engineer---Algorithm_J000704356/apply?AdCode=LINKEDIN13",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-11T15:24:56.483Z",
+      "jobDescription": "# Senior Engineer - Algorithm\n\n- **Company:** aptiv.wd5.myworkdayjobs.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-11T15:24:56.483Z\n- **Licensed sponsor:** \n- **Original posting:** https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Bangalore-India/Senior-Engineer---Algorithm_J000704356/apply?AdCode=LINKEDIN13\n- **Application portal:** https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Bangalore-India/Senior-Engineer---Algorithm_J000704356/apply?AdCode=LINKEDIN13\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nMajor Accountabilities: Design and develop algorithms for automotive applications, including advanced driver assistance systems (ADAS) and autonomous driving features. Utilize mathematical modeling, statistical analysis, and machine learning techniques to create robust and efficient algorithms that meet performance and safety requirements. Collaborate with cross-functional teams to ensure alignment with automotive development practices and standards throughout the algorithm development lifecycle. Demonstrate strong mathematical, analytical, and problem-solving skills to tackle complex challenges and optimize algorithm performance. Analyze system requirements, data, and performance metrics to iteratively refine and improve algorithm designs. Assess and enhance the maturity of algorithm software through rigorous testing, validation, and verification processes. Define and implement strategies for improving algorithm software maturity, reliability, and robustness to meet automotive safety and quality standards. Ensure compliance with industry-specific communication protocols such as CAN, LIN, FlexRay, and Ethernet for reliable data exchange and interoperability. Develop and validate algorithm models using Simulink to ensure accuracy and performance before implementation in production systems. Manage version control and continuous integration pipelines using Git and Jenkins to facilitate collaborative development and automated testing of algorithm software. Implement CI/CD best practices to ensure the stability, reliability, and repeatability of algorithm deployments. Design and implement robust error handling and fault tolerance mechanisms to ensure algorithmic reliability and safety in automotive systems. Privacy Notice - Active Candidates: https://www.aptiv.com/privacy-notice-active-candidates Aptiv is an equal employment opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, sex, gender identity, sexual orientation, disability status, protected veteran status or any other characteristic protected by law. Aptiv is a global industrial technology company enabling automated, electrified and digitalized solutions across multiple end markets. People trust us to deliver innovations that will help them progress, improve and achieve more tomorrow than they did yesterday. To Learn more visit aptiv.com Please review Aptiv's privacy policy by following this link: https://www.aptiv.com/privacy-notice\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/senior_engineer_algorithm_aptiv_wd5_myworkdayjobs_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-121b7b9ba7bfdc340f2f",
       "title": "External job application",
       "company": "linkedin.com",
