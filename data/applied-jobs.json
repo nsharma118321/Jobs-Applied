@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-fad86c10df77e0663ecd",
+      "title": "Job Search India | Indeed",
+      "company": "in.indeed.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://in.indeed.com/?vjk=d5c734359e8e3ede",
+      "portalUrl": "https://in.indeed.com/?vjk=d5c734359e8e3ede",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-11T14:30:21.382Z",
+      "jobDescription": "# Job Search India | Indeed\n\n- **Company:** in.indeed.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-11T14:30:21.382Z\n- **Licensed sponsor:** \n- **Original posting:** https://in.indeed.com/?vjk=d5c734359e8e3ede\n- **Application portal:** https://in.indeed.com/?vjk=d5c734359e8e3ede\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nWith Indeed, you can search millions of jobs online to find the next step in your career. With tools for job search, resumes, company reviews and more, were with you every step of the way.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/job_search_india_indeed_in_indeed_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-92eb16cf6d8092a3e811",
       "title": "External job application",
       "company": "naukri.com",
