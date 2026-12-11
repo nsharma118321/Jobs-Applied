@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-184ad971fcae2a93fbd8",
+      "title": "External job application",
+      "company": "jobs.ecolab.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://jobs.ecolab.com/global/en/apply?jobSeqNo=EIYEIEUSR00305819EXTERNALENGLOBAL&utm_source=srm_linkedin_org&pjid=295e8922-e220-44b3-98f8-4a51e295ce51&uid=1a26608785a5df-144000-f387-1a26608785b790&p_in_ref=https%3A%2F%2Fwww.linkedin.com%2F&p_lang=en_global&refNum=EIYEIEUS&step=1&stepname=personalInformation",
+      "portalUrl": "https://jobs.ecolab.com/global/en/apply?jobSeqNo=EIYEIEUSR00305819EXTERNALENGLOBAL&utm_source=srm_linkedin_org&pjid=295e8922-e220-44b3-98f8-4a51e295ce51&uid=1a26608785a5df-144000-f387-1a26608785b790&p_in_ref=https%3A%2F%2Fwww.linkedin.com%2F&p_lang=en_global&refNum=EIYEIEUS&step=1&stepname=personalInformation",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-11T16:57:05.788Z",
+      "jobDescription": "# External job application\n\n- **Company:** jobs.ecolab.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-11T16:57:05.788Z\n- **Licensed sponsor:** \n- **Original posting:** https://jobs.ecolab.com/global/en/apply?jobSeqNo=EIYEIEUSR00305819EXTERNALENGLOBAL&utm_source=srm_linkedin_org&pjid=295e8922-e220-44b3-98f8-4a51e295ce51&uid=1a26608785a5df-144000-f387-1a26608785b790&p_in_ref=https%3A%2F%2Fwww.linkedin.com%2F&p_lang=en_global&refNum=EIYEIEUS&step=1&stepname=personalInformation\n- **Application portal:** https://jobs.ecolab.com/global/en/apply?jobSeqNo=EIYEIEUSR00305819EXTERNALENGLOBAL&utm_source=srm_linkedin_org&pjid=295e8922-e220-44b3-98f8-4a51e295ce51&uid=1a26608785a5df-144000-f387-1a26608785b790&p_in_ref=https%3A%2F%2Fwww.linkedin.com%2F&p_lang=en_global&refNum=EIYEIEUS&step=1&stepname=personalInformation\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_jobs_ecolab_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-93767dcd3fb8540a5bb7",
       "title": "External job application",
       "company": "linkedin.com",
