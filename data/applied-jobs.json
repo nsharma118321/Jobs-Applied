@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-a238eb0ef4730b7051d3",
+      "title": "Job Listing",
+      "company": "accenture.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5349403-S1949146_en&title=Large+Language+Model+Architect&SRC=RECNau",
+      "portalUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5349403-S1949146_en&title=Large+Language+Model+Architect&SRC=RECNau",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-11T14:20:04.671Z",
+      "jobDescription": "# Job Listing\n\n- **Company:** accenture.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-11T14:20:04.671Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5349403-S1949146_en&title=Large+Language+Model+Architect&SRC=RECNau\n- **Application portal:** https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5349403-S1949146_en&title=Large+Language+Model+Architect&SRC=RECNau\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/job_listing_accenture_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-da1d7ff53d852ff739eb",
       "title": "Staff Data Scientist",
       "company": "job-boards.greenhouse.io",
