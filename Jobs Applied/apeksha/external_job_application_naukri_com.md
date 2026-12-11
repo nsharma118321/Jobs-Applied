@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-11T14:29:52.100Z
+- **Applied date:** 2026-12-11T14:33:02.665Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-canvendor-software-solutions-chennai-3-to-6-years-231126010330?src=simJobDeskACP&sid=17969986532575647&xp=5&px=1
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-canvendor-software-solutions-chennai-3-to-6-years-231126010330?src=simJobDeskACP&sid=17969986532575647&xp=5&px=1
+- **Original posting:** https://www.naukri.com/job-listings-senior-member-of-technical-staff-machine-learning-athenahealth-bengaluru-4-to-7-years-041026002597?src=simJobDeskACP&sid=17969986532575647&xp=9&px=1
+- **Application portal:** https://www.naukri.com/job-listings-senior-member-of-technical-staff-machine-learning-athenahealth-bengaluru-4-to-7-years-041026002597?src=simJobDeskACP&sid=17969986532575647&xp=9&px=1
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
