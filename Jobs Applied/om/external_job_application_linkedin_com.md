@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-10T06:08:18.557Z
+- **Applied date:** 2026-12-11T13:30:50.084Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4500299133&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=Pi5MjDnrEjnqg8MDqeCqYg%3D%3D&trackingId=LG9uGgsCGSBJ85CcR3DC3g%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=25&geoId=112565523&distance=25.000062224028433&f_TPR=r86400
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4500299133&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=Pi5MjDnrEjnqg8MDqeCqYg%3D%3D&trackingId=LG9uGgsCGSBJ85CcR3DC3g%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=25&geoId=112565523&distance=25.000062224028433&f_TPR=r86400
+- **Original posting:** https://www.linkedin.com/jobs/view/4499701719/?companyName=Zorba+AI&refId=VHYoypIeoTayCjW%2FSyzIww%3D%3D&trackingId=0bl8etQe9m91%2FEFrNZvBgQ%3D%3D&applicantTrackingSystemName=PyjamaHR
+- **Application portal:** https://www.linkedin.com/jobs/view/4499701719/?companyName=Zorba+AI&refId=VHYoypIeoTayCjW%2FSyzIww%3D%3D&trackingId=0bl8etQe9m91%2FEFrNZvBgQ%3D%3D&applicantTrackingSystemName=PyjamaHR
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
