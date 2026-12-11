@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-43ea0e8144808411e5ae",
+      "title": "Job",
+      "company": "Marktine",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://marktine.com/job/3858/details/",
+      "portalUrl": "https://marktine.com/job/3858/details/",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-11T16:04:14.221Z",
+      "jobDescription": "# Job\n\n- **Company:** Marktine\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-11T16:04:14.221Z\n- **Licensed sponsor:** \n- **Original posting:** https://marktine.com/job/3858/details/\n- **Application portal:** https://marktine.com/job/3858/details/\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/job_marktine.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-9d3ef2f425da165bd31c",
       "title": "Bluphlux — AI-Powered Recruitment Platform",
       "company": "bluphlux.com",
