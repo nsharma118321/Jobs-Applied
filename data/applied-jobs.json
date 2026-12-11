@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-1a77ecbe978f3b8a6d94",
+      "title": "Data Science - Statistics II",
+      "company": "The Nielsen Company",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017392626-data-science-statistics-ii?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73",
+      "portalUrl": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017392626-data-science-statistics-ii?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-11T17:24:50.766Z",
+      "jobDescription": "# Data Science - Statistics II\n\n- **Company:** The Nielsen Company\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-11T17:24:50.766Z\n- **Licensed sponsor:** \n- **Original posting:** https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017392626-data-science-statistics-ii?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73\n- **Application portal:** https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017392626-data-science-statistics-ii?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nKey ResponsibilitiesTechnical ExecutionConduct research and analyze data aimed at making material improvements to Nielsen audience estimates. Key skillsets of this role include:Complex Data Integration: Stitch together multiple disparate data assets—including probability panels, large-scale behavior...\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/data_science_statistics_ii_the_nielsen_company.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-e33cf70ae3727daf2424",
       "title": "External job application",
       "company": "linkedin.com",
