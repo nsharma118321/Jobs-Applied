@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-067898e223828096f48d",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-senior-member-of-technical-staff-machine-learning-athenahealth-bengaluru-4-to-7-years-041026002597?src=simJobDeskACP&sid=17969986532575647&xp=9&px=1",
+      "portalUrl": "https://www.naukri.com/job-listings-senior-member-of-technical-staff-machine-learning-athenahealth-bengaluru-4-to-7-years-041026002597?src=simJobDeskACP&sid=17969986532575647&xp=9&px=1",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-11T14:33:02.665Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-11T14:33:02.665Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-senior-member-of-technical-staff-machine-learning-athenahealth-bengaluru-4-to-7-years-041026002597?src=simJobDeskACP&sid=17969986532575647&xp=9&px=1\n- **Application portal:** https://www.naukri.com/job-listings-senior-member-of-technical-staff-machine-learning-athenahealth-bengaluru-4-to-7-years-041026002597?src=simJobDeskACP&sid=17969986532575647&xp=9&px=1\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-fad86c10df77e0663ecd",
       "title": "Job Search India | Indeed",
       "company": "in.indeed.com",
