@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-af4fd1843ed641cbc905",
+      "title": "External job application",
+      "company": "miqdigital.wd3.myworkdayjobs.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://miqdigital.wd3.myworkdayjobs.com/en-US/MiQ_Careers/job/Bengaluru/Senior-Analyst_JR100519-1?source=LinkedIn",
+      "portalUrl": "https://miqdigital.wd3.myworkdayjobs.com/en-US/MiQ_Careers/job/Bengaluru/Senior-Analyst_JR100519-1?source=LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-11T13:47:39.009Z",
+      "jobDescription": "# External job application\n\n- **Company:** miqdigital.wd3.myworkdayjobs.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-11T13:47:39.009Z\n- **Licensed sponsor:** \n- **Original posting:** https://miqdigital.wd3.myworkdayjobs.com/en-US/MiQ_Careers/job/Bengaluru/Senior-Analyst_JR100519-1?source=LinkedIn\n- **Application portal:** https://miqdigital.wd3.myworkdayjobs.com/en-US/MiQ_Careers/job/Bengaluru/Senior-Analyst_JR100519-1?source=LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_miqdigital_wd3_myworkdayjobs_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-89d39641640751de720a",
       "title": "TTT-Data Scientist-Tax Staff",
       "company": "careers.ey.com",
