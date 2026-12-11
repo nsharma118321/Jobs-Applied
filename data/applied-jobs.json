@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-92eb16cf6d8092a3e811",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-data-scientist-canvendor-software-solutions-chennai-3-to-6-years-231126010330?src=simJobDeskACP&sid=17969986532575647&xp=5&px=1",
+      "portalUrl": "https://www.naukri.com/job-listings-data-scientist-canvendor-software-solutions-chennai-3-to-6-years-231126010330?src=simJobDeskACP&sid=17969986532575647&xp=5&px=1",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-11T14:29:52.100Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-11T14:29:52.100Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-data-scientist-canvendor-software-solutions-chennai-3-to-6-years-231126010330?src=simJobDeskACP&sid=17969986532575647&xp=5&px=1\n- **Application portal:** https://www.naukri.com/job-listings-data-scientist-canvendor-software-solutions-chennai-3-to-6-years-231126010330?src=simJobDeskACP&sid=17969986532575647&xp=5&px=1\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-ea315e940c175b0d4b54",
       "title": "External job application",
       "company": "linkedin.com",
