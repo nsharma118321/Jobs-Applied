@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-11T13:59:43.758Z
+- **Applied date:** 2026-12-11T14:01:09.448Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4501333159/?companyName=Wabtec+Corporation&refId=VHYoypIeoTayCjW%2FSyzIww%3D%3D&trackingId=g8z0xYteIlmbFB0cS1USMQ%3D%3D&applicantTrackingSystemName=SmartRecruiters
-- **Application portal:** https://www.linkedin.com/jobs/view/4501333159/?companyName=Wabtec+Corporation&refId=VHYoypIeoTayCjW%2FSyzIww%3D%3D&trackingId=g8z0xYteIlmbFB0cS1USMQ%3D%3D&applicantTrackingSystemName=SmartRecruiters
+- **Original posting:** https://www.linkedin.com/jobs/view/4492145417/?companyName=Golden+Opportunities&refId=VHYoypIeoTayCjW%2FSyzIww%3D%3D&trackingId=3x85fACJwxO%2B5O7aYL9PEg%3D%3D
+- **Application portal:** https://www.linkedin.com/jobs/view/4492145417/?companyName=Golden+Opportunities&refId=VHYoypIeoTayCjW%2FSyzIww%3D%3D&trackingId=3x85fACJwxO%2B5O7aYL9PEg%3D%3D
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
