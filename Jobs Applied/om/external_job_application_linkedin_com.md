@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-11T14:21:32.260Z
+- **Applied date:** 2026-12-11T15:00:28.299Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4500119520/?companyName=Scoutit&refId=m8o0pXmGtDSqUG3vND1Cqw%3D%3D&trackingId=zN3YWiAF8VGr9Vm055c5Gg%3D%3D&applicantTrackingSystemName=LinkedIn
-- **Application portal:** https://www.linkedin.com/jobs/view/4500119520/?companyName=Scoutit&refId=m8o0pXmGtDSqUG3vND1Cqw%3D%3D&trackingId=zN3YWiAF8VGr9Vm055c5Gg%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Original posting:** https://www.linkedin.com/jobs/view/4501375350/?companyName=Wabtec+Corporation&refId=mE1AVHoK2YGMXzIbrEsRgw%3D%3D&trackingId=BvzDl4PxinP1U2sl25Ybtg%3D%3D&applicantTrackingSystemName=SmartRecruiters
+- **Application portal:** https://www.linkedin.com/jobs/view/4501375350/?companyName=Wabtec+Corporation&refId=mE1AVHoK2YGMXzIbrEsRgw%3D%3D&trackingId=BvzDl4PxinP1U2sl25Ybtg%3D%3D&applicantTrackingSystemName=SmartRecruiters
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
