@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-9d3ef2f425da165bd31c",
+      "title": "Bluphlux — AI-Powered Recruitment Platform",
+      "company": "bluphlux.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://bluphlux.com/apply/666def0950b79e5fd08c9cf7/6915a73a12084e576d92142b",
+      "portalUrl": "https://bluphlux.com/apply/666def0950b79e5fd08c9cf7/6915a73a12084e576d92142b",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-11T16:01:09.307Z",
+      "jobDescription": "# Bluphlux — AI-Powered Recruitment Platform\n\n- **Company:** bluphlux.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-11T16:01:09.307Z\n- **Licensed sponsor:** \n- **Original posting:** https://bluphlux.com/apply/666def0950b79e5fd08c9cf7/6915a73a12084e576d92142b\n- **Application portal:** https://bluphlux.com/apply/666def0950b79e5fd08c9cf7/6915a73a12084e576d92142b\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nBluphlux is an AI-powered recruitment platform: patented LLM resume ranking, 50M+ verified profiles, and AI phone screening. Founded 2023, Hyderabad, India.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/bluphlux_ai_powered_recruitment_platform_bluphlux_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-c6c4bc0feb051569eb9a",
       "title": "1,299 data scientist jobs in Bengaluru, December 2026 | Glassdoor",
       "company": "Glassdoor",
