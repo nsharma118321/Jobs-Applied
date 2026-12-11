@@ -3,10 +3,10 @@
 - **Company:** jobs.kraftheinz.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-11-04T10:49:47.323Z
+- **Applied date:** 2026-12-11T16:26:13.355Z
 - **Licensed sponsor:** 
-- **Original posting:** https://jobs.kraftheinz.com/careers/job/1970324837548240?domain=kraftheinz.com
-- **Application portal:** https://jobs.kraftheinz.com/careers/job/1970324837548240?domain=kraftheinz.com
+- **Original posting:** https://jobs.kraftheinz.com/careers/job/1970324837548240
+- **Application portal:** https://jobs.kraftheinz.com/careers/job/1970324837548240
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
