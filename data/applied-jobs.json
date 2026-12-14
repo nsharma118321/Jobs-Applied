@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-c4c95f2ea0c405b479d6",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4500636985&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=PcMyUfG4cmtjHuSLnPXS6g%3D%3D&trackingId=My4Ya41Tg%2FA4usFFJZGjgg%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=%2BDl0gRs7rTuXi1WNoJkSbw%3D%3D&start=25&f_TPR=r604800&f_AL=true",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4500636985&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=PcMyUfG4cmtjHuSLnPXS6g%3D%3D&trackingId=My4Ya41Tg%2FA4usFFJZGjgg%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=%2BDl0gRs7rTuXi1WNoJkSbw%3D%3D&start=25&f_TPR=r604800&f_AL=true",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-14T16:38:58.947Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-14T16:38:58.947Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4500636985&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=PcMyUfG4cmtjHuSLnPXS6g%3D%3D&trackingId=My4Ya41Tg%2FA4usFFJZGjgg%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=%2BDl0gRs7rTuXi1WNoJkSbw%3D%3D&start=25&f_TPR=r604800&f_AL=true\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4500636985&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=PcMyUfG4cmtjHuSLnPXS6g%3D%3D&trackingId=My4Ya41Tg%2FA4usFFJZGjgg%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=%2BDl0gRs7rTuXi1WNoJkSbw%3D%3D&start=25&f_TPR=r604800&f_AL=true\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-123c0f04c30af23ca88e",
       "title": "External job application",
       "company": "linkedin.com",
