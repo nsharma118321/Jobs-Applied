@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-fe35e4d0a1c7a19dfffe",
+      "title": "ManpowerGroup Talent Solutions | Introducing great people to great opportunities",
+      "company": "workmyway.avature.net",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://workmyway.avature.net/ApplyatTalentSolutions?jobId=27903&source=LinkedIn",
+      "portalUrl": "https://workmyway.avature.net/ApplyatTalentSolutions?jobId=27903&source=LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-14T05:07:48.092Z",
+      "jobDescription": "# ManpowerGroup Talent Solutions | Introducing great people to great opportunities\n\n- **Company:** workmyway.avature.net\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-14T05:07:48.092Z\n- **Licensed sponsor:** \n- **Original posting:** https://workmyway.avature.net/ApplyatTalentSolutions?jobId=27903&source=LinkedIn\n- **Application portal:** https://workmyway.avature.net/ApplyatTalentSolutions?jobId=27903&source=LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/manpowergroup_talent_solutions_introducing_great_people_to_great_opportunities_workmyway_avature_net.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-dcb168fcfef9aa22f0f9",
       "title": "External job application",
       "company": "linkedin.com",
