@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-35d478c4b18fd9c5ab5a",
+      "title": "View Description",
+      "company": "technixindia.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://technixindia.com/job-detail.php?openingID=%2026",
+      "portalUrl": "https://technixindia.com/job-detail.php?openingID=%2026",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-14T08:24:42.534Z",
+      "jobDescription": "# View Description\n\n- **Company:** technixindia.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-14T08:24:42.534Z\n- **Licensed sponsor:** \n- **Original posting:** https://technixindia.com/job-detail.php?openingID=%2026\n- **Application portal:** https://technixindia.com/job-detail.php?openingID=%2026\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nTechnix India is continuously seeking talented and focused individuals who can contribute significantly and be a part of our growth process.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/view_description_technixindia_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-2997cc97e06ee45eb85c",
       "title": "SR AI Analytics & Value Realization Engineer",
       "company": "careers.te.com",
