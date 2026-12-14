@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-14T04:34:00.175Z
+- **Applied date:** 2026-12-14T04:35:32.738Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4500656894/?companyName=slice&refId=TZYc0%2BkuIlthuR00iqEeZA%3D%3D&trackingId=RCG6oZ3LCAa3HR69e75n0w%3D%3D&applicantTrackingSystemName=LinkedIn
-- **Application portal:** https://www.linkedin.com/jobs/view/4500656894/?companyName=slice&refId=TZYc0%2BkuIlthuR00iqEeZA%3D%3D&trackingId=RCG6oZ3LCAa3HR69e75n0w%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Original posting:** https://www.linkedin.com/jobs/view/4500124103/?companyName=MedRisk&refId=X0O0OXrDiwATD27t0SMYGw%3D%3D&trackingId=Z0EWlnq7qKhut22gGsi05w%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Application portal:** https://www.linkedin.com/jobs/view/4500124103/?companyName=MedRisk&refId=X0O0OXrDiwATD27t0SMYGw%3D%3D&trackingId=Z0EWlnq7qKhut22gGsi05w%3D%3D&applicantTrackingSystemName=LinkedIn
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
