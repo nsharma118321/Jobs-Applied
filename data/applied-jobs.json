@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-48d17e27100df061c2ef",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4501904032&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=gQFhcjMXnLONCDtiw%2Fo5KQ%3D%3D&trackingId=%2FsFJ9y8isHf0ZVNe6%2BkB%2FQ%3D%3D&keywords=data%20Scientist%20in%20bangalore%20india&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Bj%2FvcYpqKec9lwPNyt5rKw%3D%3D&f_TPR=r86400&f_AL=true",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4501904032&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=gQFhcjMXnLONCDtiw%2Fo5KQ%3D%3D&trackingId=%2FsFJ9y8isHf0ZVNe6%2BkB%2FQ%3D%3D&keywords=data%20Scientist%20in%20bangalore%20india&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Bj%2FvcYpqKec9lwPNyt5rKw%3D%3D&f_TPR=r86400&f_AL=true",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-14T04:20:26.525Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-14T04:20:26.525Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4501904032&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=gQFhcjMXnLONCDtiw%2Fo5KQ%3D%3D&trackingId=%2FsFJ9y8isHf0ZVNe6%2BkB%2FQ%3D%3D&keywords=data%20Scientist%20in%20bangalore%20india&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Bj%2FvcYpqKec9lwPNyt5rKw%3D%3D&f_TPR=r86400&f_AL=true\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4501904032&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=gQFhcjMXnLONCDtiw%2Fo5KQ%3D%3D&trackingId=%2FsFJ9y8isHf0ZVNe6%2BkB%2FQ%3D%3D&keywords=data%20Scientist%20in%20bangalore%20india&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Bj%2FvcYpqKec9lwPNyt5rKw%3D%3D&f_TPR=r86400&f_AL=true\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-e89d876483dfbb1c9bf5",
       "title": "External job application",
       "company": "linkedin.com",
