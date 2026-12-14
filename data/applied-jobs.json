@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-9dd461ca05ad2ece87f0",
+      "title": "Sign In | Indeed Accounts",
+      "company": "in.indeed.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://in.indeed.com/jobs?q=data+analyst&l=bengaluru%2C+karnataka&radius=25&from=relatedQueries&rqf=1&start=30&vjk=e9bdd0f8c657c673",
+      "portalUrl": "https://in.indeed.com/jobs?q=data+analyst&l=bengaluru%2C+karnataka&radius=25&from=relatedQueries&rqf=1&start=30&vjk=e9bdd0f8c657c673",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-14T08:12:55.364Z",
+      "jobDescription": "# Sign In | Indeed Accounts\n\n- **Company:** in.indeed.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-14T08:12:55.364Z\n- **Licensed sponsor:** \n- **Original posting:** https://in.indeed.com/jobs?q=data+analyst&l=bengaluru%2C+karnataka&radius=25&from=relatedQueries&rqf=1&start=30&vjk=e9bdd0f8c657c673\n- **Application portal:** https://in.indeed.com/jobs?q=data+analyst&l=bengaluru%2C+karnataka&radius=25&from=relatedQueries&rqf=1&start=30&vjk=e9bdd0f8c657c673\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/sign_in_indeed_accounts_in_indeed_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-fc0218d8bba4e0f3fded",
       "title": "Sr BI Analyst - Victoria’s Secret Careers - 04P7B",
       "company": "Victoria&#039;s Secret",
