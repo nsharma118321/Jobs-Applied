@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-a8afc75c164090f79d7b",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4498689161/?companyName=Lowe%27s+India&refId=TZYc0%2BkuIlthuR00iqEeZA%3D%3D&trackingId=y3g%2BSTWvk3FccXQQsLkZqA%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "portalUrl": "https://www.linkedin.com/jobs/view/4498689161/?companyName=Lowe%27s+India&refId=TZYc0%2BkuIlthuR00iqEeZA%3D%3D&trackingId=y3g%2BSTWvk3FccXQQsLkZqA%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-14T04:25:09.199Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-14T04:25:09.199Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/view/4498689161/?companyName=Lowe%27s+India&refId=TZYc0%2BkuIlthuR00iqEeZA%3D%3D&trackingId=y3g%2BSTWvk3FccXQQsLkZqA%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Application portal:** https://www.linkedin.com/jobs/view/4498689161/?companyName=Lowe%27s+India&refId=TZYc0%2BkuIlthuR00iqEeZA%3D%3D&trackingId=y3g%2BSTWvk3FccXQQsLkZqA%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-3b7f3e3005edb0a8993d",
       "title": "External job application",
       "company": "linkedin.com",
