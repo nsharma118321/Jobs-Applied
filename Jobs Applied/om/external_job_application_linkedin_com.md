@@ -3,13 +3,13 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-11T15:24:07.232Z
+- **Applied date:** 2026-12-14T04:17:04.620Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4501079928/?companyName=Applicantz&refId=y47A1UOokFdOi6AtNyoMcg%3D%3D&trackingId=QsSZQchP%2Bzi21Upo6GALGQ%3D%3D&applicantTrackingSystemName=LinkedIn
-- **Application portal:** https://www.linkedin.com/jobs/view/4501079928/?companyName=Applicantz&refId=y47A1UOokFdOi6AtNyoMcg%3D%3D&trackingId=QsSZQchP%2Bzi21Upo6GALGQ%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4500910229&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=gQFhcjMXnLONCDtiw%2Fo5KQ%3D%3D&trackingId=9trbXP%2Bx%2FtPf6tlw0tTHlQ%3D%3D&keywords=data%20Scientist%20in%20bangalore%20india&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Bj%2FvcYpqKec9lwPNyt5rKw%3D%3D&f_TPR=r86400&f_AL=true
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4500910229&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=gQFhcjMXnLONCDtiw%2Fo5KQ%3D%3D&trackingId=9trbXP%2Bx%2FtPf6tlw0tTHlQ%3D%3D&keywords=data%20Scientist%20in%20bangalore%20india&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Bj%2FvcYpqKec9lwPNyt5rKw%3D%3D&f_TPR=r86400&f_AL=true
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
 ## Job description captured at application time
 
-The full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.
+Today’s top 221 Data Scientist In Bangalore India jobs in United States. Leverage your professional network, and get hired. New Data Scientist In Bangalore India jobs added daily.
