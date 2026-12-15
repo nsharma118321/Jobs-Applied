@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-4fa30930a44dd7d03890",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-data-scientist-net-connect-bengaluru-3-to-6-years-081226027674?src=jobsearchDesk&sid=17973027300932588&xp=3&px=1&nignbevent_src=jobsearchDeskGNB",
+      "portalUrl": "https://www.naukri.com/job-listings-data-scientist-net-connect-bengaluru-3-to-6-years-081226027674?src=jobsearchDesk&sid=17973027300932588&xp=3&px=1&nignbevent_src=jobsearchDeskGNB",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-15T02:59:31.449Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-15T02:59:31.449Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-data-scientist-net-connect-bengaluru-3-to-6-years-081226027674?src=jobsearchDesk&sid=17973027300932588&xp=3&px=1&nignbevent_src=jobsearchDeskGNB\n- **Application portal:** https://www.naukri.com/job-listings-data-scientist-net-connect-bengaluru-3-to-6-years-081226027674?src=jobsearchDesk&sid=17973027300932588&xp=3&px=1&nignbevent_src=jobsearchDeskGNB\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-c9f644484017a17d22ae",
       "title": "External job application",
       "company": "jobs.smartrecruiters.com",
