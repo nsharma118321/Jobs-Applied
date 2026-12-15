@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-15T05:11:06.880Z
+- **Applied date:** 2026-12-15T05:11:59.776Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4501415797/?companyName=SAP+Fioneer&refId=K%2Ba6JNQJcpyD9lIt%2BLqZqg%3D%3D&trackingId=%2Fu6KwkQEXClYI8pOsS0zVw%3D%3D&applicantTrackingSystemName=Workable
-- **Application portal:** https://www.linkedin.com/jobs/view/4501415797/?companyName=SAP+Fioneer&refId=K%2Ba6JNQJcpyD9lIt%2BLqZqg%3D%3D&trackingId=%2Fu6KwkQEXClYI8pOsS0zVw%3D%3D&applicantTrackingSystemName=Workable
+- **Original posting:** https://www.linkedin.com/jobs/view/4500366717/?companyName=Brand+Scale+-+Up+Inc.&refId=K%2Ba6JNQJcpyD9lIt%2BLqZqg%3D%3D&trackingId=8O%2BRo83ZopA6vVPzcF9ynQ%3D%3D
+- **Application portal:** https://www.linkedin.com/jobs/view/4500366717/?companyName=Brand+Scale+-+Up+Inc.&refId=K%2Ba6JNQJcpyD9lIt%2BLqZqg%3D%3D&trackingId=8O%2BRo83ZopA6vVPzcF9ynQ%3D%3D
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
