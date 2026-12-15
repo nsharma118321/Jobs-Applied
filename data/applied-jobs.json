@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-3220c2d8b474ae667ee7",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4501213113/?companyName=Scoutit&refId=EjShazMm2O%2BA6Vu9qbhUFQ%3D%3D&trackingId=ocLTvUpCirZF0sqFEyFb0g%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "portalUrl": "https://www.linkedin.com/jobs/view/4501213113/?companyName=Scoutit&refId=EjShazMm2O%2BA6Vu9qbhUFQ%3D%3D&trackingId=ocLTvUpCirZF0sqFEyFb0g%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-15T05:16:27.646Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-15T05:16:27.646Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/view/4501213113/?companyName=Scoutit&refId=EjShazMm2O%2BA6Vu9qbhUFQ%3D%3D&trackingId=ocLTvUpCirZF0sqFEyFb0g%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Application portal:** https://www.linkedin.com/jobs/view/4501213113/?companyName=Scoutit&refId=EjShazMm2O%2BA6Vu9qbhUFQ%3D%3D&trackingId=ocLTvUpCirZF0sqFEyFb0g%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-71be830e74bd73426770",
       "title": "External job application",
       "company": "linkedin.com",
