@@ -3,10 +3,10 @@
 - **Company:** jobs.smartrecruiters.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-09-02T13:40:19.343Z
+- **Applied date:** 2026-12-15T02:47:53.148Z
 - **Licensed sponsor:** 
-- **Original posting:** https://jobs.smartrecruiters.com/oneclick-ui/company/Wise/publication/aa3bf0b2-b2d9-40e0-81d8-a492de240486/success?dcr_ci=Wise&sid=d5cf7ceb-8363-4cd5-b9b6-4d322d332e61
-- **Application portal:** https://jobs.smartrecruiters.com/oneclick-ui/company/Wise/publication/aa3bf0b2-b2d9-40e0-81d8-a492de240486/success?dcr_ci=Wise&sid=d5cf7ceb-8363-4cd5-b9b6-4d322d332e61
+- **Original posting:** https://jobs.smartrecruiters.com/oneclick-ui/company/TheNielsenCompany/publication/4d5b333b-ea1c-4370-ae6b-42e01e834261?dcr_ci=TheNielsenCompany
+- **Application portal:** https://jobs.smartrecruiters.com/oneclick-ui/company/TheNielsenCompany/publication/4d5b333b-ea1c-4370-ae6b-42e01e834261?dcr_ci=TheNielsenCompany
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
