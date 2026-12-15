@@ -3,13 +3,13 @@
 - **Company:** apply.workable.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-09T17:30:22.703Z
+- **Applied date:** 2026-12-15T17:54:59.663Z
 - **Licensed sponsor:** 
-- **Original posting:** https://apply.workable.com/fuku/j/4671DA1208/
-- **Application portal:** https://apply.workable.com/fuku/j/4671DA1208/
+- **Original posting:** https://apply.workable.com/fuku/j/9F5590A5E1/
+- **Application portal:** https://apply.workable.com/fuku/j/9F5590A5E1/
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
 ## Job description captured at application time
 
-Job Title: Data Scientist – Healthcare AnalyticsLocation: BangaloreAcme Analytics is seeking a talented Data Scientist to join our Healthcare Analytics team. The ideal candidate will play a key role in leveraging advanced analytics to drive impactful h...
+Acme Analytics is seeking a Data Scientist to join our Healthcare analytics team in Bangalore.About the Role:We are looking for a passionate Data Scientist to help derive insights from complex healthcare data and build predictive models that improve pa...
