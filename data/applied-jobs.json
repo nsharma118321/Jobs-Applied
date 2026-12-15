@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-3b62b851de2992821c25",
+      "title": "External job application",
+      "company": "anblicks.keka.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://anblicks.keka.com/careers/jobdetails/170887",
+      "portalUrl": "https://anblicks.keka.com/careers/jobdetails/170887",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-15T17:50:59.142Z",
+      "jobDescription": "# External job application\n\n- **Company:** anblicks.keka.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-15T17:50:59.142Z\n- **Licensed sponsor:** \n- **Original posting:** https://anblicks.keka.com/careers/jobdetails/170887\n- **Application portal:** https://anblicks.keka.com/careers/jobdetails/170887\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_anblicks_keka_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-b08894dcc98c5170a3c8",
       "title": "Data Scientist, Evaluations",
       "company": "jobs.ashbyhq.com",
