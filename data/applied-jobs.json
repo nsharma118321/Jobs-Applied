@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-33bc3ca2b3418b4ca97c",
+      "title": "Data Scientist - Fuku",
+      "company": "apply.workable.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://apply.workable.com/fuku/j/9F5590A5E1/",
+      "portalUrl": "https://apply.workable.com/fuku/j/9F5590A5E1/",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-15T17:54:59.663Z",
+      "jobDescription": "# Data Scientist - Fuku\n\n- **Company:** apply.workable.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-15T17:54:59.663Z\n- **Licensed sponsor:** \n- **Original posting:** https://apply.workable.com/fuku/j/9F5590A5E1/\n- **Application portal:** https://apply.workable.com/fuku/j/9F5590A5E1/\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nAcme Analytics is seeking a Data Scientist to join our Healthcare analytics team in Bangalore.About the Role:We are looking for a passionate Data Scientist to help derive insights from complex healthcare data and build predictive models that improve pa...\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/data_scientist_fuku_apply_workable_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-18a5fe1d38099aa9c7f2",
       "title": "ML Ops Engineer",
       "company": "lighting.wd3.myworkdayjobs.com",
