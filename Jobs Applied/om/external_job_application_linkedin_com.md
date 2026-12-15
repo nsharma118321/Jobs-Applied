@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-15T05:06:58.879Z
+- **Applied date:** 2026-12-15T05:07:55.875Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4499989114/?companyName=Synthires&refId=CFGSIw%2B7SoO1kdFaEBaThw%3D%3D&trackingId=1Nlr1T7wajjGYs3dW2Phsg%3D%3D
-- **Application portal:** https://www.linkedin.com/jobs/view/4499989114/?companyName=Synthires&refId=CFGSIw%2B7SoO1kdFaEBaThw%3D%3D&trackingId=1Nlr1T7wajjGYs3dW2Phsg%3D%3D
+- **Original posting:** https://www.linkedin.com/jobs/view/4499988168/?companyName=Synthires&refId=CFGSIw%2B7SoO1kdFaEBaThw%3D%3D&trackingId=IMe6LfK%2BGCqvheGCW3aI6g%3D%3D
+- **Application portal:** https://www.linkedin.com/jobs/view/4499988168/?companyName=Synthires&refId=CFGSIw%2B7SoO1kdFaEBaThw%3D%3D&trackingId=IMe6LfK%2BGCqvheGCW3aI6g%3D%3D
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
