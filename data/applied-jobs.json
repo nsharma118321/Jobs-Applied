@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-27dd984dec2c11b8ce84",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4483953197&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=T48M5sD2hUl2JSYfcjEcuA%3D%3D&trackingId=UBn%2BnQvQsPM%2Fsfnv%2FFF7rQ%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_SEARCH_BUTTON",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4483953197&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=T48M5sD2hUl2JSYfcjEcuA%3D%3D&trackingId=UBn%2BnQvQsPM%2Fsfnv%2FFF7rQ%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_SEARCH_BUTTON",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-15T03:04:37.387Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-15T03:04:37.387Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4483953197&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=T48M5sD2hUl2JSYfcjEcuA%3D%3D&trackingId=UBn%2BnQvQsPM%2Fsfnv%2FFF7rQ%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_SEARCH_BUTTON\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4483953197&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=T48M5sD2hUl2JSYfcjEcuA%3D%3D&trackingId=UBn%2BnQvQsPM%2Fsfnv%2FFF7rQ%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_SEARCH_BUTTON\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-4fa30930a44dd7d03890",
       "title": "External job application",
       "company": "naukri.com",
