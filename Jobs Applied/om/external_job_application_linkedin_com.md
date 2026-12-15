@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-15T05:18:53.930Z
+- **Applied date:** 2026-12-15T05:30:28.239Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4499950352/?companyName=Zemoso+Technologies&refId=Dbnbxc8JAdaWDLd7%2FkzI8w%3D%3D&trackingId=CAzsvTdzac7%2BuOGFFSbIIw%3D%3D&applicantTrackingSystemName=LinkedIn
-- **Application portal:** https://www.linkedin.com/jobs/view/4499950352/?companyName=Zemoso+Technologies&refId=Dbnbxc8JAdaWDLd7%2FkzI8w%3D%3D&trackingId=CAzsvTdzac7%2BuOGFFSbIIw%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Original posting:** https://www.linkedin.com/jobs/view/4502297523/?companyName=sparkle%E2%98%85minds&refId=Dbnbxc8JAdaWDLd7%2FkzI8w%3D%3D&trackingId=ga%2Ba4h9J2eQUPRtf6gXTVA%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Application portal:** https://www.linkedin.com/jobs/view/4502297523/?companyName=sparkle%E2%98%85minds&refId=Dbnbxc8JAdaWDLd7%2FkzI8w%3D%3D&trackingId=ga%2Ba4h9J2eQUPRtf6gXTVA%3D%3D&applicantTrackingSystemName=LinkedIn
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
