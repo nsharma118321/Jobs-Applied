@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-15T17:48:06.576Z
+- **Applied date:** 2026-12-15T17:48:59.771Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-experience-in-traditional-machine-learning-bangalore-adecco-india-bengaluru-2-to-5-years-141226026602?src=jobsearchDesk&sid=1797356867520901&xp=1&px=1&nignbevent_src=jobsearchDeskGNB
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-experience-in-traditional-machine-learning-bangalore-adecco-india-bengaluru-2-to-5-years-141226026602?src=jobsearchDesk&sid=1797356867520901&xp=1&px=1&nignbevent_src=jobsearchDeskGNB
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-ai-developer-te-connectivity-india-private-limited-bengaluru-2-to-6-years-211026918949?src=jobsearchDesk&sid=1797356867520901&xp=10&px=1&nignbevent_src=jobsearchDeskGNB
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-ai-developer-te-connectivity-india-private-limited-bengaluru-2-to-6-years-211026918949?src=jobsearchDesk&sid=1797356867520901&xp=10&px=1&nignbevent_src=jobsearchDeskGNB
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
