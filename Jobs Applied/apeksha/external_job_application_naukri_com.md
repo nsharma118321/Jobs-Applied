@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-11T14:36:01.711Z
+- **Applied date:** 2026-12-15T02:59:31.449Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-ai-engineer-accion-labs-mumbai-pune-bengaluru-3-to-6-years-261126017731?src=simJobDeskACP&sid=17969997104509922&xp=8&px=1
-- **Application portal:** https://www.naukri.com/job-listings-ai-engineer-accion-labs-mumbai-pune-bengaluru-3-to-6-years-261126017731?src=simJobDeskACP&sid=17969997104509922&xp=8&px=1
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-net-connect-bengaluru-3-to-6-years-081226027674?src=jobsearchDesk&sid=17973027300932588&xp=3&px=1&nignbevent_src=jobsearchDeskGNB
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-net-connect-bengaluru-3-to-6-years-081226027674?src=jobsearchDesk&sid=17973027300932588&xp=3&px=1&nignbevent_src=jobsearchDeskGNB
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
