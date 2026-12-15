@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-15T05:11:59.776Z
+- **Applied date:** 2026-12-15T05:16:27.646Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4500366717/?companyName=Brand+Scale+-+Up+Inc.&refId=K%2Ba6JNQJcpyD9lIt%2BLqZqg%3D%3D&trackingId=8O%2BRo83ZopA6vVPzcF9ynQ%3D%3D
-- **Application portal:** https://www.linkedin.com/jobs/view/4500366717/?companyName=Brand+Scale+-+Up+Inc.&refId=K%2Ba6JNQJcpyD9lIt%2BLqZqg%3D%3D&trackingId=8O%2BRo83ZopA6vVPzcF9ynQ%3D%3D
+- **Original posting:** https://www.linkedin.com/jobs/view/4501213113/?companyName=Scoutit&refId=EjShazMm2O%2BA6Vu9qbhUFQ%3D%3D&trackingId=ocLTvUpCirZF0sqFEyFb0g%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Application portal:** https://www.linkedin.com/jobs/view/4501213113/?companyName=Scoutit&refId=EjShazMm2O%2BA6Vu9qbhUFQ%3D%3D&trackingId=ocLTvUpCirZF0sqFEyFb0g%3D%3D&applicantTrackingSystemName=LinkedIn
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
