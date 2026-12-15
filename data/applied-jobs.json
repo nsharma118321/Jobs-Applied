@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-d4f1b0f3cf5ff31c0fa6",
+      "title": "Citriot",
+      "company": "citriot.ai",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.citriot.ai/careers/Senior%20Data%20Scientist",
+      "portalUrl": "https://www.citriot.ai/careers/Senior%20Data%20Scientist",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-15T17:49:38.890Z",
+      "jobDescription": "# Citriot\n\n- **Company:** citriot.ai\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-15T17:49:38.890Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.citriot.ai/careers/Senior%20Data%20Scientist\n- **Application portal:** https://www.citriot.ai/careers/Senior%20Data%20Scientist\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/citriot_citriot_ai.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-7b93ddc6e67a1703c2f1",
       "title": "External job application",
       "company": "naukri.com",
