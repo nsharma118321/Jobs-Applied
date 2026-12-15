@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-16179b9ea793166a54e3",
+      "title": "Careers | Newton School",
+      "company": "careers.newtonschool.co",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://careers.newtonschool.co/newtonschool/jobview/data-scientist-instructor-visual-analytics-sonipat-haryana-india-2026112418403092",
+      "portalUrl": "https://careers.newtonschool.co/newtonschool/jobview/data-scientist-instructor-visual-analytics-sonipat-haryana-india-2026112418403092",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-15T17:51:18.508Z",
+      "jobDescription": "# Careers | Newton School\n\n- **Company:** careers.newtonschool.co\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-15T17:51:18.508Z\n- **Licensed sponsor:** \n- **Original posting:** https://careers.newtonschool.co/newtonschool/jobview/data-scientist-instructor-visual-analytics-sonipat-haryana-india-2026112418403092\n- **Application portal:** https://careers.newtonschool.co/newtonschool/jobview/data-scientist-instructor-visual-analytics-sonipat-haryana-india-2026112418403092\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nNewton School is a neo-university providing highly immersive learning to millions of students and working professionals to tap into new-age tech opportunities.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/careers_newton_school_careers_newtonschool_co.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-3b62b851de2992821c25",
       "title": "External job application",
       "company": "anblicks.keka.com",
