@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-15T05:17:34.081Z
+- **Applied date:** 2026-12-15T05:18:53.930Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4499941573/?companyName=TalentRabbit&refId=Dbnbxc8JAdaWDLd7%2FkzI8w%3D%3D&trackingId=69iacW2Bb9NM7aOg78dFBw%3D%3D
-- **Application portal:** https://www.linkedin.com/jobs/view/4499941573/?companyName=TalentRabbit&refId=Dbnbxc8JAdaWDLd7%2FkzI8w%3D%3D&trackingId=69iacW2Bb9NM7aOg78dFBw%3D%3D
+- **Original posting:** https://www.linkedin.com/jobs/view/4499950352/?companyName=Zemoso+Technologies&refId=Dbnbxc8JAdaWDLd7%2FkzI8w%3D%3D&trackingId=CAzsvTdzac7%2BuOGFFSbIIw%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Application portal:** https://www.linkedin.com/jobs/view/4499950352/?companyName=Zemoso+Technologies&refId=Dbnbxc8JAdaWDLd7%2FkzI8w%3D%3D&trackingId=CAzsvTdzac7%2BuOGFFSbIIw%3D%3D&applicantTrackingSystemName=LinkedIn
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
