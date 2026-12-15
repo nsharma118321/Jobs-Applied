@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-e1e3f33570805a92f4e8",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-data-scientist-r01574060-brillio-2-bengaluru-4-to-6-years-251126501143?src=simJobDeskACP&sid=17973570680556483&xp=5&px=1",
+      "portalUrl": "https://www.naukri.com/job-listings-data-scientist-r01574060-brillio-2-bengaluru-4-to-6-years-251126501143?src=simJobDeskACP&sid=17973570680556483&xp=5&px=1",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-15T17:51:55.503Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-15T17:51:55.503Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-data-scientist-r01574060-brillio-2-bengaluru-4-to-6-years-251126501143?src=simJobDeskACP&sid=17973570680556483&xp=5&px=1\n- **Application portal:** https://www.naukri.com/job-listings-data-scientist-r01574060-brillio-2-bengaluru-4-to-6-years-251126501143?src=simJobDeskACP&sid=17973570680556483&xp=5&px=1\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-16179b9ea793166a54e3",
       "title": "Careers | Newton School",
       "company": "careers.newtonschool.co",
