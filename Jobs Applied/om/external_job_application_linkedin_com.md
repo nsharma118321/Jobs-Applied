@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-15T04:57:49.499Z
+- **Applied date:** 2026-12-15T05:00:07.802Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4501932789/?companyName=Snabbit&refId=P8okEjC9qKHJE6Qr7Zwgew%3D%3D&trackingId=vyScbcwPZI8YeSPMt5Bh5A%3D%3D&applicantTrackingSystemName=LinkedIn
-- **Application portal:** https://www.linkedin.com/jobs/view/4501932789/?companyName=Snabbit&refId=P8okEjC9qKHJE6Qr7Zwgew%3D%3D&trackingId=vyScbcwPZI8YeSPMt5Bh5A%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Original posting:** https://www.linkedin.com/jobs/view/4500956721/?companyName=Thakral+One&refId=P8okEjC9qKHJE6Qr7Zwgew%3D%3D&trackingId=%2FAvgUJ4A073WvfU%2Buiuwgg%3D%3D
+- **Application portal:** https://www.linkedin.com/jobs/view/4500956721/?companyName=Thakral+One&refId=P8okEjC9qKHJE6Qr7Zwgew%3D%3D&trackingId=%2FAvgUJ4A073WvfU%2Buiuwgg%3D%3D
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
