@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-c1e12e0630fdcddd9656",
+      "title": "Jobseeker's Login: Search the Best Jobs available in India & Abroad - Naukri.com",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/myapply/saveApply?strJobsarr=[240326020775]&applytype=single&resId=348941830&ApplyMode=1&id=360114914&src=h&logstr=--simJobDeskACP-8-F-0-1--17974118904858442--simJobDeskACP&applySrc=simJobDeskACP&multiApplyResp=%7B%22240326020775%22%3A200%7D&jobTitle=Hiring%20Data%20Scientist",
+      "portalUrl": "https://www.naukri.com/myapply/saveApply?strJobsarr=[240326020775]&applytype=single&resId=348941830&ApplyMode=1&id=360114914&src=h&logstr=--simJobDeskACP-8-F-0-1--17974118904858442--simJobDeskACP&applySrc=simJobDeskACP&multiApplyResp=%7B%22240326020775%22%3A200%7D&jobTitle=Hiring%20Data%20Scientist",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-16T09:31:33.914Z",
+      "jobDescription": "# Jobseeker's Login: Search the Best Jobs available in India & Abroad - Naukri.com\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-16T09:31:33.914Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/myapply/saveApply?strJobsarr=[240326020775]&applytype=single&resId=348941830&ApplyMode=1&id=360114914&src=h&logstr=--simJobDeskACP-8-F-0-1--17974118904858442--simJobDeskACP&applySrc=simJobDeskACP&multiApplyResp=%7B%22240326020775%22%3A200%7D&jobTitle=Hiring%20Data%20Scientist\n- **Application portal:** https://www.naukri.com/myapply/saveApply?strJobsarr=[240326020775]&applytype=single&resId=348941830&ApplyMode=1&id=360114914&src=h&logstr=--simJobDeskACP-8-F-0-1--17974118904858442--simJobDeskACP&applySrc=simJobDeskACP&multiApplyResp=%7B%22240326020775%22%3A200%7D&jobTitle=Hiring%20Data%20Scientist\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/jobseeker_s_login_search_the_best_jobs_available_in_india_abroad_naukri_com_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-d77469c033991ec68e5d",
       "title": "External job application",
       "company": "naukri.com",
