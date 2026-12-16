@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-43b64ad894f18a2826fb",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-delivery-ai-scientist-boston-consulting-group-gurugram-bengaluru-2-to-3-years-141226025714?src=simJobDeskACP&sid=17974180319899052&xp=2&px=14",
+      "portalUrl": "https://www.naukri.com/job-listings-delivery-ai-scientist-boston-consulting-group-gurugram-bengaluru-2-to-3-years-141226025714?src=simJobDeskACP&sid=17974180319899052&xp=2&px=14",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-16T10:47:26.270Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-16T10:47:26.270Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-delivery-ai-scientist-boston-consulting-group-gurugram-bengaluru-2-to-3-years-141226025714?src=simJobDeskACP&sid=17974180319899052&xp=2&px=14\n- **Application portal:** https://www.naukri.com/job-listings-delivery-ai-scientist-boston-consulting-group-gurugram-bengaluru-2-to-3-years-141226025714?src=simJobDeskACP&sid=17974180319899052&xp=2&px=14\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-013cf6bed720f8b035d7",
       "title": "External job application",
       "company": "naukri.com",
