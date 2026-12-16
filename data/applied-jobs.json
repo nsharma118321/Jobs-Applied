@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-364fd96877f1b667794d",
+      "title": "External job application",
+      "company": "oneture.keka.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://oneture.keka.com/careers/jobdetails/137941",
+      "portalUrl": "https://oneture.keka.com/careers/jobdetails/137941",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-16T12:41:14.983Z",
+      "jobDescription": "# External job application\n\n- **Company:** oneture.keka.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-16T12:41:14.983Z\n- **Licensed sponsor:** \n- **Original posting:** https://oneture.keka.com/careers/jobdetails/137941\n- **Application portal:** https://oneture.keka.com/careers/jobdetails/137941\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_oneture_keka_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-4c283b655375aa954fdc",
       "title": "Data Scientist, Equity Research",
       "company": "cfra.pinpointhq.com",
