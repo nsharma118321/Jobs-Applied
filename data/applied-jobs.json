@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-ff30fe15330653276fde",
+      "title": "Data Scientist, Equity Research",
+      "company": "cfra.pinpointhq.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://cfra.pinpointhq.com/en/postings/4972759d-4ace-4e78-b4e2-05e827d04fa0",
+      "portalUrl": "https://cfra.pinpointhq.com/en/postings/4972759d-4ace-4e78-b4e2-05e827d04fa0",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-16T12:22:34.430Z",
+      "jobDescription": "# Data Scientist, Equity Research\n\n- **Company:** cfra.pinpointhq.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-16T12:22:34.430Z\n- **Licensed sponsor:** \n- **Original posting:** https://cfra.pinpointhq.com/en/postings/4972759d-4ace-4e78-b4e2-05e827d04fa0\n- **Application portal:** https://cfra.pinpointhq.com/en/postings/4972759d-4ace-4e78-b4e2-05e827d04fa0\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/data_scientist_equity_research_cfra_pinpointhq_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-024c4628767e00c96289",
       "title": "Lead AI/ML Engineer at UnitedHealth Group",
       "company": "careers.unitedhealthgroup.com",
