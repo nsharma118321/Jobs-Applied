@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-16T10:46:27.272Z
+- **Applied date:** 2026-12-16T10:46:53.205Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-gen-ai-novotree-minds-consulting-navi-mumbai-bengaluru-mumbai-all-areas-2-to-5-years-121226008820?src=cluster&sid=17974179626567145_1&xp=1&px=1&nignbevent_src=jobsearchDeskGNB
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-gen-ai-novotree-minds-consulting-navi-mumbai-bengaluru-mumbai-all-areas-2-to-5-years-121226008820?src=cluster&sid=17974179626567145_1&xp=1&px=1&nignbevent_src=jobsearchDeskGNB
+- **Original posting:** https://www.naukri.com/job-listings-data-engineer-paytm-bengaluru-2-to-4-years-111226019339?src=simJobDeskACP&sid=17974179907179290&xp=4&px=1
+- **Application portal:** https://www.naukri.com/job-listings-data-engineer-paytm-bengaluru-2-to-4-years-111226019339?src=simJobDeskACP&sid=17974179907179290&xp=4&px=1
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
