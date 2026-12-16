@@ -3,10 +3,10 @@
 - **Company:** cfra.pinpointhq.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-16T12:22:34.430Z
+- **Applied date:** 2026-12-16T12:39:25.767Z
 - **Licensed sponsor:** 
-- **Original posting:** https://cfra.pinpointhq.com/en/postings/4972759d-4ace-4e78-b4e2-05e827d04fa0
-- **Application portal:** https://cfra.pinpointhq.com/en/postings/4972759d-4ace-4e78-b4e2-05e827d04fa0
+- **Original posting:** https://cfra.pinpointhq.com/en/postings/4972759d-4ace-4e78-b4e2-05e827d04fa0/applications/thanks?token=qafx8PaZ9DbjSMdBCX7AHRBc
+- **Application portal:** https://cfra.pinpointhq.com/en/postings/4972759d-4ace-4e78-b4e2-05e827d04fa0/applications/thanks?token=qafx8PaZ9DbjSMdBCX7AHRBc
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
