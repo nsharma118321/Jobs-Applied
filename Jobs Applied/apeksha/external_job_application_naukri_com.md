@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-16T10:47:26.270Z
+- **Applied date:** 2026-12-16T10:49:15.356Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-delivery-ai-scientist-boston-consulting-group-gurugram-bengaluru-2-to-3-years-141226025714?src=simJobDeskACP&sid=17974180319899052&xp=2&px=14
-- **Application portal:** https://www.naukri.com/job-listings-delivery-ai-scientist-boston-consulting-group-gurugram-bengaluru-2-to-3-years-141226025714?src=simJobDeskACP&sid=17974180319899052&xp=2&px=14
+- **Original posting:** https://www.naukri.com/job-listings-generative-ai-2-7-yrs-infosys-hyderabad-chennai-bengaluru-2-to-7-years-230926044261?src=cluster&sid=17974179626567145_1&xp=15&px=1&nignbevent_src=jobsearchDeskGNB
+- **Application portal:** https://www.naukri.com/job-listings-generative-ai-2-7-yrs-infosys-hyderabad-chennai-bengaluru-2-to-7-years-230926044261?src=cluster&sid=17974179626567145_1&xp=15&px=1&nignbevent_src=jobsearchDeskGNB
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
