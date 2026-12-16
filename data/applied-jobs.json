@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-d77469c033991ec68e5d",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-net-connect-bengaluru-2-to-3-years-081226025769?src=jobsearchDesk&sid=17974117399858134&xp=2&px=1&nignbevent_src=jobsearchDeskGNB",
+      "portalUrl": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-net-connect-bengaluru-2-to-3-years-081226025769?src=jobsearchDesk&sid=17974117399858134&xp=2&px=1&nignbevent_src=jobsearchDeskGNB",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-16T09:07:30.541Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-16T09:07:30.541Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-net-connect-bengaluru-2-to-3-years-081226025769?src=jobsearchDesk&sid=17974117399858134&xp=2&px=1&nignbevent_src=jobsearchDeskGNB\n- **Application portal:** https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-net-connect-bengaluru-2-to-3-years-081226025769?src=jobsearchDesk&sid=17974117399858134&xp=2&px=1&nignbevent_src=jobsearchDeskGNB\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-b62b9c43355eb833f1aa",
       "title": "External job application",
       "company": "naukri.com",
