@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-4b0f62b7aefff1dafd89",
+      "title": "External job application",
+      "company": "satsure.keka.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://satsure.keka.com/careers/success/161807",
+      "portalUrl": "https://satsure.keka.com/careers/success/161807",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-16T13:41:54.829Z",
+      "jobDescription": "# External job application\n\n- **Company:** satsure.keka.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-16T13:41:54.829Z\n- **Licensed sponsor:** \n- **Original posting:** https://satsure.keka.com/careers/success/161807\n- **Application portal:** https://satsure.keka.com/careers/success/161807\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_satsure_keka_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-fa282e0fc0ba6c6241cd",
       "title": "Careers at Bert Labs® - Join Our Innovative Team",
       "company": "bertlabs.com",
