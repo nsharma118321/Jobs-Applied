@@ -3,10 +3,10 @@
 - **Company:** hirist.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-16T05:21:04.149Z
+- **Applied date:** 2026-12-16T05:38:54.319Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.hirist.com/j/imi-process-automation-data-scientist-1689840?utm_source=LinkedIn&utm_medium=referral&utm_campaign=linkedin_apply&ref=linkedin
-- **Application portal:** https://www.hirist.com/j/imi-process-automation-data-scientist-1689840?utm_source=LinkedIn&utm_medium=referral&utm_campaign=linkedin_apply&ref=linkedin
+- **Original posting:** https://www.hirist.com/j/hartford-associate-applied-scientist-machine-learning-1688651?ref=kp_br&pref=LinkedIn&jobPos=1
+- **Application portal:** https://www.hirist.com/j/hartford-associate-applied-scientist-machine-learning-1688651?ref=kp_br&pref=LinkedIn&jobPos=1
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
