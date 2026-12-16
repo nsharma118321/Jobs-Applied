@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-16T10:46:53.205Z
+- **Applied date:** 2026-12-16T10:47:26.270Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-engineer-paytm-bengaluru-2-to-4-years-111226019339?src=simJobDeskACP&sid=17974179907179290&xp=4&px=1
-- **Application portal:** https://www.naukri.com/job-listings-data-engineer-paytm-bengaluru-2-to-4-years-111226019339?src=simJobDeskACP&sid=17974179907179290&xp=4&px=1
+- **Original posting:** https://www.naukri.com/job-listings-delivery-ai-scientist-boston-consulting-group-gurugram-bengaluru-2-to-3-years-141226025714?src=simJobDeskACP&sid=17974180319899052&xp=2&px=14
+- **Application portal:** https://www.naukri.com/job-listings-delivery-ai-scientist-boston-consulting-group-gurugram-bengaluru-2-to-3-years-141226025714?src=simJobDeskACP&sid=17974180319899052&xp=2&px=14
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
