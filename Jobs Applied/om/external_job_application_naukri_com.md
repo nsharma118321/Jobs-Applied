@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-16T09:04:54.137Z
+- **Applied date:** 2026-12-16T09:07:30.541Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-landmark-group-bengaluru-3-to-5-years-231126005027?src=simJobDeskACP&sid=17974118420064181&xp=10&px=1
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-landmark-group-bengaluru-3-to-5-years-231126005027?src=simJobDeskACP&sid=17974118420064181&xp=10&px=1
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-net-connect-bengaluru-2-to-3-years-081226025769?src=jobsearchDesk&sid=17974117399858134&xp=2&px=1&nignbevent_src=jobsearchDeskGNB
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-net-connect-bengaluru-2-to-3-years-081226025769?src=jobsearchDesk&sid=17974117399858134&xp=2&px=1&nignbevent_src=jobsearchDeskGNB
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
