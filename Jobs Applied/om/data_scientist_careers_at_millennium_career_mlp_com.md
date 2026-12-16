@@ -3,10 +3,10 @@
 - **Company:** career.mlp.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-14T08:38:15.208Z
+- **Applied date:** 2026-12-16T10:05:18.257Z
 - **Licensed sponsor:** 
-- **Original posting:** https://career.mlp.com/careers/job/755958887554?domain=mlp.com
-- **Application portal:** https://career.mlp.com/careers/job/755958887554?domain=mlp.com
+- **Original posting:** https://career.mlp.com/careers/job/755960312354?domain=mlp.com&utm_source=linkedin
+- **Application portal:** https://career.mlp.com/careers/job/755960312354?domain=mlp.com&utm_source=linkedin
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
