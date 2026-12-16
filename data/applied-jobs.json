@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-9ca30756cc86a5a9b1ea",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4501885274/?companyName=Meril&refId=xhz%2FLywwv7hYkRPkAyIQvQ%3D%3D&trackingId=m3DajO1d5HRmmnkdH%2BbPQw%3D%3D",
+      "portalUrl": "https://www.linkedin.com/jobs/view/4501885274/?companyName=Meril&refId=xhz%2FLywwv7hYkRPkAyIQvQ%3D%3D&trackingId=m3DajO1d5HRmmnkdH%2BbPQw%3D%3D",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-16T05:18:22.996Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-16T05:18:22.996Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/view/4501885274/?companyName=Meril&refId=xhz%2FLywwv7hYkRPkAyIQvQ%3D%3D&trackingId=m3DajO1d5HRmmnkdH%2BbPQw%3D%3D\n- **Application portal:** https://www.linkedin.com/jobs/view/4501885274/?companyName=Meril&refId=xhz%2FLywwv7hYkRPkAyIQvQ%3D%3D&trackingId=m3DajO1d5HRmmnkdH%2BbPQw%3D%3D\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-37f3324947c6eb3d71f0",
       "title": "External job application",
       "company": "s3bglobal.com",
