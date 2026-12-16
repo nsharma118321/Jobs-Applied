@@ -3,10 +3,10 @@
 - **Company:** hirist.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-16T05:38:54.319Z
+- **Applied date:** 2026-12-16T05:51:10.291Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.hirist.com/j/hartford-associate-applied-scientist-machine-learning-1688651?ref=kp_br&pref=LinkedIn&jobPos=1
-- **Application portal:** https://www.hirist.com/j/hartford-associate-applied-scientist-machine-learning-1688651?ref=kp_br&pref=LinkedIn&jobPos=1
+- **Original posting:** https://www.hirist.com/j/data-scientist-gen-ai-1689968?ref=aj_rl&pref=LinkedIn&jobPos=13
+- **Application portal:** https://www.hirist.com/j/data-scientist-gen-ai-1689968?ref=aj_rl&pref=LinkedIn&jobPos=13
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
