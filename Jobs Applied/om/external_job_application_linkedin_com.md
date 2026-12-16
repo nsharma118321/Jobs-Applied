@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-16T05:18:22.996Z
+- **Applied date:** 2026-12-16T05:20:06.045Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4501885274/?companyName=Meril&refId=xhz%2FLywwv7hYkRPkAyIQvQ%3D%3D&trackingId=m3DajO1d5HRmmnkdH%2BbPQw%3D%3D
-- **Application portal:** https://www.linkedin.com/jobs/view/4501885274/?companyName=Meril&refId=xhz%2FLywwv7hYkRPkAyIQvQ%3D%3D&trackingId=m3DajO1d5HRmmnkdH%2BbPQw%3D%3D
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4500399441&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=xhz%2FLywwv7hYkRPkAyIQvQ%3D%3D&trackingId=Olk3xvuSdPUDDL3dH0mZAQ%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=105214831&distance=25.000062224028433&f_TPR=r86400
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4500399441&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=xhz%2FLywwv7hYkRPkAyIQvQ%3D%3D&trackingId=Olk3xvuSdPUDDL3dH0mZAQ%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=105214831&distance=25.000062224028433&f_TPR=r86400
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
