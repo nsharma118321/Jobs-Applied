@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-0e71e4ca3427e30794c5",
+      "title": "External job application",
+      "company": "hirist.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.hirist.com/j/data-scientist-gen-ai-1689968?ref=aj_rl&pref=LinkedIn&jobPos=13",
+      "portalUrl": "https://www.hirist.com/j/data-scientist-gen-ai-1689968?ref=aj_rl&pref=LinkedIn&jobPos=13",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-16T05:51:10.291Z",
+      "jobDescription": "# External job application\n\n- **Company:** hirist.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-16T05:51:10.291Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.hirist.com/j/data-scientist-gen-ai-1689968?ref=aj_rl&pref=LinkedIn&jobPos=13\n- **Application portal:** https://www.hirist.com/j/data-scientist-gen-ai-1689968?ref=aj_rl&pref=LinkedIn&jobPos=13\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_hirist_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-9ee17bcab481dcd376ff",
       "title": "External job application",
       "company": "hirist.com",
