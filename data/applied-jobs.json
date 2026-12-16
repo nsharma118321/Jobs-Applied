@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-1fbbdd523afa08ec02a4",
+      "title": "External job application",
+      "company": "duroflex.darwinbox.in",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://duroflex.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a68c27bbc434f9",
+      "portalUrl": "https://duroflex.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a68c27bbc434f9",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-16T11:23:04.546Z",
+      "jobDescription": "# External job application\n\n- **Company:** duroflex.darwinbox.in\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-16T11:23:04.546Z\n- **Licensed sponsor:** \n- **Original posting:** https://duroflex.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a68c27bbc434f9\n- **Application portal:** https://duroflex.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a68c27bbc434f9\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_duroflex_darwinbox_in.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-0ecb6d35ac368edf3d64",
       "title": "SC Bulk Marine Analyst",
       "company": "jobs.exxonmobil.com",
