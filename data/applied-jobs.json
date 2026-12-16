@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-bd356eb6bf495e6aea6d",
+      "title": "AI / ML Data Scientist II",
+      "company": "The Nielsen Company",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017270256",
+      "portalUrl": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017270256",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-16T06:23:23.624Z",
+      "jobDescription": "# AI / ML Data Scientist II\n\n- **Company:** The Nielsen Company\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-16T06:23:23.624Z\n- **Licensed sponsor:** \n- **Original posting:** https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017270256\n- **Application portal:** https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017270256\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nAbout the RoleThis job description outlines the responsibilities and qualifications for an AI / ML Data Scientist II role with a primary focus on designing, building, and deploying scalable machine learning systems, software engineering best practices, and the application of AI/ML principles within ...\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/ai_ml_data_scientist_ii_the_nielsen_company.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-86eb0145aadf7dd88701",
       "title": "Lead Data &amp; AI Scientist",
       "company": "lbg.wd3.myworkdayjobs.com",
