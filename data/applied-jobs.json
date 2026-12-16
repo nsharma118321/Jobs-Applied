@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-728a16da4e7f66135582",
+      "title": "External job application",
+      "company": "start.mopid.me",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://start.mopid.me/jobapply/?jobId=37-42e5a&source=job-board&igbTracker=994882938",
+      "portalUrl": "https://start.mopid.me/jobapply/?jobId=37-42e5a&source=job-board&igbTracker=994882938",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-16T09:33:29.375Z",
+      "jobDescription": "# External job application\n\n- **Company:** start.mopid.me\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-16T09:33:29.375Z\n- **Licensed sponsor:** \n- **Original posting:** https://start.mopid.me/jobapply/?jobId=37-42e5a&source=job-board&igbTracker=994882938\n- **Application portal:** https://start.mopid.me/jobapply/?jobId=37-42e5a&source=job-board&igbTracker=994882938\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_start_mopid_me.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-c1e12e0630fdcddd9656",
       "title": "Jobseeker's Login: Search the Best Jobs available in India & Abroad - Naukri.com",
       "company": "naukri.com",
