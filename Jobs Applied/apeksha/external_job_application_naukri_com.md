@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-16T10:49:15.356Z
+- **Applied date:** 2026-12-16T11:50:52.158Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-generative-ai-2-7-yrs-infosys-hyderabad-chennai-bengaluru-2-to-7-years-230926044261?src=cluster&sid=17974179626567145_1&xp=15&px=1&nignbevent_src=jobsearchDeskGNB
-- **Application portal:** https://www.naukri.com/job-listings-generative-ai-2-7-yrs-infosys-hyderabad-chennai-bengaluru-2-to-7-years-230926044261?src=cluster&sid=17974179626567145_1&xp=15&px=1&nignbevent_src=jobsearchDeskGNB
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-rl-krazy-mantra-group-of-companies-noida-bhubaneswar-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-1-to-4-years-250325500762?src=cluster&sid=17974212403954546_5&xp=11&px=1&nignbevent_src=jobsearchDeskGNB
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-rl-krazy-mantra-group-of-companies-noida-bhubaneswar-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-1-to-4-years-250325500762?src=cluster&sid=17974212403954546_5&xp=11&px=1&nignbevent_src=jobsearchDeskGNB
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
