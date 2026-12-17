@@ -3,10 +3,10 @@
 - **Company:** jobs.narayanahealth.org
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-07T10:34:53.862Z
+- **Applied date:** 2026-12-17T09:55:25.798Z
 - **Licensed sponsor:** 
-- **Original posting:** https://jobs.narayanahealth.org/NH-India/job/Bangalore-Data-Scientist-KA-560099/61602444/
-- **Application portal:** https://jobs.narayanahealth.org/NH-India/job/Bangalore-Data-Scientist-KA-560099/61602444/
+- **Original posting:** https://jobs.narayanahealth.org/NH-India/job/Bangalore-Data-Scientist-KA-560099/61602444/?utm_campaign=LinkedinJobPostings&utm_source=LinkedinJobPostings&applySourceOverride=LinkedIn
+- **Application portal:** https://jobs.narayanahealth.org/NH-India/job/Bangalore-Data-Scientist-KA-560099/61602444/?utm_campaign=LinkedinJobPostings&utm_source=LinkedinJobPostings&applySourceOverride=LinkedIn
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
