@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-bb9fdea901ea244674b8",
+      "title": "External job application",
+      "company": "ebay.wd5.myworkdayjobs.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Data-Science-Analyst_R0077250",
+      "portalUrl": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Data-Science-Analyst_R0077250",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-17T07:15:58.277Z",
+      "jobDescription": "# External job application\n\n- **Company:** ebay.wd5.myworkdayjobs.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-17T07:15:58.277Z\n- **Licensed sponsor:** \n- **Original posting:** https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Data-Science-Analyst_R0077250\n- **Application portal:** https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Data-Science-Analyst_R0077250\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_ebay_wd5_myworkdayjobs_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-efabed2b15fec87d38bf",
       "title": "Data Specialist, Oct 2025 | Forage AI",
       "company": "Forage AI",
