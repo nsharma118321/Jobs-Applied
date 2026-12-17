@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-17T11:35:15.895Z
+- **Applied date:** 2026-12-17T11:36:56.545Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-senior-data-scientist-fourkites-chennai-3-to-7-years-250826010415?src=simJobDeskACP&sid=17975072478107248&xp=4&px=1
-- **Application portal:** https://www.naukri.com/job-listings-senior-data-scientist-fourkites-chennai-3-to-7-years-250826010415?src=simJobDeskACP&sid=17975072478107248&xp=4&px=1
+- **Original posting:** https://www.naukri.com/job-listings-data-analyst-whitefield-network-bengaluru-2-to-6-years-241126027651?src=simJobDeskACP&sid=17975072478107248&xp=8&px=1
+- **Application portal:** https://www.naukri.com/job-listings-data-analyst-whitefield-network-bengaluru-2-to-6-years-241126027651?src=simJobDeskACP&sid=17975072478107248&xp=8&px=1
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
