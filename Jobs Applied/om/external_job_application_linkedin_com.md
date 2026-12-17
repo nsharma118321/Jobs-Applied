@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-17T10:59:00.116Z
+- **Applied date:** 2026-12-17T11:06:19.969Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4502168508/?companyName=Recro&refId=%2FLRS0VdBVCeVwO5y2ftlSA%3D%3D&trackingId=%2F%2FWlZzf6tP7r5I21Kr8hlA%3D%3D&applicantTrackingSystemName=LinkedIn
-- **Application portal:** https://www.linkedin.com/jobs/view/4502168508/?companyName=Recro&refId=%2FLRS0VdBVCeVwO5y2ftlSA%3D%3D&trackingId=%2F%2FWlZzf6tP7r5I21Kr8hlA%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Original posting:** https://www.linkedin.com/jobs/view/4502338260/?companyName=Nice+Software+Solutions+Pvt.+Ltd.&refId=%2FLRS0VdBVCeVwO5y2ftlSA%3D%3D&trackingId=aHTTejO2UTLhILBk0Vs7Gg%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Application portal:** https://www.linkedin.com/jobs/view/4502338260/?companyName=Nice+Software+Solutions+Pvt.+Ltd.&refId=%2FLRS0VdBVCeVwO5y2ftlSA%3D%3D&trackingId=aHTTejO2UTLhILBk0Vs7Gg%3D%3D&applicantTrackingSystemName=LinkedIn
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
