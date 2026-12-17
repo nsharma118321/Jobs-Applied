@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-e9ec5c0a5d5ff6ffdaf2",
+      "title": "Data Analyst at Bootminds Careers",
+      "company": "Bootminds",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://career.bootminds.com/jobs/data-analyst-bootminds-b29d0b",
+      "portalUrl": "https://career.bootminds.com/jobs/data-analyst-bootminds-b29d0b",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-17T08:01:10.293Z",
+      "jobDescription": "# Data Analyst at Bootminds Careers\n\n- **Company:** Bootminds\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-17T08:01:10.293Z\n- **Licensed sponsor:** \n- **Original posting:** https://career.bootminds.com/jobs/data-analyst-bootminds-b29d0b\n- **Application portal:** https://career.bootminds.com/jobs/data-analyst-bootminds-b29d0b\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nJob Description:Ability to independently follow process/procedure to execute client deliverables (using existing tools, packages, ect.)Data Profiling skills for…\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/data_analyst_at_bootminds_careers_bootminds.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-96014e731fd72bbcf514",
       "title": "External job application",
       "company": "inito.keka.com",
