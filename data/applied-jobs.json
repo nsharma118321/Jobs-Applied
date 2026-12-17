@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-f906fb0a1227a56144c5",
+      "title": "Jobs & Careers at LegittAI - Join Our Team",
+      "company": "LegittAI",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://legittai.com/company/careers#apply",
+      "portalUrl": "https://legittai.com/company/careers#apply",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-17T04:27:49.983Z",
+      "jobDescription": "# Jobs & Careers at LegittAI - Join Our Team\n\n- **Company:** LegittAI\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-17T04:27:49.983Z\n- **Licensed sponsor:** \n- **Original posting:** https://legittai.com/company/careers#apply\n- **Application portal:** https://legittai.com/company/careers#apply\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nExplore open positions at LegittAI. We are hiring engineers, designers, and business talent to build the future of AI-powered contract management.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/jobs_careers_at_legittai_join_our_team_legittai.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-32aa09ba825890038637",
       "title": "Data Scientist",
       "company": "jobs.halliburton.com",
