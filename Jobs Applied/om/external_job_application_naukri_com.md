@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-17T11:38:53.613Z
+- **Applied date:** 2026-12-17T11:40:19.069Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-analyst-bp-pune-3-to-5-years-071226019288?src=simJobDeskACP&sid=17975075063986478&xp=1&px=1
-- **Application portal:** https://www.naukri.com/job-listings-data-analyst-bp-pune-3-to-5-years-071226019288?src=simJobDeskACP&sid=17975075063986478&xp=1&px=1
+- **Original posting:** https://www.naukri.com/job-listings-data-analyst-accion-labs-mumbai-pune-bengaluru-3-to-6-years-101226040230?src=simJobDeskACP&sid=17975075867686663&xp=1&px=1
+- **Application portal:** https://www.naukri.com/job-listings-data-analyst-accion-labs-mumbai-pune-bengaluru-3-to-6-years-101226040230?src=simJobDeskACP&sid=17975075867686663&xp=1&px=1
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
