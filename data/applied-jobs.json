@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-8d967f8b87835568d9b3",
+      "title": "Data Engineering Consultant",
+      "company": "Billigence",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://billigence.bamboohr.com/careers/650",
+      "portalUrl": "https://billigence.bamboohr.com/careers/650",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-17T13:38:48.399Z",
+      "jobDescription": "# Data Engineering Consultant\n\n- **Company:** Billigence\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-17T13:38:48.399Z\n- **Licensed sponsor:** \n- **Original posting:** https://billigence.bamboohr.com/careers/650\n- **Application portal:** https://billigence.bamboohr.com/careers/650\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nAbout Billigence:\n\nBilligence is a boutique data consultancy with global outreach &amp; clientele, transforming the way organizations work with data. We leverage proven, cutting-edge technologies to design, tailor, and implement advanced Business Intelligence solutions with high added value across a wide\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/data_engineering_consultant_billigence.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-e1e18eaba311817483a7",
       "title": "Bristlecone Careers",
       "company": "Bristlecone",
