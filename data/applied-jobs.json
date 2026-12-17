@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-32aa09ba825890038637",
+      "title": "Data Scientist",
+      "company": "jobs.halliburton.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://jobs.halliburton.com/job/Bengaluru-Data-Scientist-KA-560103/1457077100",
+      "portalUrl": "https://jobs.halliburton.com/job/Bengaluru-Data-Scientist-KA-560103/1457077100",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-17T04:23:19.086Z",
+      "jobDescription": "# Data Scientist\n\n- **Company:** jobs.halliburton.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-17T04:23:19.086Z\n- **Licensed sponsor:** \n- **Original posting:** https://jobs.halliburton.com/job/Bengaluru-Data-Scientist-KA-560103/1457077100\n- **Application portal:** https://jobs.halliburton.com/job/Bengaluru-Data-Scientist-KA-560103/1457077100\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/data_scientist_jobs_halliburton_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-103bd86bf7fda626f212",
       "title": "Careers | VNAKSH Consulting",
       "company": "VNAKSH Consulting",
