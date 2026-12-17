@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-ac70e1c972934382fd70",
+      "title": "VHire - Find Your Dream Job",
+      "company": "VHire",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://career.bootminds.com/apply/data-analyst-bootminds-b29d0b/success",
+      "portalUrl": "https://career.bootminds.com/apply/data-analyst-bootminds-b29d0b/success",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-17T08:20:17.286Z",
+      "jobDescription": "# VHire - Find Your Dream Job\n\n- **Company:** VHire\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-17T08:20:17.286Z\n- **Licensed sponsor:** \n- **Original posting:** https://career.bootminds.com/apply/data-analyst-bootminds-b29d0b/success\n- **Application portal:** https://career.bootminds.com/apply/data-analyst-bootminds-b29d0b/success\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nAI-powered job matching platform. Apply in under 60 seconds. Find jobs in India across tech, engineering, design, and more.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/vhire_find_your_dream_job_vhire.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-e9ec5c0a5d5ff6ffdaf2",
       "title": "Data Analyst at Bootminds Careers",
       "company": "Bootminds",
