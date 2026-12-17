@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-16T09:07:30.541Z
+- **Applied date:** 2026-12-17T11:33:41.916Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-net-connect-bengaluru-2-to-3-years-081226025769?src=jobsearchDesk&sid=17974117399858134&xp=2&px=1&nignbevent_src=jobsearchDeskGNB
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-net-connect-bengaluru-2-to-3-years-081226025769?src=jobsearchDesk&sid=17974117399858134&xp=2&px=1&nignbevent_src=jobsearchDeskGNB
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-leading-it-co-hindco-recruitment-consultants-bengaluru-2-to-7-years-271126955871?src=jobsearchDesk&sid=1797505727191699&xp=8&px=1&nignbevent_src=jobsearchDeskGNB
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-leading-it-co-hindco-recruitment-consultants-bengaluru-2-to-7-years-271126955871?src=jobsearchDesk&sid=1797505727191699&xp=8&px=1&nignbevent_src=jobsearchDeskGNB
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
