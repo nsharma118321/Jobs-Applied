@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-bafa7b2cbb292c1f90c4",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4502168508/?companyName=Recro&refId=%2FLRS0VdBVCeVwO5y2ftlSA%3D%3D&trackingId=%2F%2FWlZzf6tP7r5I21Kr8hlA%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "portalUrl": "https://www.linkedin.com/jobs/view/4502168508/?companyName=Recro&refId=%2FLRS0VdBVCeVwO5y2ftlSA%3D%3D&trackingId=%2F%2FWlZzf6tP7r5I21Kr8hlA%3D%3D&applicantTrackingSystemName=LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-17T10:59:00.116Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-17T10:59:00.116Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/view/4502168508/?companyName=Recro&refId=%2FLRS0VdBVCeVwO5y2ftlSA%3D%3D&trackingId=%2F%2FWlZzf6tP7r5I21Kr8hlA%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Application portal:** https://www.linkedin.com/jobs/view/4502168508/?companyName=Recro&refId=%2FLRS0VdBVCeVwO5y2ftlSA%3D%3D&trackingId=%2F%2FWlZzf6tP7r5I21Kr8hlA%3D%3D&applicantTrackingSystemName=LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-bf0b5b4bf8e739738079",
       "title": "Engr III Cslt- AI Science, Bangalore, India | Verizon Careers",
       "company": "Verizon Careers",
