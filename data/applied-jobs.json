@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-dc30aa32bb068a0bbbb5",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4501653969&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=%2FPJXW%2BG4pWIZlIpYmTe6VQ%3D%3D&trackingId=j7T7mxOtKvE%2F5X6p%2BhPc7w%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=105214831&distance=25.00012522418524&f_TPR=r86400",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4501653969&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=%2FPJXW%2BG4pWIZlIpYmTe6VQ%3D%3D&trackingId=j7T7mxOtKvE%2F5X6p%2BhPc7w%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=105214831&distance=25.00012522418524&f_TPR=r86400",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-17T10:03:34.277Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-17T10:03:34.277Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4501653969&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=%2FPJXW%2BG4pWIZlIpYmTe6VQ%3D%3D&trackingId=j7T7mxOtKvE%2F5X6p%2BhPc7w%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=105214831&distance=25.00012522418524&f_TPR=r86400\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4501653969&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=%2FPJXW%2BG4pWIZlIpYmTe6VQ%3D%3D&trackingId=j7T7mxOtKvE%2F5X6p%2BhPc7w%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=105214831&distance=25.00012522418524&f_TPR=r86400\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-63e5f2bd95ff0d2b40cc",
       "title": "Data Scientist",
       "company": "jobs.narayanahealth.org",
