@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-17T11:40:19.069Z
+- **Applied date:** 2026-12-17T11:43:19.954Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-analyst-accion-labs-mumbai-pune-bengaluru-3-to-6-years-101226040230?src=simJobDeskACP&sid=17975075867686663&xp=1&px=1
-- **Application portal:** https://www.naukri.com/job-listings-data-analyst-accion-labs-mumbai-pune-bengaluru-3-to-6-years-101226040230?src=simJobDeskACP&sid=17975075867686663&xp=1&px=1
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-aavas-financiers-bengaluru-2-to-5-years-081226043177?src=simjobsjd_bottom
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-aavas-financiers-bengaluru-2-to-5-years-081226043177?src=simjobsjd_bottom
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
