@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-17T04:08:17.222Z
+- **Applied date:** 2026-12-17T08:34:47.131Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-science-analytics-strategy-night-shift-deloitte-us-india-offices-hyderabad-pune-bengaluru-2-to-6-years-071025028622?src=jobsearchDesk&sid=17974792066611241&xp=10&px=1&nignbevent_src=jobsearchDeskGNB
-- **Application portal:** https://www.naukri.com/job-listings-data-science-analytics-strategy-night-shift-deloitte-us-india-offices-hyderabad-pune-bengaluru-2-to-6-years-071025028622?src=jobsearchDesk&sid=17974792066611241&xp=10&px=1&nignbevent_src=jobsearchDeskGNB
+- **Original posting:** https://www.naukri.com/job-listings-cloud-data-analytics-engineer-cyient-limited-bengaluru-3-to-5-years-271126013065?src=jobsearchDesk&sid=17974899398103468_8&xp=3&px=10
+- **Application portal:** https://www.naukri.com/job-listings-cloud-data-analytics-engineer-cyient-limited-bengaluru-3-to-5-years-271126013065?src=jobsearchDesk&sid=17974899398103468_8&xp=3&px=10
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
