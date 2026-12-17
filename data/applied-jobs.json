@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-27ddaf2d734bbd0f9fab",
+      "title": "External job application",
+      "company": "tezo.keka.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://tezo.keka.com/careers/success/150011",
+      "portalUrl": "https://tezo.keka.com/careers/success/150011",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-17T07:45:35.561Z",
+      "jobDescription": "# External job application\n\n- **Company:** tezo.keka.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-17T07:45:35.561Z\n- **Licensed sponsor:** \n- **Original posting:** https://tezo.keka.com/careers/success/150011\n- **Application portal:** https://tezo.keka.com/careers/success/150011\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_tezo_keka_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-bb9fdea901ea244674b8",
       "title": "External job application",
       "company": "ebay.wd5.myworkdayjobs.com",
