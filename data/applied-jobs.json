@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-692ea2dd4bee6547704d",
+      "title": "RemoteStar Global Job Portal",
+      "company": "remotestar-team.freshteam.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://remotestar-team.freshteam.com/jobs/sXAxcVzbAfJ0/senior-data-scientist",
+      "portalUrl": "https://remotestar-team.freshteam.com/jobs/sXAxcVzbAfJ0/senior-data-scientist",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-17T11:21:47.729Z",
+      "jobDescription": "# RemoteStar Global Job Portal\n\n- **Company:** remotestar-team.freshteam.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-17T11:21:47.729Z\n- **Licensed sponsor:** \n- **Original posting:** https://remotestar-team.freshteam.com/jobs/sXAxcVzbAfJ0/senior-data-scientist\n- **Application portal:** https://remotestar-team.freshteam.com/jobs/sXAxcVzbAfJ0/senior-data-scientist\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/remotestar_global_job_portal_remotestar_team_freshteam_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-736a7975cbeca9185867",
       "title": "Data Scientist (Python, ML Scientist, Statistical Modelling, End to End Model Development) (3-5 years)",
       "company": "visa.wd5.myworkdayjobs.com",
