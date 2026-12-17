@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-2f3335e9137c0ec8c158",
+      "title": "Principal Data Scientist",
+      "company": "Oracle",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350630?utm_medium=jobboard&utm_source=LinkedIn",
+      "portalUrl": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350630?utm_medium=jobboard&utm_source=LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-17T10:05:12.817Z",
+      "jobDescription": "# Principal Data Scientist\n\n- **Company:** Oracle\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-17T10:05:12.817Z\n- **Licensed sponsor:** \n- **Original posting:** https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350630?utm_medium=jobboard&utm_source=LinkedIn\n- **Application portal:** https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350630?utm_medium=jobboard&utm_source=LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nIn this role you will use machine learning, LLM and agentic technologies for developing predictive and agentic applications for Oracle FDI warehouse for customers and predictive applications for ETL pipeline optimization\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/principal_data_scientist_oracle.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-dc30aa32bb068a0bbbb5",
       "title": "External job application",
       "company": "linkedin.com",
