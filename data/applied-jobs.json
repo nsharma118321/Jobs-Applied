@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-103bd86bf7fda626f212",
+      "title": "Careers | VNAKSH Consulting",
+      "company": "VNAKSH Consulting",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.vnaksh.com/careers.html#careerApplication",
+      "portalUrl": "https://www.vnaksh.com/careers.html#careerApplication",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-17T04:12:47.988Z",
+      "jobDescription": "# Careers | VNAKSH Consulting\n\n- **Company:** VNAKSH Consulting\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-17T04:12:47.988Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.vnaksh.com/careers.html#careerApplication\n- **Application portal:** https://www.vnaksh.com/careers.html#careerApplication\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nExplore careers at VNAKSH and apply for opportunities in IT consulting, SAP, software development, analytics, AI and digital transformation services.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/careers_vnaksh_consulting_vnaksh_consulting.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-cf3a0c215bbbaedd7bcc",
       "title": "External job application",
       "company": "naukri.com",
