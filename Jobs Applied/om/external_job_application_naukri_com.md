@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-17T14:10:09.230Z
+- **Applied date:** 2026-12-17T14:11:15.232Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-crescendo-global-leadership-hiring-india-bengaluru-2-to-5-years-261126031119?src=jobsearchDesk&sid=1797516576980602&xp=1&px=1
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-crescendo-global-leadership-hiring-india-bengaluru-2-to-5-years-261126031119?src=jobsearchDesk&sid=1797516576980602&xp=1&px=1
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-alexia-consulting-services-bengaluru-3-to-7-years-301126031128?src=jobsearchDesk&sid=17975077039589060&xp=8&px=1&nignbevent_src=jobsearchDeskGNB
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-alexia-consulting-services-bengaluru-3-to-7-years-301126031128?src=jobsearchDesk&sid=17975077039589060&xp=8&px=1&nignbevent_src=jobsearchDeskGNB
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
