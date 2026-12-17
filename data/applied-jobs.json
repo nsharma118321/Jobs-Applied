@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-dd7ca8ca3b9418bfb241",
+      "title": "Founding Data Pipeline Engineer — Careers at PoloPan",
+      "company": "PoloPan",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://polopan.com/careers/founding-data-pipeline-engineer#apply-for-role",
+      "portalUrl": "https://polopan.com/careers/founding-data-pipeline-engineer#apply-for-role",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-17T13:48:49.805Z",
+      "jobDescription": "# Founding Data Pipeline Engineer — Careers at PoloPan\n\n- **Company:** PoloPan\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-17T13:48:49.805Z\n- **Licensed sponsor:** \n- **Original posting:** https://polopan.com/careers/founding-data-pipeline-engineer#apply-for-role\n- **Application portal:** https://polopan.com/careers/founding-data-pipeline-engineer#apply-for-role\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nBuild and own the ingestion, normalization, and validation pipelines that process product catalogs across hundreds of fashion brands and marketplaces.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/founding_data_pipeline_engineer_careers_at_polopan_polopan.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-8d967f8b87835568d9b3",
       "title": "Data Engineering Consultant",
       "company": "Billigence",
