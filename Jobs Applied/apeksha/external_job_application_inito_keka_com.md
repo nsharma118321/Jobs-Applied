@@ -3,10 +3,10 @@
 - **Company:** inito.keka.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-17T07:53:45.787Z
+- **Applied date:** 2026-12-17T08:00:35.372Z
 - **Licensed sponsor:** 
-- **Original posting:** https://inito.keka.com/careers/jobdetails/160108
-- **Application portal:** https://inito.keka.com/careers/jobdetails/160108
+- **Original posting:** https://inito.keka.com/careers/success/160108
+- **Application portal:** https://inito.keka.com/careers/success/160108
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
