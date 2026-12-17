@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-e1e18eaba311817483a7",
+      "title": "Bristlecone Careers",
+      "company": "Bristlecone",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://iaagiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/bristlecone-careers/job/23889/apply/section/1",
+      "portalUrl": "https://iaagiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/bristlecone-careers/job/23889/apply/section/1",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-17T12:00:12.108Z",
+      "jobDescription": "# Bristlecone Careers\n\n- **Company:** Bristlecone\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-17T12:00:12.108Z\n- **Licensed sponsor:** \n- **Original posting:** https://iaagiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/bristlecone-careers/job/23889/apply/section/1\n- **Application portal:** https://iaagiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/bristlecone-careers/job/23889/apply/section/1\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/bristlecone_careers_bristlecone.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-c8a9ae9065417f77a93d",
       "title": "External job application",
       "company": "naukri.com",
