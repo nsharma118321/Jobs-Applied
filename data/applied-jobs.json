@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-c8a9ae9065417f77a93d",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-data-scientist-aavas-financiers-bengaluru-2-to-5-years-081226043177?src=simjobsjd_bottom",
+      "portalUrl": "https://www.naukri.com/job-listings-data-scientist-aavas-financiers-bengaluru-2-to-5-years-081226043177?src=simjobsjd_bottom",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-17T11:43:19.954Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-17T11:43:19.954Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-data-scientist-aavas-financiers-bengaluru-2-to-5-years-081226043177?src=simjobsjd_bottom\n- **Application portal:** https://www.naukri.com/job-listings-data-scientist-aavas-financiers-bengaluru-2-to-5-years-081226043177?src=simjobsjd_bottom\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-7c2f44723f3725554a6c",
       "title": "External job application",
       "company": "naukri.com",
