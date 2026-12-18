@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-7e7fd803a604b8ddafdb",
+      "title": "Associate Lead Data Scientist - AI Engineer",
+      "company": "job-boards.greenhouse.io",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://job-boards.greenhouse.io/sigmoid/jobs/8970313002",
+      "portalUrl": "https://job-boards.greenhouse.io/sigmoid/jobs/8970313002",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-18T19:20:41.932Z",
+      "jobDescription": "# Associate Lead Data Scientist - AI Engineer\n\n- **Company:** job-boards.greenhouse.io\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-18T19:20:41.932Z\n- **Licensed sponsor:** \n- **Original posting:** https://job-boards.greenhouse.io/sigmoid/jobs/8970313002\n- **Application portal:** https://job-boards.greenhouse.io/sigmoid/jobs/8970313002\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/associate_lead_data_scientist_ai_engineer_job_boards_greenhouse_io.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-d3c793ae82f984253564",
       "title": "External job application",
       "company": "naukri.com",
