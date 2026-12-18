@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-18T17:11:10.892Z
+- **Applied date:** 2026-12-18T19:17:50.236Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-ai-data-scientist-westernacher-consulting-pvt-ltd-bengaluru-3-to-8-years-230426501972?src=jobsearchDesk&sid=17976122404925759_1&xp=1&px=3&nignbevent_src=jobsearchDeskGNB
-- **Application portal:** https://www.naukri.com/job-listings-ai-data-scientist-westernacher-consulting-pvt-ltd-bengaluru-3-to-8-years-230426501972?src=jobsearchDesk&sid=17976122404925759_1&xp=1&px=3&nignbevent_src=jobsearchDeskGNB
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-han-digital-solution-hubballi-mangaluru-mysuru-bengaluru-belagavi-0-to-3-years-221125501255?src=cluster&sid=1797620360408335_4&xp=1&px=3
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-han-digital-solution-hubballi-mangaluru-mysuru-bengaluru-belagavi-0-to-3-years-221125501255?src=cluster&sid=1797620360408335_4&xp=1&px=3
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
