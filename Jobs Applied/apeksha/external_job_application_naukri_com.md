@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-18T19:17:50.236Z
+- **Applied date:** 2026-12-18T19:19:34.326Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-han-digital-solution-hubballi-mangaluru-mysuru-bengaluru-belagavi-0-to-3-years-221125501255?src=cluster&sid=1797620360408335_4&xp=1&px=3
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-han-digital-solution-hubballi-mangaluru-mysuru-bengaluru-belagavi-0-to-3-years-221125501255?src=cluster&sid=1797620360408335_4&xp=1&px=3
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-quess-it-solutions-bengaluru-2-to-5-years-261126021883?src=cluster&sid=1797620360408335_5&xp=3&px=4
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-quess-it-solutions-bengaluru-2-to-5-years-261126021883?src=cluster&sid=1797620360408335_5&xp=3&px=4
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
