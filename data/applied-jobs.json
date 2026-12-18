@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-2989040cb2f67aa2e2c1",
+      "title": "AI/ML Computational Science Analyst",
+      "company": "accenture.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01679550_en",
+      "portalUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01679550_en",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-18T06:05:04.900Z",
+      "jobDescription": "# AI/ML Computational Science Analyst\n\n- **Company:** accenture.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-18T06:05:04.900Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01679550_en\n- **Application portal:** https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01679550_en\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nLearn more about applying for AI/ML Computational Science Analyst position at Accenture.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/ai_ml_computational_science_analyst_accenture_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-89cd44be24d0a1665d39",
       "title": "Senior Data Analyst",
       "company": "Noora Health",
