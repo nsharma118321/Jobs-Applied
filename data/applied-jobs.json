@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-6af538c1388f1c38cd25",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4485503567&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=No50IbtW2wdq8DHWsOWpSw%3D%3D&trackingId=H8karYasSUV%2F3xSgeEYxTw%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=75&geoId=105214831&distance=25.000251224498847&f_TPR=r86400",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4485503567&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=No50IbtW2wdq8DHWsOWpSw%3D%3D&trackingId=H8karYasSUV%2F3xSgeEYxTw%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=75&geoId=105214831&distance=25.000251224498847&f_TPR=r86400",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-18T06:19:38.758Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-18T06:19:38.758Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4485503567&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=No50IbtW2wdq8DHWsOWpSw%3D%3D&trackingId=H8karYasSUV%2F3xSgeEYxTw%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=75&geoId=105214831&distance=25.000251224498847&f_TPR=r86400\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4485503567&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=No50IbtW2wdq8DHWsOWpSw%3D%3D&trackingId=H8karYasSUV%2F3xSgeEYxTw%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=75&geoId=105214831&distance=25.000251224498847&f_TPR=r86400\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-c26a5082b1d260609ee0",
       "title": "Data Analyst 3",
       "company": "amadeus.wd502.myworkdayjobs.com",
