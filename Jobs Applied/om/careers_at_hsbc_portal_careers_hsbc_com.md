@@ -3,10 +3,10 @@
 - **Company:** portal.careers.hsbc.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-09T15:06:10.946Z
+- **Applied date:** 2026-12-18T05:03:29.456Z
 - **Licensed sponsor:** 
-- **Original posting:** https://portal.careers.hsbc.com/careers?pid=563774612697598&domain=hsbc.com&jobPipeline=LinkedIn
-- **Application portal:** https://portal.careers.hsbc.com/careers?pid=563774612697598&domain=hsbc.com&jobPipeline=LinkedIn
+- **Original posting:** https://portal.careers.hsbc.com/careers?pid=563774612694307&domain=hsbc.com&jobPipeline=LinkedIn
+- **Application portal:** https://portal.careers.hsbc.com/careers?pid=563774612694307&domain=hsbc.com&jobPipeline=LinkedIn
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
