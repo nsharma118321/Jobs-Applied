@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-bfb3eb444f1acfd06dcb",
+      "title": "Westernacher Consulting - AI Data Scientist",
+      "company": "jobs.eu.lever.co",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://jobs.eu.lever.co/westernacher/20daba5c-3e04-4dc4-b474-d64ff67caaf5/apply",
+      "portalUrl": "https://jobs.eu.lever.co/westernacher/20daba5c-3e04-4dc4-b474-d64ff67caaf5/apply",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-18T17:15:59.021Z",
+      "jobDescription": "# Westernacher Consulting - AI Data Scientist\n\n- **Company:** jobs.eu.lever.co\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-18T17:15:59.021Z\n- **Licensed sponsor:** \n- **Original posting:** https://jobs.eu.lever.co/westernacher/20daba5c-3e04-4dc4-b474-d64ff67caaf5/apply\n- **Application portal:** https://jobs.eu.lever.co/westernacher/20daba5c-3e04-4dc4-b474-d64ff67caaf5/apply\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nBuild AI solutions that turn complex enterprise data into practical capabilities for business and SAP transformation. We are looking for an AI Data Scientist to help design and strengthen enterprise AI solutions across Generative AI, Retrieval-Augmented Generation, data platforms and responsible data use. In this role, you will combine Data Science, Generative AI, enterprise data platforms, and Consulting to turn complex business information into secure, reusable, and practical AI solutions. You will work with international teams across AI, data, cloud, security, and SAP consulting.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/westernacher_consulting_ai_data_scientist_jobs_eu_lever_co.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-229c71eae5d95f6269fc",
       "title": "External job application",
       "company": "naukri.com",
