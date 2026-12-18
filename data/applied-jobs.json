@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-acddcea6f9c16d347c77",
+      "title": "Monsoon",
+      "company": "app.monsoon.so",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://app.monsoon.so/jobs/12342?utm_source=linkedin_flexiple_jobpost",
+      "portalUrl": "https://app.monsoon.so/jobs/12342?utm_source=linkedin_flexiple_jobpost",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-18T17:04:08.005Z",
+      "jobDescription": "# Monsoon\n\n- **Company:** app.monsoon.so\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-18T17:04:08.005Z\n- **Licensed sponsor:** \n- **Original posting:** https://app.monsoon.so/jobs/12342?utm_source=linkedin_flexiple_jobpost\n- **Application portal:** https://app.monsoon.so/jobs/12342?utm_source=linkedin_flexiple_jobpost\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/monsoon_app_monsoon_so.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-da5e6874edbfe366ddbe",
       "title": "External job application",
       "company": "naukri.com",
