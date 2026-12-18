@@ -3,10 +3,10 @@
 - **Company:** Careers Société Générale
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-07T09:28:56.621Z
+- **Applied date:** 2026-12-18T10:03:29.380Z
 - **Licensed sponsor:** 
-- **Original posting:** https://careers.societegenerale.com/en/job-offers/data-scientist-975-en?src=JB-10600
-- **Application portal:** https://careers.societegenerale.com/en/job-offers/data-scientist-975-en?src=JB-10600
+- **Original posting:** https://careers.societegenerale.com/en/job-offers/data-scientist-1789-en?src=JB-10600
+- **Application portal:** https://careers.societegenerale.com/en/job-offers/data-scientist-1789-en?src=JB-10600
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
