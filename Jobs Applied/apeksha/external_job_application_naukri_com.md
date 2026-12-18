@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-17T08:34:47.131Z
+- **Applied date:** 2026-12-18T16:28:47.529Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-cloud-data-analytics-engineer-cyient-limited-bengaluru-3-to-5-years-271126013065?src=jobsearchDesk&sid=17974899398103468_8&xp=3&px=10
-- **Application portal:** https://www.naukri.com/job-listings-cloud-data-analytics-engineer-cyient-limited-bengaluru-3-to-5-years-271126013065?src=jobsearchDesk&sid=17974899398103468_8&xp=3&px=10
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-nerd-square-digital-solutions-private-limited-jaipur-2-to-6-years-181226501924?src=simJobDeskACP&sid=17976113040139423&xp=1&px=1
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-nerd-square-digital-solutions-private-limited-jaipur-2-to-6-years-181226501924?src=simJobDeskACP&sid=17976113040139423&xp=1&px=1
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
