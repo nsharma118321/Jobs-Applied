@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-e738ac063c76b11585d5",
+      "title": "Lead Analyst-Analytics",
+      "company": "Mashreq Careers",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7372",
+      "portalUrl": "https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7372",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-18T05:31:57.257Z",
+      "jobDescription": "# Lead Analyst-Analytics\n\n- **Company:** Mashreq Careers\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-18T05:31:57.257Z\n- **Licensed sponsor:** \n- **Original posting:** https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7372\n- **Application portal:** https://hcld.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7372\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nCreation and management of data from multiple channels and sustain a platform for advanced analytics, Business reporting using BI applications.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/lead_analyst_analytics_mashreq_careers.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-216c35a269ff338a1197",
       "title": "Careers at HSBC",
       "company": "portal.careers.hsbc.com",
