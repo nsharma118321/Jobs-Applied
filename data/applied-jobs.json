@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-ac88d456d2214a31735f",
+      "title": "Job Search India | Indeed",
+      "company": "in.indeed.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://in.indeed.com/?vjk=f116c0260a7cb3a1",
+      "portalUrl": "https://in.indeed.com/?vjk=f116c0260a7cb3a1",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-18T09:57:15.637Z",
+      "jobDescription": "# Job Search India | Indeed\n\n- **Company:** in.indeed.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-18T09:57:15.637Z\n- **Licensed sponsor:** \n- **Original posting:** https://in.indeed.com/?vjk=f116c0260a7cb3a1\n- **Application portal:** https://in.indeed.com/?vjk=f116c0260a7cb3a1\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nWith Indeed, you can search millions of jobs online to find the next step in your career. With tools for job search, resumes, company reviews and more, were with you every step of the way.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/job_search_india_indeed_in_indeed_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-a2b32ee2ca38f3c454d9",
       "title": "IT Business Analyst, Finance Reporting and Analytics - D365 CoE",
       "company": "Eurofins",
