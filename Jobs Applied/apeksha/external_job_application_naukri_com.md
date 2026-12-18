@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-18T16:35:24.539Z
+- **Applied date:** 2026-12-18T16:40:05.149Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-ai-engineer-meldx-technologies-bengaluru-3-to-5-years-161226023585?src=simJobDeskACP&sid=17976113040139423&xp=15&px=1
-- **Application portal:** https://www.naukri.com/job-listings-ai-engineer-meldx-technologies-bengaluru-3-to-5-years-161226023585?src=simJobDeskACP&sid=17976113040139423&xp=15&px=1
+- **Original posting:** https://www.naukri.com/job-listings-ai-engineer-claude-datazymes-analytics-bengaluru-2-to-4-years-201126022497?src=simJobDeskACP&sid=17976117462748835&xp=7&px=1
+- **Application portal:** https://www.naukri.com/job-listings-ai-engineer-claude-datazymes-analytics-bengaluru-2-to-4-years-201126022497?src=simJobDeskACP&sid=17976117462748835&xp=7&px=1
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
