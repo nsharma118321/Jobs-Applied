@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-18T16:44:11.165Z
+- **Applied date:** 2026-12-18T16:59:33.644Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-clifyx-technology-bengaluru-3-to-7-years-181226503247?src=jobsearchDesk&sid=17976122404925759&xp=1&px=1&nignbevent_src=jobsearchDeskGNB
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-clifyx-technology-bengaluru-3-to-7-years-181226503247?src=jobsearchDesk&sid=17976122404925759&xp=1&px=1&nignbevent_src=jobsearchDeskGNB
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-with-databricks-immediate-hiring-diggibyte-technologies-ahmedabad-chennai-bengaluru-3-to-8-years-071226006040?src=jobsearchDesk&sid=17976122404925759&xp=13&px=1&nignbevent_src=jobsearchDeskGNB
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-with-databricks-immediate-hiring-diggibyte-technologies-ahmedabad-chennai-bengaluru-3-to-8-years-071226006040?src=jobsearchDesk&sid=17976122404925759&xp=13&px=1&nignbevent_src=jobsearchDeskGNB
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
