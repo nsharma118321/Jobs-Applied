@@ -3,10 +3,10 @@
 - **Company:** Amlgo Labs
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-04T09:25:49.168Z
+- **Applied date:** 2026-12-18T10:29:20.279Z
 - **Licensed sponsor:** 
-- **Original posting:** https://amlgolabs.com/careers/6826fca1f881c9f5c7a52189
-- **Application portal:** https://amlgolabs.com/careers/6826fca1f881c9f5c7a52189
+- **Original posting:** https://amlgolabs.com/careers/682715f820d2a8bf9e6ff496
+- **Application portal:** https://amlgolabs.com/careers/682715f820d2a8bf9e6ff496
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
