@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-17T14:11:15.232Z
+- **Applied date:** 2026-12-18T10:36:24.962Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-alexia-consulting-services-bengaluru-3-to-7-years-301126031128?src=jobsearchDesk&sid=17975077039589060&xp=8&px=1&nignbevent_src=jobsearchDeskGNB
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-alexia-consulting-services-bengaluru-3-to-7-years-301126031128?src=jobsearchDesk&sid=17975077039589060&xp=8&px=1&nignbevent_src=jobsearchDeskGNB
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-ujjivan-small-finance-bank-bengaluru-3-to-6-years-171226037299?src=jobsearchDesk&sid=17975901641062850&xp=1&px=1
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-ujjivan-small-finance-bank-bengaluru-3-to-6-years-171226037299?src=jobsearchDesk&sid=17975901641062850&xp=1&px=1
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
