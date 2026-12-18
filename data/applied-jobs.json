@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-795f4ea3f317e34fc68f",
+      "title": "External job application",
+      "company": "tvsmsampark.darwinbox.in",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://tvsmsampark.darwinbox.in/ms/candidatev2/5ffc190a05f27/careers/jobDetails/a6b2133c0b0684",
+      "portalUrl": "https://tvsmsampark.darwinbox.in/ms/candidatev2/5ffc190a05f27/careers/jobDetails/a6b2133c0b0684",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-18T08:01:29.425Z",
+      "jobDescription": "# External job application\n\n- **Company:** tvsmsampark.darwinbox.in\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-18T08:01:29.425Z\n- **Licensed sponsor:** \n- **Original posting:** https://tvsmsampark.darwinbox.in/ms/candidatev2/5ffc190a05f27/careers/jobDetails/a6b2133c0b0684\n- **Application portal:** https://tvsmsampark.darwinbox.in/ms/candidatev2/5ffc190a05f27/careers/jobDetails/a6b2133c0b0684\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_tvsmsampark_darwinbox_in.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-0fbed7a7893b67737a37",
       "title": "External job application",
       "company": "stancorpglobal.darwinbox.in",
