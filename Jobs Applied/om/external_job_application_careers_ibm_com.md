@@ -3,10 +3,10 @@
 - **Company:** careers.ibm.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-11-12T18:06:11.624Z
+- **Applied date:** 2026-12-18T05:44:39.946Z
 - **Licensed sponsor:** 
-- **Original posting:** https://careers.ibm.com/en_US/careers/JobDetail?jobId=141011&source=SN_LinkedIn
-- **Application portal:** https://careers.ibm.com/en_US/careers/JobDetail?jobId=141011&source=SN_LinkedIn
+- **Original posting:** https://careers.ibm.com/en_US/careers/JobDetail?jobId=135767&source=SN_LinkedIn
+- **Application portal:** https://careers.ibm.com/en_US/careers/JobDetail?jobId=135767&source=SN_LinkedIn
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
