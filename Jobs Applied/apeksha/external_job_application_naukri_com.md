@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-18T16:29:45.398Z
+- **Applied date:** 2026-12-18T16:35:01.079Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-analyst-nbfc-incred-mumbai-3-to-8-years-171226014437?src=simJobDeskACP&sid=17976113040139423&xp=4&px=1
-- **Application portal:** https://www.naukri.com/job-listings-data-analyst-nbfc-incred-mumbai-3-to-8-years-171226014437?src=simJobDeskACP&sid=17976113040139423&xp=4&px=1
+- **Original posting:** https://www.naukri.com/job-listings-power-bi-developer-ergo-technology-services-mumbai-3-to-6-years-161226013542?src=simJobDeskACP&sid=17976113040139423&xp=10&px=1
+- **Application portal:** https://www.naukri.com/job-listings-power-bi-developer-ergo-technology-services-mumbai-3-to-6-years-161226013542?src=simJobDeskACP&sid=17976113040139423&xp=10&px=1
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
