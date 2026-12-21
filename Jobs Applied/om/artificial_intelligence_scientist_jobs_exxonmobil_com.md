@@ -3,10 +3,10 @@
 - **Company:** jobs.exxonmobil.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-10-26T12:58:27.180Z
+- **Applied date:** 2026-12-21T09:54:53.215Z
 - **Licensed sponsor:** 
-- **Original posting:** https://jobs.exxonmobil.com/job/Bangalore-Artificial-Intelligence-Scientist-KA-560066/1435637000/?feedId=223600&utm_source=LinkedInJobPostings&utm_campaign=EOM_Linkedin
-- **Application portal:** https://jobs.exxonmobil.com/job/Bangalore-Artificial-Intelligence-Scientist-KA-560066/1435637000/?feedId=223600&utm_source=LinkedInJobPostings&utm_campaign=EOM_Linkedin
+- **Original posting:** https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Artificial-Intelligence-Scientist-KA-560066/1435637000/
+- **Application portal:** https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Artificial-Intelligence-Scientist-KA-560066/1435637000/
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
