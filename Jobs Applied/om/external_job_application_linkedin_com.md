@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-21T05:31:35.533Z
+- **Applied date:** 2026-12-21T05:35:27.483Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4502533074/?companyName=Weekday+%28YC+W21%29&refId=MqkxIvoeSDjr0A063gk6eQ%3D%3D&trackingId=nbvdJlZqjp88HvafjSgTBQ%3D%3D&applicantTrackingSystemName=Lever
-- **Application portal:** https://www.linkedin.com/jobs/view/4502533074/?companyName=Weekday+%28YC+W21%29&refId=MqkxIvoeSDjr0A063gk6eQ%3D%3D&trackingId=nbvdJlZqjp88HvafjSgTBQ%3D%3D&applicantTrackingSystemName=Lever
+- **Original posting:** https://www.linkedin.com/jobs/view/4502930605/?companyName=Networth+Corp&refId=Z%2B3FyqtjKdqwV87Dgtce9g%3D%3D&trackingId=jwzdonDZNYmQe4A8gic7%2Bw%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Application portal:** https://www.linkedin.com/jobs/view/4502930605/?companyName=Networth+Corp&refId=Z%2B3FyqtjKdqwV87Dgtce9g%3D%3D&trackingId=jwzdonDZNYmQe4A8gic7%2Bw%3D%3D&applicantTrackingSystemName=LinkedIn
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
