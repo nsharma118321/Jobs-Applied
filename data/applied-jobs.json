@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-cfdb57053aa495160ed9",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4502533074/?companyName=Weekday+%28YC+W21%29&refId=MqkxIvoeSDjr0A063gk6eQ%3D%3D&trackingId=nbvdJlZqjp88HvafjSgTBQ%3D%3D&applicantTrackingSystemName=Lever",
+      "portalUrl": "https://www.linkedin.com/jobs/view/4502533074/?companyName=Weekday+%28YC+W21%29&refId=MqkxIvoeSDjr0A063gk6eQ%3D%3D&trackingId=nbvdJlZqjp88HvafjSgTBQ%3D%3D&applicantTrackingSystemName=Lever",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-21T05:31:35.533Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-21T05:31:35.533Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/view/4502533074/?companyName=Weekday+%28YC+W21%29&refId=MqkxIvoeSDjr0A063gk6eQ%3D%3D&trackingId=nbvdJlZqjp88HvafjSgTBQ%3D%3D&applicantTrackingSystemName=Lever\n- **Application portal:** https://www.linkedin.com/jobs/view/4502533074/?companyName=Weekday+%28YC+W21%29&refId=MqkxIvoeSDjr0A063gk6eQ%3D%3D&trackingId=nbvdJlZqjp88HvafjSgTBQ%3D%3D&applicantTrackingSystemName=Lever\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-62fb3e942c9c70292092",
       "title": "External job application",
       "company": "linkedin.com",
