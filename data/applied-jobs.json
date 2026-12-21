@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-8d298da988c149689fb8",
+      "title": "Data Scientist",
+      "company": "gramener.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://gramener.com/careers/data-scientist/",
+      "portalUrl": "https://gramener.com/careers/data-scientist/",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-21T10:21:38.135Z",
+      "jobDescription": "# Data Scientist\n\n- **Company:** gramener.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-21T10:21:38.135Z\n- **Licensed sponsor:** \n- **Original posting:** https://gramener.com/careers/data-scientist/\n- **Application portal:** https://gramener.com/careers/data-scientist/\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/data_scientist_gramener_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-2cacfa70450642f2e3d1",
       "title": "One97 Communications Ltd Careers | Latest jobs at One97 Communications Ltd - Ripplehire.com",
       "company": "paytm.ripplehire.com",
