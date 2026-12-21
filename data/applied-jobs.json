@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-3c6b2a47b8530bb2539c",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-senior-data-scientist-goibibo-gurugram-bengaluru-2-to-5-years-261126014497?src=jobsearchDesk",
+      "portalUrl": "https://www.naukri.com/job-listings-senior-data-scientist-goibibo-gurugram-bengaluru-2-to-5-years-261126014497?src=jobsearchDesk",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-21T09:58:04.476Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-21T09:58:04.476Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-senior-data-scientist-goibibo-gurugram-bengaluru-2-to-5-years-261126014497?src=jobsearchDesk\n- **Application portal:** https://www.naukri.com/job-listings-senior-data-scientist-goibibo-gurugram-bengaluru-2-to-5-years-261126014497?src=jobsearchDesk\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-9671c6ead0baf637275f",
       "title": "Artificial Intelligence Scientist",
       "company": "jobs.exxonmobil.com",
