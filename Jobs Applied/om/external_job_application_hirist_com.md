@@ -3,10 +3,10 @@
 - **Company:** hirist.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-16T05:51:10.291Z
+- **Applied date:** 2026-12-21T09:43:34.791Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.hirist.com/j/data-scientist-gen-ai-1689968?ref=aj_rl&pref=LinkedIn&jobPos=13
-- **Application portal:** https://www.hirist.com/j/data-scientist-gen-ai-1689968?ref=aj_rl&pref=LinkedIn&jobPos=13
+- **Original posting:** https://www.hirist.com/j/data-scientist-generative-ai-1690624?ref=naukri_tt&utm_source=naukri_tt
+- **Application portal:** https://www.hirist.com/j/data-scientist-generative-ai-1690624?ref=naukri_tt&utm_source=naukri_tt
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
