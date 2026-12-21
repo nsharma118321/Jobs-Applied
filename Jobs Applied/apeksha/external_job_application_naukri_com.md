@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-18T19:19:34.326Z
+- **Applied date:** 2026-12-21T15:46:08.467Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-quess-it-solutions-bengaluru-2-to-5-years-261126021883?src=cluster&sid=1797620360408335_5&xp=3&px=4
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-quess-it-solutions-bengaluru-2-to-5-years-261126021883?src=cluster&sid=1797620360408335_5&xp=3&px=4
+- **Original posting:** https://www.naukri.com/job-listings-lead-data-scientist-retail-demand-forecasting-o9-solutions-bengaluru-3-to-13-years-231126021716?src=jobsearchDesk
+- **Application portal:** https://www.naukri.com/job-listings-lead-data-scientist-retail-demand-forecasting-o9-solutions-bengaluru-3-to-13-years-231126021716?src=jobsearchDesk
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
