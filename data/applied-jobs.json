@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-b6991b8152d50aa6b128",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4503651256&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=JL%2BcsTgJ9JHnWVD8ppf9hw%3D%3D&trackingId=3JgP7OnP4IcM6yIYg836Uw%3D%3D&keywords=Data%20Scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ss0JV6nUpbaFQIV4F2Tjiw%3D%3D&geoId=105214831&distance=25.00044022496926&f_TPR=r86400&f_AL=true",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4503651256&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=JL%2BcsTgJ9JHnWVD8ppf9hw%3D%3D&trackingId=3JgP7OnP4IcM6yIYg836Uw%3D%3D&keywords=Data%20Scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ss0JV6nUpbaFQIV4F2Tjiw%3D%3D&geoId=105214831&distance=25.00044022496926&f_TPR=r86400&f_AL=true",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-21T15:48:54.802Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-21T15:48:54.802Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4503651256&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=JL%2BcsTgJ9JHnWVD8ppf9hw%3D%3D&trackingId=3JgP7OnP4IcM6yIYg836Uw%3D%3D&keywords=Data%20Scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ss0JV6nUpbaFQIV4F2Tjiw%3D%3D&geoId=105214831&distance=25.00044022496926&f_TPR=r86400&f_AL=true\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4503651256&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=JL%2BcsTgJ9JHnWVD8ppf9hw%3D%3D&trackingId=3JgP7OnP4IcM6yIYg836Uw%3D%3D&keywords=Data%20Scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ss0JV6nUpbaFQIV4F2Tjiw%3D%3D&geoId=105214831&distance=25.00044022496926&f_TPR=r86400&f_AL=true\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nToday’s top 63 Data Scientist jobs in Bengaluru. Leverage your professional network, and get hired. New Data Scientist jobs added daily.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-a8380524c14bbf343fc5",
       "title": "External job application",
       "company": "naukri.com",
