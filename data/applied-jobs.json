@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-66bd6f2e16742ac9c4b5",
+      "title": "Python AI/ML Engineer",
+      "company": "jobs.exxonmobil.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Python-AIML-Engineer-KA-560066/1459519200/?applySourceOverride=Indeed",
+      "portalUrl": "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Python-AIML-Engineer-KA-560066/1459519200/?applySourceOverride=Indeed",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-21T05:39:37.714Z",
+      "jobDescription": "# Python AI/ML Engineer\n\n- **Company:** jobs.exxonmobil.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-21T05:39:37.714Z\n- **Licensed sponsor:** \n- **Original posting:** https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Python-AIML-Engineer-KA-560066/1459519200/?applySourceOverride=Indeed\n- **Application portal:** https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Python-AIML-Engineer-KA-560066/1459519200/?applySourceOverride=Indeed\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/python_ai_ml_engineer_jobs_exxonmobil_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-a5471f6a20c883dd7f31",
       "title": "Job Search India | Indeed",
       "company": "in.indeed.com",
