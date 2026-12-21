@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-d4fcc20ac40f37bbb842",
+      "title": "Lead Data Science and GenAI",
+      "company": "careers.indegene.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://careers.indegene.com/job/Bangalore-Lead-Data-Science-and-GenAI/62507444?utm_source=Indeed&utm_medium=organic&utm_campaign=Indeed",
+      "portalUrl": "https://careers.indegene.com/job/Bangalore-Lead-Data-Science-and-GenAI/62507444?utm_source=Indeed&utm_medium=organic&utm_campaign=Indeed",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-21T07:24:39.614Z",
+      "jobDescription": "# Lead Data Science and GenAI\n\n- **Company:** careers.indegene.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-21T07:24:39.614Z\n- **Licensed sponsor:** \n- **Original posting:** https://careers.indegene.com/job/Bangalore-Lead-Data-Science-and-GenAI/62507444?utm_source=Indeed&utm_medium=organic&utm_campaign=Indeed\n- **Application portal:** https://careers.indegene.com/job/Bangalore-Lead-Data-Science-and-GenAI/62507444?utm_source=Indeed&utm_medium=organic&utm_campaign=Indeed\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/lead_data_science_and_genai_careers_indegene_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-68ae2144f183bd97ee50",
       "title": "Sr Data Scientist | PayPal",
       "company": "paypal.eightfold.ai",
