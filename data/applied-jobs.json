@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-8c6236b0fd496bdcfaa0",
+      "title": "Data Scientist",
+      "company": "EXL Talent Acquisition Team",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/22913",
+      "portalUrl": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/22913",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-21T10:33:33.106Z",
+      "jobDescription": "# Data Scientist\n\n- **Company:** EXL Talent Acquisition Team\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-21T10:33:33.106Z\n- **Licensed sponsor:** \n- **Original posting:** https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/22913\n- **Application portal:** https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/22913\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nWe are seeking a Data Analyst to support optimization initiatives across Chatbot and Voice AI solutions. This role focuses on analyzing conversational data, identifying customer experience gaps, evaluating Virtual Assistant (VA) journey performance, and generating actionable insights to improve automation outcomes and customer satisfaction.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/data_scientist_exl_talent_acquisition_team.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-6440f6953de08ceedd93",
       "title": "Lead AI/ML Engineer at UnitedHealth Group",
       "company": "careers.unitedhealthgroup.com",
