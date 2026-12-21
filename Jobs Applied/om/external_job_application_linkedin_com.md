@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-18T06:19:38.758Z
+- **Applied date:** 2026-12-21T05:12:11.026Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4485503567&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=No50IbtW2wdq8DHWsOWpSw%3D%3D&trackingId=H8karYasSUV%2F3xSgeEYxTw%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=75&geoId=105214831&distance=25.000251224498847&f_TPR=r86400
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4485503567&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=No50IbtW2wdq8DHWsOWpSw%3D%3D&trackingId=H8karYasSUV%2F3xSgeEYxTw%3D%3D&keywords=data%20scientist&origin=JOBS_HOME_KEYWORD_HISTORY&start=75&geoId=105214831&distance=25.000251224498847&f_TPR=r86400
+- **Original posting:** https://www.linkedin.com/jobs/view/4502098096/?companyName=Weekday+AI+%28YC+W21%29&refId=%2Bda71tG6%2BpRo64826K3D1g%3D%3D&trackingId=bdPTNj0oAcpLRAeKuM2Yrw%3D%3D&applicantTrackingSystemName=Workable
+- **Application portal:** https://www.linkedin.com/jobs/view/4502098096/?companyName=Weekday+AI+%28YC+W21%29&refId=%2Bda71tG6%2BpRo64826K3D1g%3D%3D&trackingId=bdPTNj0oAcpLRAeKuM2Yrw%3D%3D&applicantTrackingSystemName=Workable
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
