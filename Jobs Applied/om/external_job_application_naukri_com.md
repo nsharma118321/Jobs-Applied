@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-21T09:41:18.175Z
+- **Applied date:** 2026-12-21T09:58:04.476Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-consultant-vhr-professional-services-singapore-4-to-9-years-050125001406?src=drecomm_dashboard_aurus
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-consultant-vhr-professional-services-singapore-4-to-9-years-050125001406?src=drecomm_dashboard_aurus
+- **Original posting:** https://www.naukri.com/job-listings-senior-data-scientist-goibibo-gurugram-bengaluru-2-to-5-years-261126014497?src=jobsearchDesk
+- **Application portal:** https://www.naukri.com/job-listings-senior-data-scientist-goibibo-gurugram-bengaluru-2-to-5-years-261126014497?src=jobsearchDesk
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
