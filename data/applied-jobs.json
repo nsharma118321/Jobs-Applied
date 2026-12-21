@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-a467d827b85dadc86177",
+      "title": "External job application",
+      "company": "naukri.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.naukri.com/job-listings-data-scientist-consultant-vhr-professional-services-singapore-4-to-9-years-050125001406?src=drecomm_dashboard_aurus",
+      "portalUrl": "https://www.naukri.com/job-listings-data-scientist-consultant-vhr-professional-services-singapore-4-to-9-years-050125001406?src=drecomm_dashboard_aurus",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-21T09:41:18.175Z",
+      "jobDescription": "# External job application\n\n- **Company:** naukri.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-21T09:41:18.175Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.naukri.com/job-listings-data-scientist-consultant-vhr-professional-services-singapore-4-to-9-years-050125001406?src=drecomm_dashboard_aurus\n- **Application portal:** https://www.naukri.com/job-listings-data-scientist-consultant-vhr-professional-services-singapore-4-to-9-years-050125001406?src=drecomm_dashboard_aurus\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_naukri_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-a6a60802cb73bbb8798f",
       "title": "Business Analyst - Agentic AI Composable Commerce | PhaseZero",
       "company": "Agentic AI Composable Commerce | PhaseZero -",
