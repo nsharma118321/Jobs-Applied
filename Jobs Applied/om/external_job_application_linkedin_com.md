@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-21T05:35:27.483Z
+- **Applied date:** 2026-12-22T05:09:14.843Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4502930605/?companyName=Networth+Corp&refId=Z%2B3FyqtjKdqwV87Dgtce9g%3D%3D&trackingId=jwzdonDZNYmQe4A8gic7%2Bw%3D%3D&applicantTrackingSystemName=LinkedIn
-- **Application portal:** https://www.linkedin.com/jobs/view/4502930605/?companyName=Networth+Corp&refId=Z%2B3FyqtjKdqwV87Dgtce9g%3D%3D&trackingId=jwzdonDZNYmQe4A8gic7%2Bw%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4503149421&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=8BSfQ0g1E8ErDlmrTEkISA%3D%3D&trackingId=9sOYsopvRdItLnSH%2B8ylRg%3D%3D&keywords=Data%20Scientist&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=105214831&distance=25.000502225123576&f_TPR=r86400&f_AL=true
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4503149421&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=8BSfQ0g1E8ErDlmrTEkISA%3D%3D&trackingId=9sOYsopvRdItLnSH%2B8ylRg%3D%3D&keywords=Data%20Scientist&origin=JOBS_HOME_KEYWORD_HISTORY&geoId=105214831&distance=25.000502225123576&f_TPR=r86400&f_AL=true
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
