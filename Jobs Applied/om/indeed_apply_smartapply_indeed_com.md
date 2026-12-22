@@ -3,10 +3,10 @@
 - **Company:** smartapply.indeed.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-03T11:30:58.560Z
+- **Applied date:** 2026-12-22T06:16:28.917Z
 - **Licensed sponsor:** 
-- **Original posting:** https://smartapply.indeed.com/beta/indeedapply/form/contact-info-module
-- **Application portal:** https://smartapply.indeed.com/beta/indeedapply/form/contact-info-module
+- **Original posting:** https://smartapply.indeed.com/beta/indeedapply/form/resume-selection-module/resume-selection
+- **Application portal:** https://smartapply.indeed.com/beta/indeedapply/form/resume-selection-module/resume-selection
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
