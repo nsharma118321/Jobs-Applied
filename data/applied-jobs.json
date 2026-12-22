@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-213b6f1e5ed5845accb6",
+      "title": "Final Quadrant",
+      "company": "finalquadrant.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.finalquadrant.com/jobs",
+      "portalUrl": "https://www.finalquadrant.com/jobs",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-22T06:00:05.617Z",
+      "jobDescription": "# Final Quadrant\n\n- **Company:** finalquadrant.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-22T06:00:05.617Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.finalquadrant.com/jobs\n- **Application portal:** https://www.finalquadrant.com/jobs\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nFinalQuadrant SuiteCase is a complete Travel Technology platform for Travel Agents & Tour Operators.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/final_quadrant_finalquadrant_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-c729b51c63921f361a50",
       "title": "Product Analyst/ Analytics Consultant - TEG Analytics",
       "company": "TEG Analytics",
