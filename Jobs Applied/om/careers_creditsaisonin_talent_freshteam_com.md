@@ -3,13 +3,13 @@
 - **Company:** creditsaisonin-talent.freshteam.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-02T15:52:03.511Z
+- **Applied date:** 2026-12-22T05:23:28.061Z
 - **Licensed sponsor:** 
-- **Original posting:** https://creditsaisonin-talent.freshteam.com/jobs/G88tQBZh-9S2/data-scientist
-- **Application portal:** https://creditsaisonin-talent.freshteam.com/jobs/G88tQBZh-9S2/data-scientist
+- **Original posting:** https://creditsaisonin-talent.freshteam.com/jobs/Ye0IlaNr2adP/data-analyst-senior-data-analyst-ds-analytics
+- **Application portal:** https://creditsaisonin-talent.freshteam.com/jobs/Ye0IlaNr2adP/data-analyst-senior-data-analyst-ds-analytics
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
 ## Job description captured at application time
 
-The full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.
+Posted by :  Credit Saison India | PYTHON,SQL,DATA ANALYTICS,DATA ANALYSIS,HYPOTHESIS TESTING,STATISTICS,PROBABILITY
