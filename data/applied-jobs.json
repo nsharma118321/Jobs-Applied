@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-3c13de0e913ade38db38",
+      "title": "Careers",
+      "company": "creditsaisonin-talent.freshteam.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://creditsaisonin-talent.freshteam.com/jobs/Ye0IlaNr2adP/data-analyst-senior-data-analyst-ds-analytics",
+      "portalUrl": "https://creditsaisonin-talent.freshteam.com/jobs/Ye0IlaNr2adP/data-analyst-senior-data-analyst-ds-analytics",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-22T05:23:28.061Z",
+      "jobDescription": "# Careers\n\n- **Company:** creditsaisonin-talent.freshteam.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-22T05:23:28.061Z\n- **Licensed sponsor:** \n- **Original posting:** https://creditsaisonin-talent.freshteam.com/jobs/Ye0IlaNr2adP/data-analyst-senior-data-analyst-ds-analytics\n- **Application portal:** https://creditsaisonin-talent.freshteam.com/jobs/Ye0IlaNr2adP/data-analyst-senior-data-analyst-ds-analytics\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nPosted by :  Credit Saison India | PYTHON,SQL,DATA ANALYTICS,DATA ANALYSIS,HYPOTHESIS TESTING,STATISTICS,PROBABILITY\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/careers_creditsaisonin_talent_freshteam_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-69e6f6985580a0d493f3",
       "title": "Job Search India | Indeed",
       "company": "in.indeed.com",
