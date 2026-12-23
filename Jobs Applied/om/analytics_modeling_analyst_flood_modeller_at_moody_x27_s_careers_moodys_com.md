@@ -3,10 +3,10 @@
 - **Company:** careers.moodys.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-10-26T13:39:19.705Z
+- **Applied date:** 2026-12-23T14:58:57.194Z
 - **Licensed sponsor:** 
-- **Original posting:** https://careers.moodys.com/en/job/-/-/49841/102167546064?utm_source=linkedin&jobPipeline=LinkedIn
-- **Application portal:** https://careers.moodys.com/en/job/-/-/49841/102167546064?utm_source=linkedin&jobPipeline=LinkedIn
+- **Original posting:** https://careers.moodys.com/en/job/-/-/49841/102167546064?jobPipeline=LinkedIn&utm_source=linkedin
+- **Application portal:** https://careers.moodys.com/en/job/-/-/49841/102167546064?jobPipeline=LinkedIn&utm_source=linkedin
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
