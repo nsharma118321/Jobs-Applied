@@ -3,10 +3,10 @@
 - **Company:** in.indeed.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-23T16:07:07.675Z
+- **Applied date:** 2026-12-23T16:11:00.496Z
 - **Licensed sponsor:** 
-- **Original posting:** https://in.indeed.com/jobs?q=Data+Scientist&l=bangalore%2C+maharashtra&radius=25&from=searchOnDesktopSerp%2Cwhatautocomplete%2CwhatautocompleteSourceStandard&vjk=9b4e4528ed481289
-- **Application portal:** https://in.indeed.com/jobs?q=Data+Scientist&l=bangalore%2C+maharashtra&radius=25&from=searchOnDesktopSerp%2Cwhatautocomplete%2CwhatautocompleteSourceStandard&vjk=9b4e4528ed481289
+- **Original posting:** https://in.indeed.com/jobs?q=Data+Scientist&l=bangalore%2C+maharashtra&radius=25&from=searchOnDesktopSerp%2Cwhatautocomplete%2CwhatautocompleteSourceStandard&vjk=4109e4de0eef5daa
+- **Application portal:** https://in.indeed.com/jobs?q=Data+Scientist&l=bangalore%2C+maharashtra&radius=25&from=searchOnDesktopSerp%2Cwhatautocomplete%2CwhatautocompleteSourceStandard&vjk=4109e4de0eef5daa
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
