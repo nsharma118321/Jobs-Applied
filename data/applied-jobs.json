@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-dc1c79f9c0d1a76a6856",
+      "title": "External job application",
+      "company": "gdtc.keka.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://gdtc.keka.com/careers/jobdetails/83570",
+      "portalUrl": "https://gdtc.keka.com/careers/jobdetails/83570",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-23T16:24:51.980Z",
+      "jobDescription": "# External job application\n\n- **Company:** gdtc.keka.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-23T16:24:51.980Z\n- **Licensed sponsor:** \n- **Original posting:** https://gdtc.keka.com/careers/jobdetails/83570\n- **Application portal:** https://gdtc.keka.com/careers/jobdetails/83570\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_gdtc_keka_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-c053a52760050c88387d",
       "title": "External job application",
       "company": "in.indeed.com",
