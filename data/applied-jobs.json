@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-0fe69fcbcbe482c0dfe9",
+      "title": "Data Strategist",
+      "company": "accenture.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5286006-S1931520_en&title=Data+Strategist&SRC=RECNau",
+      "portalUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5286006-S1931520_en&title=Data+Strategist&SRC=RECNau",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-23T17:41:19.319Z",
+      "jobDescription": "# Data Strategist\n\n- **Company:** accenture.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-23T17:41:19.319Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5286006-S1931520_en&title=Data+Strategist&SRC=RECNau\n- **Application portal:** https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5286006-S1931520_en&title=Data+Strategist&SRC=RECNau\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/data_strategist_accenture_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-d796f969b16c83211e23",
       "title": "External job application",
       "company": "diconium.wd3.myworkdayjobs.com",
