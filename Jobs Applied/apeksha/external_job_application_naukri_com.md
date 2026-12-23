@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-23T17:27:06.330Z
+- **Applied date:** 2026-12-23T17:28:10.900Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-scientist-kotak-mahindra-bank-bengaluru-4-to-8-years-031126017960?src=jobsearchDesk
-- **Application portal:** https://www.naukri.com/job-listings-data-scientist-kotak-mahindra-bank-bengaluru-4-to-8-years-031126017960?src=jobsearchDesk
+- **Original posting:** https://www.naukri.com/job-listings-senior-data-scientist-hilabs-bengaluru-3-to-5-years-301225505599?src=jobsearchDesk
+- **Application portal:** https://www.naukri.com/job-listings-senior-data-scientist-hilabs-bengaluru-3-to-5-years-301225505599?src=jobsearchDesk
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
