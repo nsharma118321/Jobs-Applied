@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-23T17:28:10.900Z
+- **Applied date:** 2026-12-23T17:28:30.842Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-senior-data-scientist-hilabs-bengaluru-3-to-5-years-301225505599?src=jobsearchDesk
-- **Application portal:** https://www.naukri.com/job-listings-senior-data-scientist-hilabs-bengaluru-3-to-5-years-301225505599?src=jobsearchDesk
+- **Original posting:** https://www.naukri.com/job-listings-associate-data-scientist-metyis-gurugram-bengaluru-3-to-6-years-161226018942?src=jobsearchDesk
+- **Application portal:** https://www.naukri.com/job-listings-associate-data-scientist-metyis-gurugram-bengaluru-3-to-6-years-161226018942?src=jobsearchDesk
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
