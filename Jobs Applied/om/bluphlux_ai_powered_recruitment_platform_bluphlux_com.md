@@ -3,10 +3,10 @@
 - **Company:** bluphlux.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-11T16:01:09.307Z
+- **Applied date:** 2026-12-23T17:30:33.270Z
 - **Licensed sponsor:** 
-- **Original posting:** https://bluphlux.com/apply/666def0950b79e5fd08c9cf7/6915a73a12084e576d92142b
-- **Application portal:** https://bluphlux.com/apply/666def0950b79e5fd08c9cf7/6915a73a12084e576d92142b
+- **Original posting:** https://bluphlux.com/apply/666def0950b79e5fd08c9cf7/694a5e288f8334404f92bd5c
+- **Application portal:** https://bluphlux.com/apply/666def0950b79e5fd08c9cf7/694a5e288f8334404f92bd5c
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
