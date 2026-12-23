@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-ca398794bcb6bf904f70",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4503598970/apply/?companyName=Swiggy&refId=cXrABVdOrJcMVoZ8FoWsFA%3D%3D&trackingId=seB0kzI7z08%2BZCEtpmwc%2Fg%3D%3D&applicantTrackingSystemName=SmartRecruiters",
+      "portalUrl": "https://www.linkedin.com/jobs/view/4503598970/apply/?companyName=Swiggy&refId=cXrABVdOrJcMVoZ8FoWsFA%3D%3D&trackingId=seB0kzI7z08%2BZCEtpmwc%2Fg%3D%3D&applicantTrackingSystemName=SmartRecruiters",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-23T14:19:02.944Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-23T14:19:02.944Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/view/4503598970/apply/?companyName=Swiggy&refId=cXrABVdOrJcMVoZ8FoWsFA%3D%3D&trackingId=seB0kzI7z08%2BZCEtpmwc%2Fg%3D%3D&applicantTrackingSystemName=SmartRecruiters\n- **Application portal:** https://www.linkedin.com/jobs/view/4503598970/apply/?companyName=Swiggy&refId=cXrABVdOrJcMVoZ8FoWsFA%3D%3D&trackingId=seB0kzI7z08%2BZCEtpmwc%2Fg%3D%3D&applicantTrackingSystemName=SmartRecruiters\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-c8781241d7d82165b6d3",
       "title": "External job application",
       "company": "linkedin.com",
