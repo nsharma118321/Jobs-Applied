@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-21T15:46:08.467Z
+- **Applied date:** 2026-12-23T17:27:06.330Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-lead-data-scientist-retail-demand-forecasting-o9-solutions-bengaluru-3-to-13-years-231126021716?src=jobsearchDesk
-- **Application portal:** https://www.naukri.com/job-listings-lead-data-scientist-retail-demand-forecasting-o9-solutions-bengaluru-3-to-13-years-231126021716?src=jobsearchDesk
+- **Original posting:** https://www.naukri.com/job-listings-data-scientist-kotak-mahindra-bank-bengaluru-4-to-8-years-031126017960?src=jobsearchDesk
+- **Application portal:** https://www.naukri.com/job-listings-data-scientist-kotak-mahindra-bank-bengaluru-4-to-8-years-031126017960?src=jobsearchDesk
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
