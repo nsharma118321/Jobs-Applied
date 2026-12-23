@@ -3,10 +3,10 @@
 - **Company:** app.fabrichq.ai
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-10-12T16:22:30.200Z
+- **Applied date:** 2026-12-23T14:30:47.663Z
 - **Licensed sponsor:** 
-- **Original posting:** https://app.fabrichq.ai/jobs/2df096fc-979a-4bac-9387-261c0d609168
-- **Application portal:** https://app.fabrichq.ai/jobs/2df096fc-979a-4bac-9387-261c0d609168
+- **Original posting:** https://app.fabrichq.ai/jobs/28e79445-25ec-41b8-9126-ba10a0d625a9
+- **Application portal:** https://app.fabrichq.ai/jobs/28e79445-25ec-41b8-9126-ba10a0d625a9
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
