@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-4fbb22e863031385481e",
+      "title": "2,000 Data Scientist Job Vacancies | Indeed",
+      "company": "in.indeed.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://in.indeed.com/jobs?q=Data+Scientist&l=bangalore%2C+maharashtra&radius=25&from=searchOnDesktopSerp%2Cwhatautocomplete%2CwhatautocompleteSourceStandard&vjk=4109e4de0eef5daa",
+      "portalUrl": "https://in.indeed.com/jobs?q=Data+Scientist&l=bangalore%2C+maharashtra&radius=25&from=searchOnDesktopSerp%2Cwhatautocomplete%2CwhatautocompleteSourceStandard&vjk=4109e4de0eef5daa",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-23T16:11:00.496Z",
+      "jobDescription": "# 2,000 Data Scientist Job Vacancies | Indeed\n\n- **Company:** in.indeed.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-23T16:11:00.496Z\n- **Licensed sponsor:** \n- **Original posting:** https://in.indeed.com/jobs?q=Data+Scientist&l=bangalore%2C+maharashtra&radius=25&from=searchOnDesktopSerp%2Cwhatautocomplete%2CwhatautocompleteSourceStandard&vjk=4109e4de0eef5daa\n- **Application portal:** https://in.indeed.com/jobs?q=Data+Scientist&l=bangalore%2C+maharashtra&radius=25&from=searchOnDesktopSerp%2Cwhatautocomplete%2CwhatautocompleteSourceStandard&vjk=4109e4de0eef5daa\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/2_000_data_scientist_job_vacancies_indeed_in_indeed_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-027612b5156c0a1653ce",
       "title": "2,000 Data Scientist Job Vacancies | Indeed",
       "company": "in.indeed.com",
