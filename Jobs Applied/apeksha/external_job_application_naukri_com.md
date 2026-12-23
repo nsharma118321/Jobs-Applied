@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-23T17:40:19.000Z
+- **Applied date:** 2026-12-23T17:42:01.852Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-business-analyst-modern-ballistic-bengaluru-2-to-7-years-031226024422?src=jobsearchDesk
-- **Application portal:** https://www.naukri.com/job-listings-business-analyst-modern-ballistic-bengaluru-2-to-7-years-031226024422?src=jobsearchDesk
+- **Original posting:** https://www.naukri.com/job-listings-agentic-ai-engineer-grid-dynamics-hyderabad-bengaluru-3-to-8-years-031226025754?src=jobsearchDesk
+- **Application portal:** https://www.naukri.com/job-listings-agentic-ai-engineer-grid-dynamics-hyderabad-bengaluru-3-to-8-years-031226025754?src=jobsearchDesk
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
