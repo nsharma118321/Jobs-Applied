@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-c9af96477c9b9bd041e9",
+      "title": "Bluphlux — AI-Powered Recruitment Platform",
+      "company": "bluphlux.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://bluphlux.com/apply/666def0950b79e5fd08c9cf7/694a5e288f8334404f92bd5c",
+      "portalUrl": "https://bluphlux.com/apply/666def0950b79e5fd08c9cf7/694a5e288f8334404f92bd5c",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-23T17:30:33.270Z",
+      "jobDescription": "# Bluphlux — AI-Powered Recruitment Platform\n\n- **Company:** bluphlux.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-23T17:30:33.270Z\n- **Licensed sponsor:** \n- **Original posting:** https://bluphlux.com/apply/666def0950b79e5fd08c9cf7/694a5e288f8334404f92bd5c\n- **Application portal:** https://bluphlux.com/apply/666def0950b79e5fd08c9cf7/694a5e288f8334404f92bd5c\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nBluphlux is an AI-powered recruitment platform: patented LLM resume ranking, 50M+ verified profiles, and AI phone screening. Founded 2023, Hyderabad, India.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/bluphlux_ai_powered_recruitment_platform_bluphlux_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-9fc82bb8c99f652e649e",
       "title": "External job application",
       "company": "naukri.com",
