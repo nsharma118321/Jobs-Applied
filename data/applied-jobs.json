@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-60f0b737cb74cbeb2e0e",
+      "title": "Machine Learning Engineer | Open Insights",
+      "company": "Open Insights |",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://open-insights.com/careers-current-openings/machine-learning-engineer/",
+      "portalUrl": "https://open-insights.com/careers-current-openings/machine-learning-engineer/",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-23T17:30:51.925Z",
+      "jobDescription": "# Machine Learning Engineer | Open Insights\n\n- **Company:** Open Insights |\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-23T17:30:51.925Z\n- **Licensed sponsor:** \n- **Original posting:** https://open-insights.com/careers-current-openings/machine-learning-engineer/\n- **Application portal:** https://open-insights.com/careers-current-openings/machine-learning-engineer/\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nOpen Insights is a Global Data firm that specializes in strategizing and implementing Data-As-A-Service. Our Data Ninjas help organizations understand and generate value from their data, this leads to improved revenues whilst using open-source technologies reduces costs. Open Insights operates across the world, with current operations in the United States, India, South Africa, Chile, United\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/machine_learning_engineer_open_insights_open_insights.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-c9af96477c9b9bd041e9",
       "title": "Bluphlux — AI-Powered Recruitment Platform",
       "company": "bluphlux.com",
