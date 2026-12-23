@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-92991d2127901761b686",
+      "title": "Data Scientist",
+      "company": "EXL Talent Acquisition Team",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/19492",
+      "portalUrl": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/19492",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-23T17:44:06.209Z",
+      "jobDescription": "# Data Scientist\n\n- **Company:** EXL Talent Acquisition Team\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-23T17:44:06.209Z\n- **Licensed sponsor:** \n- **Original posting:** https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/19492\n- **Application portal:** https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/19492\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nData Scientists design and implement data analysis processes to derive actionable insights. Duties include building statistical models, analyzing large datasets, and presenting findings to stakeholders. You will collaborate with other data professionals to solve complex problems and improve business outcomes. Proficiency in data science tools and techniques is essential.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/data_scientist_exl_talent_acquisition_team.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-047f36b395bb067ea6aa",
       "title": "External job application",
       "company": "naukri.com",
