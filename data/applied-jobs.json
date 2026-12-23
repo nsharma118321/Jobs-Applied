@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-16624a9c28ea8f35979f",
+      "title": "Agent and Analytics Engineer | Ascendion",
+      "company": "jobs.ascendion.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://jobs.ascendion.com/careers/job/1970324837664827?utm_source=linkedin&domain=ascendion.com",
+      "portalUrl": "https://jobs.ascendion.com/careers/job/1970324837664827?utm_source=linkedin&domain=ascendion.com",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-23T15:57:46.797Z",
+      "jobDescription": "# Agent and Analytics Engineer | Ascendion\n\n- **Company:** jobs.ascendion.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-23T15:57:46.797Z\n- **Licensed sponsor:** \n- **Original posting:** https://jobs.ascendion.com/careers/job/1970324837664827?utm_source=linkedin&domain=ascendion.com\n- **Application portal:** https://jobs.ascendion.com/careers/job/1970324837664827?utm_source=linkedin&domain=ascendion.com\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nJoin a culture of high-performing innovators with endless ideas and a passion for tech. Our culture is the fabric of our company, and it is what makes us unique and diverse. The way we share ideas, learning, experiences, successes, and joy allows everyone to be their best at Ascendion. - Analytics engineer (EU): Databricks SQL, metric views, AI/BI dashboards, Genie agents, SQL warehouses - Evaluation work across both: MLflow evaluation and tracing, LLM-as-judge, golden datasets, production monitoring - Must have: Python or SQL depth, hands-on LLM application or BI delivery on Databricks, Git. - Nice to have: MCP, evaluation design, pharma commercial KPIs, AI Dev Kit style templates. - You build the skills, agents and metric views that put the data products in front of users, and prove they pass the evaluation gate. - Agent engineer (India): Python, Claude, Agent Bricks, Model Serving, Databricks AI Search, MCP, AI Dev Kit skill packages\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/agent_and_analytics_engineer_ascendion_jobs_ascendion_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-288068ba1f7b2e62637e",
       "title": "Scientist II, Tech - Science, Bengaluru, India",
       "company": "Uber Careers",
