@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-585da10f3866c7c7fb8d",
+      "title": "Business Analysts - Innovins",
+      "company": "Innovins",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.innovins.com/business-analysts/#car-form-holder",
+      "portalUrl": "https://www.innovins.com/business-analysts/#car-form-holder",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-24T09:45:24.166Z",
+      "jobDescription": "# Business Analysts - Innovins\n\n- **Company:** Innovins\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-24T09:45:24.166Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.innovins.com/business-analysts/#car-form-holder\n- **Application portal:** https://www.innovins.com/business-analysts/#car-form-holder\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/business_analysts_innovins_innovins.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-04bda1f16e584063ff4c",
       "title": "Data Engineer in Bengaluru, Karnataka, India | Research & Development at Siemens Healthineers",
       "company": "Siemens Healthineers",
