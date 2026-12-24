@@ -3,10 +3,10 @@
 - **Company:** in.indeed.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-24T09:39:34.590Z
+- **Applied date:** 2026-12-24T09:51:07.886Z
 - **Licensed sponsor:** 
-- **Original posting:** https://in.indeed.com/?vjk=f436bd180cb0b3e2
-- **Application portal:** https://in.indeed.com/?vjk=f436bd180cb0b3e2
+- **Original posting:** https://in.indeed.com/?vjk=f6bb3e7decdb4cd4
+- **Application portal:** https://in.indeed.com/?vjk=f6bb3e7decdb4cd4
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
