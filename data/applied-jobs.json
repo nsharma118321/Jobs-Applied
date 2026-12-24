@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-bf2065fe300c3d7871f1",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4504443660&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=NtJDqqSFk3Zt8W8HL7rEtg%3D%3D&trackingId=pErYZuGD87evqX4Exr6JKg%3D%3D&keywords=data%20engineeer&origin=SEMANTIC_SEARCH_LANDING_PAGE",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4504443660&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=NtJDqqSFk3Zt8W8HL7rEtg%3D%3D&trackingId=pErYZuGD87evqX4Exr6JKg%3D%3D&keywords=data%20engineeer&origin=SEMANTIC_SEARCH_LANDING_PAGE",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-24T09:40:17.402Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-24T09:40:17.402Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4504443660&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=NtJDqqSFk3Zt8W8HL7rEtg%3D%3D&trackingId=pErYZuGD87evqX4Exr6JKg%3D%3D&keywords=data%20engineeer&origin=SEMANTIC_SEARCH_LANDING_PAGE\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4504443660&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=NtJDqqSFk3Zt8W8HL7rEtg%3D%3D&trackingId=pErYZuGD87evqX4Exr6JKg%3D%3D&keywords=data%20engineeer&origin=SEMANTIC_SEARCH_LANDING_PAGE\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-f119a5c07cb51b0fb6b1",
       "title": "Job Search India | Indeed",
       "company": "in.indeed.com",
