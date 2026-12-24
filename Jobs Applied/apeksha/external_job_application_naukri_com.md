@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-23T17:42:01.852Z
+- **Applied date:** 2026-12-24T17:16:09.232Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-agentic-ai-engineer-grid-dynamics-hyderabad-bengaluru-3-to-8-years-031226025754?src=jobsearchDesk
-- **Application portal:** https://www.naukri.com/job-listings-agentic-ai-engineer-grid-dynamics-hyderabad-bengaluru-3-to-8-years-031226025754?src=jobsearchDesk
+- **Original posting:** https://www.naukri.com/job-listings-business-analyst-sql-insurance-data-analysis-power-bi-crescendo-global-leadership-hiring-india-pune-gurugram-bengaluru-3-to-8-years-271126057420?src=jobsearchDesk
+- **Application portal:** https://www.naukri.com/job-listings-business-analyst-sql-insurance-data-analysis-power-bi-crescendo-global-leadership-hiring-india-pune-gurugram-bengaluru-3-to-8-years-271126057420?src=jobsearchDesk
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
