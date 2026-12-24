@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-b0c21593808dc7f8f4cf",
+      "title": "Careers at ElevatiTech | Join Our Team",
+      "company": "elevatitech.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://elevatitech.com/careers",
+      "portalUrl": "https://elevatitech.com/careers",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-24T09:23:33.512Z",
+      "jobDescription": "# Careers at ElevatiTech | Join Our Team\n\n- **Company:** elevatitech.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-24T09:23:33.512Z\n- **Licensed sponsor:** \n- **Original posting:** https://elevatitech.com/careers\n- **Application portal:** https://elevatitech.com/careers\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/careers_at_elevatitech_join_our_team_elevatitech_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-67294fa23997b3734721",
       "title": "Research Scientist I - E&L at Vantive",
       "company": "jobs.vantive.com",
