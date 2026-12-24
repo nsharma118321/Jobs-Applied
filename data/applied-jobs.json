@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-0e21cc5cde09b9577710",
+      "title": "Data Scientist 2",
+      "company": "Oracle",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354701?utm_medium=jobboard&utm_source=LinkedIn",
+      "portalUrl": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354701?utm_medium=jobboard&utm_source=LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-24T08:30:07.313Z",
+      "jobDescription": "# Data Scientist 2\n\n- **Company:** Oracle\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-24T08:30:07.313Z\n- **Licensed sponsor:** \n- **Original posting:** https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354701?utm_medium=jobboard&utm_source=LinkedIn\n- **Application portal:** https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/354701?utm_medium=jobboard&utm_source=LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nWith a moderate degree of oversight, begins to contribute to using advanced experimental design, statistics, technologies, and (e.g., machine learning, natural language processing) to discover and understand data patterns and trends to generate actionable insights and solutions for client services, product enhancement, and business impact.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/data_scientist_2_oracle.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-edfbd20784203b59fe16",
       "title": "Consultant - Enterprise Analytics Delivery",
       "company": "trinitylifesciences.wd108.myworkdayjobs.com",
