@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-eb1a13318ed9a2401ec9",
+      "title": "External job application",
+      "company": "latentview.darwinbox.in",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://latentview.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6a91362115aa7",
+      "portalUrl": "https://latentview.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6a91362115aa7",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-24T09:16:08.896Z",
+      "jobDescription": "# External job application\n\n- **Company:** latentview.darwinbox.in\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-24T09:16:08.896Z\n- **Licensed sponsor:** \n- **Original posting:** https://latentview.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6a91362115aa7\n- **Application portal:** https://latentview.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6a91362115aa7\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_latentview_darwinbox_in.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-1fc38ced1df7468e2dd2",
       "title": "Job Search India | Indeed",
       "company": "in.indeed.com",
