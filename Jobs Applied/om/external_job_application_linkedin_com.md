@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-23T14:19:02.944Z
+- **Applied date:** 2026-12-24T09:10:23.695Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4503598970/apply/?companyName=Swiggy&refId=cXrABVdOrJcMVoZ8FoWsFA%3D%3D&trackingId=seB0kzI7z08%2BZCEtpmwc%2Fg%3D%3D&applicantTrackingSystemName=SmartRecruiters
-- **Application portal:** https://www.linkedin.com/jobs/view/4503598970/apply/?companyName=Swiggy&refId=cXrABVdOrJcMVoZ8FoWsFA%3D%3D&trackingId=seB0kzI7z08%2BZCEtpmwc%2Fg%3D%3D&applicantTrackingSystemName=SmartRecruiters
+- **Original posting:** https://www.linkedin.com/jobs/view/4504967605/apply/?companyName=Versatile+Club+Employer+of+Record&refId=BSkY791M4%2FcjPuqyaz9IMA%3D%3D&trackingId=%2BcUdc8WbD%2Fv1sI58uNV0eQ%3D%3D&applicantTrackingSystemName=PyjamaHR
+- **Application portal:** https://www.linkedin.com/jobs/view/4504967605/apply/?companyName=Versatile+Club+Employer+of+Record&refId=BSkY791M4%2FcjPuqyaz9IMA%3D%3D&trackingId=%2BcUdc8WbD%2Fv1sI58uNV0eQ%3D%3D&applicantTrackingSystemName=PyjamaHR
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
