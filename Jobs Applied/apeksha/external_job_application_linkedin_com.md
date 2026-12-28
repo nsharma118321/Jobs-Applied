@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-24T17:07:58.311Z
+- **Applied date:** 2026-12-28T14:00:02.667Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4503647475&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=XHdKMAUn8qNNpMuAIOyXLQ%3D%3D&trackingId=xgZ7SYcbPsc1blAt2vENTA%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=054bzf7vRha4GVOYCFowRQ%3D%3D&f_TPR=r604800
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4503647475&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=XHdKMAUn8qNNpMuAIOyXLQ%3D%3D&trackingId=xgZ7SYcbPsc1blAt2vENTA%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=054bzf7vRha4GVOYCFowRQ%3D%3D&f_TPR=r604800
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4505566699&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=rQYmwwgeWciwFhM%2FUcGlgg%3D%3D&trackingId=DPcR%2FgC9vTHySN1a4tLpaw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=S3Mm%2FaZquzPUyJDoalOZ3w%3D%3D&f_TPR=r86400&f_AL=true
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4505566699&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=rQYmwwgeWciwFhM%2FUcGlgg%3D%3D&trackingId=DPcR%2FgC9vTHySN1a4tLpaw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=S3Mm%2FaZquzPUyJDoalOZ3w%3D%3D&f_TPR=r86400&f_AL=true
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
