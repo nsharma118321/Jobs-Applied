@@ -3,13 +3,13 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-28T16:51:55.848Z
+- **Applied date:** 2026-12-28T16:52:17.191Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4504965575&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=eAzwi2jvM3IUR4NlHqrkBA%3D%3D&trackingId=1fAywZoau3lE2RbXQXE%2Fyw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Da2dbsTyUGNbTdGyji1vRw%3D%3D&start=25&f_TPR=r604800&f_AL=true
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4504965575&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=eAzwi2jvM3IUR4NlHqrkBA%3D%3D&trackingId=1fAywZoau3lE2RbXQXE%2Fyw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Da2dbsTyUGNbTdGyji1vRw%3D%3D&start=25&f_TPR=r604800&f_AL=true
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4504964686&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=7JyAGrhkblh1YWjH3MO5Hw%3D%3D&trackingId=tlGaVhsbwtnVNH5VMcc9qg%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Da2dbsTyUGNbTdGyji1vRw%3D%3D&start=50&f_TPR=r604800&f_AL=true
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4504964686&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=7JyAGrhkblh1YWjH3MO5Hw%3D%3D&trackingId=tlGaVhsbwtnVNH5VMcc9qg%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Da2dbsTyUGNbTdGyji1vRw%3D%3D&start=50&f_TPR=r604800&f_AL=true
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
 ## Job description captured at application time
 
-Today’s top 2,000+ Data Scientist jobs in United States. Leverage your professional network, and get hired. New Data Scientist jobs added daily.
+The full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.
