@@ -3,10 +3,10 @@
 - **Company:** in.indeed.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-08T18:49:14.376Z
+- **Applied date:** 2026-12-28T17:07:13.811Z
 - **Licensed sponsor:** 
-- **Original posting:** https://in.indeed.com/jobs?q=data+scientist&l=Bengaluru%2C+Karnataka&radius=25&from=searchOnHP&start=40&vjk=0fbc17b3261865b6
-- **Application portal:** https://in.indeed.com/jobs?q=data+scientist&l=Bengaluru%2C+Karnataka&radius=25&from=searchOnHP&start=40&vjk=0fbc17b3261865b6
+- **Original posting:** https://in.indeed.com/jobs?q=data+scientist&l=Bengaluru%2C+Karnataka&radius=25&sort=date&iafilter=1&start=20&vjk=d348e5cf5c082fb6
+- **Application portal:** https://in.indeed.com/jobs?q=data+scientist&l=Bengaluru%2C+Karnataka&radius=25&sort=date&iafilter=1&start=20&vjk=d348e5cf5c082fb6
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
