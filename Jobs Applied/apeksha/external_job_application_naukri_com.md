@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-29T16:42:52.053Z
+- **Applied date:** 2026-12-29T16:45:55.787Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-python-with-agentic-ai-calpion-software-technologies-coimbatore-bengaluru-2-to-8-years-091226030548?src=jobsearchDesk
-- **Application portal:** https://www.naukri.com/job-listings-python-with-agentic-ai-calpion-software-technologies-coimbatore-bengaluru-2-to-8-years-091226030548?src=jobsearchDesk
+- **Original posting:** https://www.naukri.com/job-listings-snowflake-data-engineer-kpi-partners-india-private-limited-hyderabad-pune-bengaluru-2-to-6-years-031226019364?src=jobsearchDesk
+- **Application portal:** https://www.naukri.com/job-listings-snowflake-data-engineer-kpi-partners-india-private-limited-hyderabad-pune-bengaluru-2-to-6-years-031226019364?src=jobsearchDesk
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
