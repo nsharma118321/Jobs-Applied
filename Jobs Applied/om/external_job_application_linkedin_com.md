@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-29T15:31:47.551Z
+- **Applied date:** 2026-12-29T15:34:36.347Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4507027257/apply/?companyName=Lokal&refId=Vl217T0%2FS1hZ1FDhMZqVuw%3D%3D&trackingId=YE2W%2BRGcLppYDubB%2Bcucag%3D%3D&applicantTrackingSystemName=Workable
-- **Application portal:** https://www.linkedin.com/jobs/view/4507027257/apply/?companyName=Lokal&refId=Vl217T0%2FS1hZ1FDhMZqVuw%3D%3D&trackingId=YE2W%2BRGcLppYDubB%2Bcucag%3D%3D&applicantTrackingSystemName=Workable
+- **Original posting:** https://www.linkedin.com/jobs/view/4505291058/apply/?companyName=TerraTern&refId=Vl217T0%2FS1hZ1FDhMZqVuw%3D%3D&trackingId=yhGDiCemQVAHLnZS5zySPA%3D%3D&applicantTrackingSystemName=PyjamaHR
+- **Application portal:** https://www.linkedin.com/jobs/view/4505291058/apply/?companyName=TerraTern&refId=Vl217T0%2FS1hZ1FDhMZqVuw%3D%3D&trackingId=yhGDiCemQVAHLnZS5zySPA%3D%3D&applicantTrackingSystemName=PyjamaHR
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
