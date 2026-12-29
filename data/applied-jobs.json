@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-a8a881711f2b168dc0a4",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/view/4492529901/apply/?companyName=Time+Hack+Consulting&refId=dkeatNB9kiTyEQgn6mtIhw%3D%3D&trackingId=Xi4333yu0yLZAVc6CGoKOA%3D%3D&applicantTrackingSystemName=PyjamaHR",
+      "portalUrl": "https://www.linkedin.com/jobs/view/4492529901/apply/?companyName=Time+Hack+Consulting&refId=dkeatNB9kiTyEQgn6mtIhw%3D%3D&trackingId=Xi4333yu0yLZAVc6CGoKOA%3D%3D&applicantTrackingSystemName=PyjamaHR",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-29T16:31:45.229Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-29T16:31:45.229Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/view/4492529901/apply/?companyName=Time+Hack+Consulting&refId=dkeatNB9kiTyEQgn6mtIhw%3D%3D&trackingId=Xi4333yu0yLZAVc6CGoKOA%3D%3D&applicantTrackingSystemName=PyjamaHR\n- **Application portal:** https://www.linkedin.com/jobs/view/4492529901/apply/?companyName=Time+Hack+Consulting&refId=dkeatNB9kiTyEQgn6mtIhw%3D%3D&trackingId=Xi4333yu0yLZAVc6CGoKOA%3D%3D&applicantTrackingSystemName=PyjamaHR\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-ab489b4536346502e3c7",
       "title": "External job application",
       "company": "linkedin.com",
