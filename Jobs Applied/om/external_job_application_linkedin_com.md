@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-29T16:02:12.770Z
+- **Applied date:** 2026-12-29T16:14:18.493Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4490194544&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=vIm0IHjGGmvz3iOsIQHGHg%3D%3D&trackingId=8lGhULYEf%2BnR3AgeiLq2IQ%3D%3D&keywords=Business%20Analyst%20in%20bangalore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=RH%2BUI88FfdEbwUtNowC2MQ%3D%3D&start=50&f_AL=true
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4490194544&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=vIm0IHjGGmvz3iOsIQHGHg%3D%3D&trackingId=8lGhULYEf%2BnR3AgeiLq2IQ%3D%3D&keywords=Business%20Analyst%20in%20bangalore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=RH%2BUI88FfdEbwUtNowC2MQ%3D%3D&start=50&f_AL=true
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4505086576&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=DihyjmeeJ7QrEf%2BMHLrw3A%3D%3D&trackingId=zceCcWa22pk4Hbx0%2FtPemg%3D%3D&keywords=Business%20Analyst%20in%20bangalore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=9nGwllKMWlcoQ1xr0H2wyg%3D%3D&f_TPR=r86400&f_AL=true
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4505086576&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=DihyjmeeJ7QrEf%2BMHLrw3A%3D%3D&trackingId=zceCcWa22pk4Hbx0%2FtPemg%3D%3D&keywords=Business%20Analyst%20in%20bangalore&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=9nGwllKMWlcoQ1xr0H2wyg%3D%3D&f_TPR=r86400&f_AL=true
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
