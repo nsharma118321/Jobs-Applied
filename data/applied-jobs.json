@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-6c5f1e4cc53fca4d511d",
+      "title": "2,000 Data Scientist Job Vacancies | Indeed",
+      "company": "in.indeed.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://in.indeed.com/jobs?q=Data+Scientist&l=bangalore%2C+maharashtra&from=searchOnDesktopSerp&vjk=53e57f697f466290",
+      "portalUrl": "https://in.indeed.com/jobs?q=Data+Scientist&l=bangalore%2C+maharashtra&from=searchOnDesktopSerp&vjk=53e57f697f466290",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-29T15:42:43.832Z",
+      "jobDescription": "# 2,000 Data Scientist Job Vacancies | Indeed\n\n- **Company:** in.indeed.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-29T15:42:43.832Z\n- **Licensed sponsor:** \n- **Original posting:** https://in.indeed.com/jobs?q=Data+Scientist&l=bangalore%2C+maharashtra&from=searchOnDesktopSerp&vjk=53e57f697f466290\n- **Application portal:** https://in.indeed.com/jobs?q=Data+Scientist&l=bangalore%2C+maharashtra&from=searchOnDesktopSerp&vjk=53e57f697f466290\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/2_000_data_scientist_job_vacancies_indeed_in_indeed_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-6e1b07fc73c92ef8718d",
       "title": "2,000 Data Scientist Job Vacancies | Indeed",
       "company": "in.indeed.com",
