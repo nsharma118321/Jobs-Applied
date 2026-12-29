@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-a8983c01a6461e2988dc",
+      "title": "Data Architect",
+      "company": "accenture.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5850179-S2074938_en&title=Data+Architect&SRC=RECNau",
+      "portalUrl": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5850179-S2074938_en&title=Data+Architect&SRC=RECNau",
+      "appliedBy": "Apeksha",
+      "appliedAt": "2026-12-29T16:45:30.170Z",
+      "jobDescription": "# Data Architect\n\n- **Company:** accenture.com\n- **Location:** External portal\n- **Applied by:** Apeksha\n- **Applied date:** 2026-12-29T16:45:30.170Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5850179-S2074938_en&title=Data+Architect&SRC=RECNau\n- **Application portal:** https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5850179-S2074938_en&title=Data+Architect&SRC=RECNau\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/apeksha/data_architect_accenture_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-f712eb45811e34585381",
       "title": "External job application",
       "company": "naukri.com",
