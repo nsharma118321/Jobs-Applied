@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-24T17:17:44.384Z
+- **Applied date:** 2026-12-29T16:41:25.257Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-engineer-everforth-quinnox-bengaluru-3-to-8-years-091226002804?src=jobsearchDesk
-- **Application portal:** https://www.naukri.com/job-listings-data-engineer-everforth-quinnox-bengaluru-3-to-8-years-091226002804?src=jobsearchDesk
+- **Original posting:** https://www.naukri.com/job-listings-data-engineer-wits-inovation-lab-hyderabad-pune-bengaluru-3-to-8-years-161226916330?src=jobsearchDesk
+- **Application portal:** https://www.naukri.com/job-listings-data-engineer-wits-inovation-lab-hyderabad-pune-bengaluru-3-to-8-years-161226916330?src=jobsearchDesk
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
