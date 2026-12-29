@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-29T17:29:23.851Z
+- **Applied date:** 2026-12-29T17:48:26.974Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-senior-data-scientist-asr-eka-care-bengaluru-3-to-6-years-301026502531?src=jobsearchDesk
-- **Application portal:** https://www.naukri.com/job-listings-senior-data-scientist-asr-eka-care-bengaluru-3-to-6-years-301026502531?src=jobsearchDesk
+- **Original posting:** https://www.naukri.com/job-listings-ai-product-manager-vyapar-bengaluru-2-to-4-years-071026503622?src=jobsearchDesk
+- **Application portal:** https://www.naukri.com/job-listings-ai-product-manager-vyapar-bengaluru-2-to-4-years-071026503622?src=jobsearchDesk
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
