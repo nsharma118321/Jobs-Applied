@@ -3,10 +3,10 @@
 - **Company:** naukri.com
 - **Location:** External portal
 - **Applied by:** Apeksha
-- **Applied date:** 2026-12-29T16:41:25.257Z
+- **Applied date:** 2026-12-29T16:42:10.051Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.naukri.com/job-listings-data-engineer-wits-inovation-lab-hyderabad-pune-bengaluru-3-to-8-years-161226916330?src=jobsearchDesk
-- **Application portal:** https://www.naukri.com/job-listings-data-engineer-wits-inovation-lab-hyderabad-pune-bengaluru-3-to-8-years-161226916330?src=jobsearchDesk
+- **Original posting:** https://www.naukri.com/job-listings-machine-learning-engineer-codersbrain-bengaluru-1-to-6-years-101226027927?src=jobsearchDesk
+- **Application portal:** https://www.naukri.com/job-listings-machine-learning-engineer-codersbrain-bengaluru-1-to-6-years-101226027927?src=jobsearchDesk
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
