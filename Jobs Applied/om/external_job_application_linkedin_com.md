@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-29T16:56:37.996Z
+- **Applied date:** 2026-12-30T16:10:43.858Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/view/4496288602/apply/?companyName=Artech&refId=%2BTdcj97qwgb7hsPDZLis6A%3D%3D&trackingId=KGA4RHIFJ03ZcCjxlAQ2lw%3D%3D&applicantTrackingSystemName=LinkedIn
-- **Application portal:** https://www.linkedin.com/jobs/view/4496288602/apply/?companyName=Artech&refId=%2BTdcj97qwgb7hsPDZLis6A%3D%3D&trackingId=KGA4RHIFJ03ZcCjxlAQ2lw%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4507350705&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=dbbUUmvnUERtsHwa%2BB4c6A%3D%3D&trackingId=Etz6Qsx4%2BtSh8x%2BIL8AROw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ba9SIEltPZeObJxpwquGHQ%3D%3D&geoId=105214831&distance=25.000937226206275&f_TPR=r86400
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4507350705&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=dbbUUmvnUERtsHwa%2BB4c6A%3D%3D&trackingId=Etz6Qsx4%2BtSh8x%2BIL8AROw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ba9SIEltPZeObJxpwquGHQ%3D%3D&geoId=105214831&distance=25.000937226206275&f_TPR=r86400
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
