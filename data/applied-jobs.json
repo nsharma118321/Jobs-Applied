@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-8e0596321a3f2650b171",
+      "title": "Metyis AG - Data Engineering Associate",
+      "company": "metyisag.recruitee.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://metyisag.recruitee.com/o/data-engineering-associate-22?source=LinkedIn",
+      "portalUrl": "https://metyisag.recruitee.com/o/data-engineering-associate-22?source=LinkedIn",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-30T17:34:23.810Z",
+      "jobDescription": "# Metyis AG - Data Engineering Associate\n\n- **Company:** metyisag.recruitee.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-30T17:34:23.810Z\n- **Licensed sponsor:** \n- **Original posting:** https://metyisag.recruitee.com/o/data-engineering-associate-22?source=LinkedIn\n- **Application portal:** https://metyisag.recruitee.com/o/data-engineering-associate-22?source=LinkedIn\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/metyis_ag_data_engineering_associate_metyisag_recruitee_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-0e5975302275a6e4abe0",
       "title": "External job application",
       "company": "linkedin.com",
