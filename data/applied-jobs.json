@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-b78fb826ac41612e5846",
+      "title": "External job application",
+      "company": "loyalytics.keka.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://loyalytics.keka.com/careers/jobdetails/175809?source=linkedin",
+      "portalUrl": "https://loyalytics.keka.com/careers/jobdetails/175809?source=linkedin",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-30T16:50:06.020Z",
+      "jobDescription": "# External job application\n\n- **Company:** loyalytics.keka.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-30T16:50:06.020Z\n- **Licensed sponsor:** \n- **Original posting:** https://loyalytics.keka.com/careers/jobdetails/175809?source=linkedin\n- **Application portal:** https://loyalytics.keka.com/careers/jobdetails/175809?source=linkedin\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_loyalytics_keka_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-dc837cc4320d3bf66418",
       "title": "External job application",
       "company": "linkedin.com",
