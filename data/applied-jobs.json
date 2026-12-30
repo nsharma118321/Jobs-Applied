@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-63d900f9b2dc779541af",
+      "title": "Recommended Jobs For You | Glassdoor Job Search",
+      "company": "Glassdoor",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.glassdoor.co.in/Job/index.htm",
+      "portalUrl": "https://www.glassdoor.co.in/Job/index.htm",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-30T18:19:31.150Z",
+      "jobDescription": "# Recommended Jobs For You | Glassdoor Job Search\n\n- **Company:** Glassdoor\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-30T18:19:31.150Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.glassdoor.co.in/Job/index.htm\n- **Application portal:** https://www.glassdoor.co.in/Job/index.htm\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/recommended_jobs_for_you_glassdoor_job_search_glassdoor.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-1ce97202be6c050d1ecb",
       "title": "External job application",
       "company": "linkedin.com",
