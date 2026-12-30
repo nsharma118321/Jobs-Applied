@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "jobId": "shared:manual-15c11598e5094d2ddd34",
+      "title": "External job application",
+      "company": "linkedin.com",
+      "location": "External portal",
+      "sponsorName": "",
+      "originalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4507350705&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=dbbUUmvnUERtsHwa%2BB4c6A%3D%3D&trackingId=Etz6Qsx4%2BtSh8x%2BIL8AROw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ba9SIEltPZeObJxpwquGHQ%3D%3D&geoId=105214831&distance=25.000937226206275&f_TPR=r86400",
+      "portalUrl": "https://www.linkedin.com/jobs/search-results/?currentJobId=4507350705&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=dbbUUmvnUERtsHwa%2BB4c6A%3D%3D&trackingId=Etz6Qsx4%2BtSh8x%2BIL8AROw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ba9SIEltPZeObJxpwquGHQ%3D%3D&geoId=105214831&distance=25.000937226206275&f_TPR=r86400",
+      "appliedBy": "OM",
+      "appliedAt": "2026-12-30T16:10:43.858Z",
+      "jobDescription": "# External job application\n\n- **Company:** linkedin.com\n- **Location:** External portal\n- **Applied by:** OM\n- **Applied date:** 2026-12-30T16:10:43.858Z\n- **Licensed sponsor:** \n- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4507350705&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=dbbUUmvnUERtsHwa%2BB4c6A%3D%3D&trackingId=Etz6Qsx4%2BtSh8x%2BIL8AROw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ba9SIEltPZeObJxpwquGHQ%3D%3D&geoId=105214831&distance=25.000937226206275&f_TPR=r86400\n- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4507350705&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=dbbUUmvnUERtsHwa%2BB4c6A%3D%3D&trackingId=Etz6Qsx4%2BtSh8x%2BIL8AROw%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ba9SIEltPZeObJxpwquGHQ%3D%3D&geoId=105214831&distance=25.000937226206275&f_TPR=r86400\n- **Resume used:** Not recorded\n- **Resume originally designed for:** Not recorded\n\n## Job description captured at application time\n\nThe full source description could not be captured at the time this application was saved. Use the original posting link below for any remaining accessible details.\n",
+      "resumeName": "",
+      "resumeDesignedFor": "",
+      "repoPath": "Jobs Applied/om/external_job_application_linkedin_com.md",
+      "syncStatus": "synced"
+    },
+    {
       "jobId": "shared:manual-23c7629aa6f14d117301",
       "title": "Applied Scientist, Amazon Core Search",
       "company": "AtoZ Amazon",
