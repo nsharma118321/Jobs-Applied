@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-30T17:33:34.468Z
+- **Applied date:** 2026-12-30T18:18:12.550Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4506534704&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=ihU73fqqcSDjJdvMSGEgQw%3D%3D&trackingId=5Q5DaTGcJkG5idxAWnwm6g%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ba9SIEltPZeObJxpwquGHQ%3D%3D&start=25&geoId=105214831&distance=25.000937226206275&f_TPR=r86400
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4506534704&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=ihU73fqqcSDjJdvMSGEgQw%3D%3D&trackingId=5Q5DaTGcJkG5idxAWnwm6g%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ba9SIEltPZeObJxpwquGHQ%3D%3D&start=25&geoId=105214831&distance=25.000937226206275&f_TPR=r86400
+- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4507357170&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=wB5i3Tkxwn7W%2FtoOwrdwZg%3D%3D&trackingId=9Ptl9KLsWu8MrphOum2uxQ%3D%3D&keywords=Business%20Analyst%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours&origin=SEMANTIC_SEARCH_LANDING_PAGE
+- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4507357170&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=wB5i3Tkxwn7W%2FtoOwrdwZg%3D%3D&trackingId=9Ptl9KLsWu8MrphOum2uxQ%3D%3D&keywords=Business%20Analyst%20Easy%20Apply%20posted%20in%20the%20past%2024%20hours&origin=SEMANTIC_SEARCH_LANDING_PAGE
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
