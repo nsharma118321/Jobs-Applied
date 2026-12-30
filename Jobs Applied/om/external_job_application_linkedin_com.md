@@ -3,10 +3,10 @@
 - **Company:** linkedin.com
 - **Location:** External portal
 - **Applied by:** OM
-- **Applied date:** 2026-12-30T16:40:14.594Z
+- **Applied date:** 2026-12-30T16:41:22.372Z
 - **Licensed sponsor:** 
-- **Original posting:** https://www.linkedin.com/jobs/search-results/?currentJobId=4506518464&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=ihU73fqqcSDjJdvMSGEgQw%3D%3D&trackingId=xRNTkmik3jiuPfy4r%2B5C9Q%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ba9SIEltPZeObJxpwquGHQ%3D%3D&start=25&geoId=105214831&distance=25.000937226206275&f_TPR=r86400
-- **Application portal:** https://www.linkedin.com/jobs/search-results/?currentJobId=4506518464&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=ihU73fqqcSDjJdvMSGEgQw%3D%3D&trackingId=xRNTkmik3jiuPfy4r%2B5C9Q%3D%3D&keywords=data%20scientist&origin=JOB_SEARCH_PAGE_JOB_FILTER&referralSearchId=Ba9SIEltPZeObJxpwquGHQ%3D%3D&start=25&geoId=105214831&distance=25.000937226206275&f_TPR=r86400
+- **Original posting:** https://www.linkedin.com/jobs/view/4506515356/apply/?companyName=Scoutit&refId=ihU73fqqcSDjJdvMSGEgQw%3D%3D&trackingId=l4tvxzUP9GAMFQc6PPfAcA%3D%3D&applicantTrackingSystemName=LinkedIn
+- **Application portal:** https://www.linkedin.com/jobs/view/4506515356/apply/?companyName=Scoutit&refId=ihU73fqqcSDjJdvMSGEgQw%3D%3D&trackingId=l4tvxzUP9GAMFQc6PPfAcA%3D%3D&applicantTrackingSystemName=LinkedIn
 - **Resume used:** Not recorded
 - **Resume originally designed for:** Not recorded
 
